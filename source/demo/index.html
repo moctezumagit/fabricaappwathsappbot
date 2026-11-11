@@ -1,0 +1,968 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demostrador ARM - Fábrica de Agentes WhatsApp Multi-Tenant</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    @keyframes pulse-dot {
+      0%, 80%, 100% { opacity: 0; transform: scale(0.8); }
+      40% { opacity: 1; transform: scale(1.1); }
+    }
+    .typing-dot {
+      animation: pulse-dot 1.4s infinite ease-in-out both;
+    }
+    .typing-dot:nth-child(1) { animation-delay: -0.32s; }
+    .typing-dot:nth-child(2) { animation-delay: -0.16s; }
+    .typing-dot:nth-child(3) { animation-delay: 0s; }
+    .scrollbar-thin::-webkit-scrollbar { width: 5px; height: 5px; }
+    .scrollbar-thin::-webkit-scrollbar-track { background: #f1f5f9; }
+    .scrollbar-thin::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+  </style>
+</head>
+<body class="bg-slate-900 text-slate-100 font-sans antialiased min-h-screen flex flex-col">
+
+  <!-- Top Navigation Bar -->
+  <header class="border-b border-slate-800 bg-slate-950/90 backdrop-blur sticky top-0 z-50 py-2.5">
+    <div class="max-w-7xl mx-auto px-4 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center space-x-3">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-emerald-500 to-cyan-500 flex items-center justify-center text-white shadow-lg shadow-emerald-500/20 font-black text-xl shrink-0">
+          ARM
+        </div>
+        <div>
+          <div class="flex items-center space-x-2">
+            <span class="font-bold text-base md:text-lg text-white tracking-tight leading-tight">Fábrica de Agentes ARM</span>
+            <span class="text-[11px] bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 px-2 py-0.5 rounded-full font-medium">Validación Conserje</span>
+          </div>
+          <p class="text-[11px] text-slate-400 leading-tight">Demostrador de Máquina Autónoma de Atención WhatsApp</p>
+        </div>
+      </div>
+
+      <!-- Tenant Switcher (Aislamiento Multi-Empresa) -->
+      <div class="flex items-center space-x-2 bg-slate-900 border border-slate-800 rounded-lg p-1">
+        <span class="text-xs text-slate-400 px-2 font-medium flex items-center gap-1">
+          <i data-lucide="shield-check" class="w-3.5 h-3.5 text-emerald-400"></i> Tenant:
+        </span>
+        <button id="tenant-pima" onclick="switchTenant('pima')" class="px-3 py-1.5 rounded-md text-xs font-semibold transition bg-emerald-600 text-white shadow-sm flex items-center gap-1.5">
+          <i data-lucide="wrench" class="w-3 h-3"></i> Taller PIMA
+        </button>
+        <button id="tenant-dental" onclick="switchTenant('dental')" class="px-3 py-1.5 rounded-md text-xs font-semibold transition text-slate-400 hover:text-white flex items-center gap-1.5">
+          <i data-lucide="smile" class="w-3 h-3"></i> Dental Anglo
+        </button>
+        <button id="tenant-shukran" onclick="switchTenant('shukran')" class="px-3 py-1.5 rounded-md text-xs font-semibold transition text-slate-400 hover:text-white flex items-center gap-1.5">
+          <i data-lucide="utensils" class="w-3 h-3"></i> Shukran Rest.
+        </button>
+      </div>
+
+      <!-- Live Machine Status -->
+      <div class="hidden md:flex items-center space-x-4">
+        <div class="flex items-center space-x-2">
+          <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
+          <span class="text-xs text-emerald-400 font-mono">Agentes Coordinador & Calificador Online</span>
+        </div>
+        <div class="text-xs text-slate-400 font-mono bg-slate-900 border border-slate-800 px-2.5 py-1 rounded-md">
+          Sandbox Aislado: <span id="tenant-namespace" class="text-cyan-400 font-semibold">ns:tenant_pima</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Layout -->
+  <main class="max-w-7xl mx-auto px-4 py-6 flex-1 grid grid-cols-1 lg:grid-cols-12 gap-6 w-full">
+
+    <!-- COLUMNA 1: Simulador WhatsApp (4 Cols) -->
+    <div class="lg:col-span-4 flex flex-col h-[680px] bg-slate-950 border border-slate-800 rounded-2xl overflow-hidden shadow-2xl">
+      <!-- WhatsApp Header -->
+      <div class="bg-[#075e54] text-white p-3.5 flex items-center justify-between border-b border-[#128c7e]/30">
+        <div class="flex items-center space-x-3">
+          <div class="relative">
+            <div id="bot-avatar" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center font-bold text-white border-2 border-white/20">
+              PA
+            </div>
+            <span class="absolute bottom-0 right-0 w-3 h-3 bg-emerald-400 border-2 border-[#075e54] rounded-full"></span>
+          </div>
+          <div>
+            <h2 id="bot-title" class="font-bold text-sm tracking-wide">PIMA Diagnóstico Automotriz</h2>
+            <p id="bot-subtitle" class="text-xs text-emerald-200">Asistente Oficial • En línea 24/7</p>
+          </div>
+        </div>
+        <button onclick="resetCurrentChat()" class="text-emerald-100 hover:text-white p-1.5 rounded-lg hover:bg-white/10 transition" title="Reiniciar chat">
+          <i data-lucide="rotate-ccw" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <!-- Quick Script Trigger Pills -->
+      <div class="bg-slate-900 border-b border-slate-800 p-2 overflow-x-auto whitespace-nowrap scrollbar-thin">
+        <span class="text-[10px] text-slate-400 uppercase tracking-wider font-semibold mr-1">Simular Pregunta:</span>
+        <button onclick="sendQuickPrompt(1)" id="quick-btn-1" class="text-xs bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 px-2.5 py-1 rounded-full transition inline-block mr-1">
+          🚗 "Ruido al frenar y Check Engine"
+        </button>
+        <button onclick="sendQuickPrompt(2)" id="quick-btn-2" class="text-xs bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 px-2.5 py-1 rounded-full transition inline-block">
+          📅 "Quiero agendar para mañana 10am"
+        </button>
+      </div>
+
+      <!-- Chat Messages Container -->
+      <div id="chat-box" class="flex-1 p-4 overflow-y-auto space-y-3 bg-[#0b141a] bg-opacity-95 scrollbar-thin flex flex-col">
+        <!-- Messages rendered dynamically -->
+      </div>
+
+      <!-- Typing Indicator -->
+      <div id="typing-indicator" class="hidden px-4 py-2 bg-[#0b141a] flex items-center space-x-2 text-slate-400 text-xs">
+        <span>Agente escribiendo</span>
+        <div class="flex space-x-1">
+          <div class="w-1.5 h-1.5 bg-emerald-400 rounded-full typing-dot"></div>
+          <div class="w-1.5 h-1.5 bg-emerald-400 rounded-full typing-dot"></div>
+          <div class="w-1.5 h-1.5 bg-emerald-400 rounded-full typing-dot"></div>
+        </div>
+      </div>
+
+      <!-- WhatsApp Input Bar -->
+      <div class="p-3 bg-[#202c33] border-t border-slate-800 flex items-center space-x-2">
+        <input 
+          id="user-input" 
+          type="text" 
+          placeholder="Escribe un mensaje como cliente..." 
+          class="flex-1 bg-[#2a3942] text-white text-sm rounded-xl px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-emerald-500 placeholder-slate-400 border border-slate-700"
+          onkeypress="if(event.key === 'Enter') handleUserSendMessage()"
+        />
+        <button onclick="handleUserSendMessage()" class="bg-[#00a884] hover:bg-[#029070] text-slate-950 p-2.5 rounded-xl font-bold transition flex items-center justify-center shadow-md">
+          <i data-lucide="send" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- COLUMNA 2: Orquestador Multi-Agente & CRM Pipeline (8 Cols) -->
+    <div class="lg:col-span-8 flex flex-col space-y-6">
+
+      <!-- Sección Superior: Telemetría del Orquestador Multi-Agente -->
+      <div class="bg-slate-950 border border-slate-800 rounded-2xl p-4 shadow-xl">
+        <div class="flex items-center justify-between mb-3 border-b border-slate-800/80 pb-2">
+          <div class="flex items-center space-x-2">
+            <i data-lucide="cpu" class="w-5 h-5 text-cyan-400"></i>
+            <h3 class="font-bold text-sm text-slate-200">Arquitectura de Agentes Especializados en Acción</h3>
+          </div>
+          <span class="text-xs text-slate-400 font-mono">Regla 10/90: Orquestador Determinístico</span>
+        </div>
+
+        <!-- Agent Flow Visualizer Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-3">
+          <!-- Agente 1: Coordinador -->
+          <div id="card-coordinator" class="bg-slate-900 border border-slate-800 rounded-xl p-3 relative transition">
+            <div class="flex items-center justify-between mb-1.5">
+              <span class="text-[11px] font-bold text-cyan-400 uppercase tracking-wider">1. Coordinador</span>
+              <span id="badge-coordinator" class="w-2 h-2 rounded-full bg-slate-600"></span>
+            </div>
+            <p class="text-xs text-slate-300 font-medium">Triaje de Intención</p>
+            <p id="status-coordinator" class="text-[10px] text-slate-400 mt-1 font-mono">En espera de mensaje</p>
+          </div>
+
+          <!-- Agente 2: Calificador -->
+          <div id="card-qualifier" class="bg-slate-900 border border-slate-800 rounded-xl p-3 relative transition">
+            <div class="flex items-center justify-between mb-1.5">
+              <span class="text-[11px] font-bold text-amber-400 uppercase tracking-wider">2. Calificador BANT</span>
+              <span id="badge-qualifier" class="w-2 h-2 rounded-full bg-slate-600"></span>
+            </div>
+            <p class="text-xs text-slate-300 font-medium">Extracción de Datos</p>
+            <p id="status-qualifier" class="text-[10px] text-slate-400 mt-1 font-mono">Vehículo/Servicio</p>
+          </div>
+
+          <!-- Agente 3: Agendador -->
+          <div id="card-scheduler" class="bg-slate-900 border border-slate-800 rounded-xl p-3 relative transition">
+            <div class="flex items-center justify-between mb-1.5">
+              <span class="text-[11px] font-bold text-indigo-400 uppercase tracking-wider">3. Agendador</span>
+              <span id="badge-scheduler" class="w-2 h-2 rounded-full bg-slate-600"></span>
+            </div>
+            <p class="text-xs text-slate-300 font-medium">Bloqueo en Calendario</p>
+            <p id="status-scheduler" class="text-[10px] text-slate-400 mt-1 font-mono">Google Calendar</p>
+          </div>
+
+          <!-- Agente 4: CRM Sync -->
+          <div id="card-crm" class="bg-slate-900 border border-slate-800 rounded-xl p-3 relative transition">
+            <div class="flex items-center justify-between mb-1.5">
+              <span class="text-[11px] font-bold text-emerald-400 uppercase tracking-wider">4. CRM / Alerta</span>
+              <span id="badge-crm" class="w-2 h-2 rounded-full bg-slate-600"></span>
+            </div>
+            <p class="text-xs text-slate-300 font-medium">Notificación al Dueño</p>
+            <p id="status-crm" class="text-[10px] text-slate-400 mt-1 font-mono">Webhook Automático</p>
+          </div>
+        </div>
+
+        <!-- Extracted JSON Payload in Realtime -->
+        <div class="mt-3 bg-slate-950 border border-slate-800/80 rounded-xl p-2.5">
+          <div class="flex items-center justify-between text-[11px] text-slate-400 mb-1">
+            <span class="font-mono flex items-center gap-1.5">
+              <i data-lucide="code" class="w-3.5 h-3.5 text-cyan-400"></i> Payload Estructurado de la Conversación (JSON):
+            </span>
+            <span class="text-[10px] text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded border border-emerald-500/20">Aislamiento Criptográfico</span>
+          </div>
+          <pre id="json-preview" class="text-[11px] font-mono text-cyan-300 overflow-x-auto max-h-24 scrollbar-thin bg-black/40 p-2 rounded-lg">{
+  "tenant_id": "tenant_pima",
+  "client_phone": "+522221234567",
+  "intent": "WAITING_INBOUND",
+  "qualification": { "score": 0, "status": "COLD" }
+}</pre>
+        </div>
+      </div>
+
+      <!-- Sección Inferior: CRM Kanban en Vivo (Registra la oportunidad sin SaaS complejo) -->
+      <div class="bg-slate-950 border border-slate-800 rounded-2xl p-4 flex-1 flex flex-col shadow-xl">
+        <div class="flex items-center justify-between mb-4 border-b border-slate-800/80 pb-2">
+          <div>
+            <div class="flex items-center space-x-2">
+              <i data-lucide="kanban" class="w-5 h-5 text-emerald-400"></i>
+              <h3 class="font-bold text-sm text-slate-200">CRM de Oportunidades Registradas (Datos Aislados)</h3>
+            </div>
+            <p class="text-xs text-slate-400">Cada prospecto se califica y avanza en el embudo automáticamente.</p>
+          </div>
+          <div class="flex items-center space-x-2">
+            <span class="text-xs bg-slate-800 text-slate-300 px-2.5 py-1 rounded-md border border-slate-700">
+              Valor en Pipeline: <strong id="pipeline-value" class="text-emerald-400 font-mono">$4,850 MXN</strong>
+            </span>
+          </div>
+        </div>
+
+        <!-- Kanban Columns -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 flex-1">
+          <!-- Col 1: Nuevos / En Conversación -->
+          <div class="bg-slate-900/60 border border-slate-800/80 rounded-xl p-3 flex flex-col">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-bold text-slate-300 flex items-center gap-1.5">
+                <span class="w-2 h-2 rounded-full bg-cyan-400"></span> Inbound Reciente
+              </span>
+              <span id="count-inbound" class="text-[10px] bg-slate-800 text-slate-400 px-1.5 py-0.5 rounded font-mono">1</span>
+            </div>
+            <div id="column-inbound" class="space-y-2 flex-1 overflow-y-auto scrollbar-thin">
+              <!-- Lead card -->
+            </div>
+          </div>
+
+          <!-- Col 2: Calificados (Interés Alto) -->
+          <div class="bg-slate-900/60 border border-slate-800/80 rounded-xl p-3 flex flex-col">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-bold text-amber-300 flex items-center gap-1.5">
+                <span class="w-2 h-2 rounded-full bg-amber-400"></span> Calificado (Filtro BANT)
+              </span>
+              <span id="count-qualified" class="text-[10px] bg-slate-800 text-slate-400 px-1.5 py-0.5 rounded font-mono">1</span>
+            </div>
+            <div id="column-qualified" class="space-y-2 flex-1 overflow-y-auto scrollbar-thin">
+              <!-- Lead card -->
+            </div>
+          </div>
+
+          <!-- Col 3: Cita en Calendario Confirmada -->
+          <div class="bg-slate-900/60 border border-slate-800/80 rounded-xl p-3 flex flex-col">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-bold text-emerald-300 flex items-center gap-1.5">
+                <span class="w-2 h-2 rounded-full bg-emerald-400"></span> Cita en Calendario
+              </span>
+              <span id="count-booked" class="text-[10px] bg-slate-800 text-slate-400 px-1.5 py-0.5 rounded font-mono">1</span>
+            </div>
+            <div id="column-booked" class="space-y-2 flex-1 overflow-y-auto scrollbar-thin">
+              <!-- Lead card -->
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- Demo Logic & Script -->
+  <script>
+    // TENANT DATA ISOLATION (Mock Multi-Tenant Store)
+    const TENANTS = {
+      pima: {
+        id: "tenant_pima",
+        name: "Centro de Diagnóstico Automotriz PIMA",
+        subtitle: "Taller Mecánico Especializado • Izúcar",
+        avatar: "PA",
+        quick1: "🚗 'Ruido al frenar y Check Engine'",
+        quick2: "📅 'Quiero agendar para mañana 10am'",
+        systemPrompt: "Eres el Asistente Experto de Diagnóstico Automotriz PIMA. Filtra marca, modelo, año y falla principal con amabilidad técnica.",
+        leads: [],
+        conversation: [
+          {
+            sender: "bot",
+            text: "¡Hola! Bienvenido al Centro de Diagnóstico Automotriz PIMA. 🚗🔧\n\nSoy el asistente virtual oficial. ¿En qué podemos ayudarte hoy? (Diagnóstico por escáner, afinación, frenos o suspensión)."
+          }
+        ]
+      },
+      dental: {
+        id: "tenant_dental_anglo",
+        name: "Clínica Dental Anglo",
+        subtitle: "Odontología Integral & Ortodoncia • Izúcar",
+        avatar: "DA",
+        quick1: "🦷 'Me duele una muela del juicio'",
+        quick2: "✨ 'Costo de limpieza dental y cita'",
+        systemPrompt: "Eres la Asistente de Clínica Dental Anglo. Filtra si es urgencia por dolor, valoración de brackets o profilaxis.",
+        leads: [],
+        conversation: [
+          {
+            sender: "bot",
+            text: "¡Hola! Gracias por escribir a Clínica Dental Anglo. 🦷✨\n\nCuidamos tu sonrisa en Izúcar de Matamoros. ¿Deseas agendar una valoración o tienes alguna molestia urgente?"
+          }
+        ]
+      },
+      shukran: {
+        id: "tenant_shukran",
+        name: "Shukran Restaurante Libanés",
+        subtitle: "Cocina Tradicional Árabe & Eventos",
+        avatar: "SR",
+        quick1: "🍽️ 'Reservar mesa para 6 personas hoy'",
+        quick2: "🎉 'Cotizar banquete para 30 personas'",
+        systemPrompt: "Eres el Concierge de Shukran Restaurante. Administra reservaciones y paquetes para banquetes familiares.",
+        leads: [],
+        conversation: [
+          {
+            sender: "bot",
+            text: "¡Marhaba! Bienvenido a Shukran Restaurante. 🌿🍽️\n\n¿Deseas reservar una mesa, consultar nuestra carta de platillos árabes o cotizar un evento privado?"
+          }
+        ]
+      }
+    };
+
+    let activeTenantKey = 'pima';
+
+    function switchTenant(key) {
+      activeTenantKey = key;
+      const tenant = TENANTS[key];
+
+      // Update Header Buttons
+      ['pima', 'dental', 'shukran'].forEach(k => {
+        const btn = document.getElementById(`tenant-${k}`);
+        if(k === key) {
+          btn.className = "px-3 py-1.5 rounded-md text-xs font-semibold transition bg-emerald-600 text-white shadow-sm flex items-center gap-1.5";
+        } else {
+          btn.className = "px-3 py-1.5 rounded-md text-xs font-semibold transition text-slate-400 hover:text-white flex items-center gap-1.5";
+        }
+      });
+
+      // Update Namespace
+      document.getElementById('tenant-namespace').innerText = `ns:${tenant.id}`;
+      document.getElementById('bot-title').innerText = tenant.name;
+      document.getElementById('bot-subtitle').innerText = tenant.subtitle;
+      document.getElementById('bot-avatar').innerText = tenant.avatar;
+      document.getElementById('quick-btn-1').innerText = tenant.quick1;
+      document.getElementById('quick-btn-2').innerText = tenant.quick2;
+
+      // Update JSON Inspector
+      updateJsonPreview({
+        tenant_id: tenant.id,
+        status: "ACTIVE_ISOLATED_SESSION",
+        system_prompt: tenant.systemPrompt.substring(0, 40) + "..."
+      });
+
+      renderChat();
+      renderKanban();
+    }
+
+    function renderChat() {
+      const container = document.getElementById('chat-box');
+      const messages = TENANTS[activeTenantKey].conversation;
+      container.innerHTML = '';
+
+      messages.forEach(msg => {
+        const div = document.createElement('div');
+        const isBot = msg.sender === 'bot';
+        div.className = `max-w-[85%] rounded-2xl px-4 py-2.5 text-xs shadow-md ${
+          isBot 
+            ? 'bg-[#202c33] text-slate-100 self-start border border-slate-700/50 rounded-tl-none' 
+            : 'bg-[#005c4b] text-white self-end rounded-tr-none'
+        }`;
+        div.style.whiteSpace = 'pre-line';
+        div.innerText = msg.text;
+        container.appendChild(div);
+      });
+
+      container.scrollTop = container.scrollHeight;
+    }
+
+    function renderKanban() {
+      const tenant = TENANTS[activeTenantKey];
+      const colInbound = document.getElementById('column-inbound');
+      const colQualified = document.getElementById('column-qualified');
+      const colBooked = document.getElementById('column-booked');
+
+      colInbound.innerHTML = '';
+      colQualified.innerHTML = '';
+      colBooked.innerHTML = '';
+
+      let totalVal = 0;
+      let countIn = 0, countQu = 0, countBk = 0;
+
+      tenant.leads.forEach(lead => {
+        totalVal += lead.value;
+        const card = document.createElement('div');
+        card.className = "bg-slate-950/90 border border-slate-800 p-3 rounded-xl shadow hover:border-slate-700 transition transform animate-fade-in";
+        card.innerHTML = `
+          <div class="flex items-center justify-between text-[11px] mb-1">
+            <span class="font-bold text-slate-200">${lead.name}</span>
+            <span class="text-[10px] font-mono text-emerald-400 font-semibold">$${lead.value} MXN</span>
+          </div>
+          <div class="text-[11px] text-slate-400 mb-1.5 flex items-center gap-1">
+            <span class="text-slate-300">${lead.vehicle || lead.service}</span>
+          </div>
+          <div class="flex items-center justify-between text-[10px] pt-1.5 border-t border-slate-800/80">
+            <span class="text-slate-500 font-mono">${lead.phone}</span>
+            <span class="bg-${lead.tagColor}-500/10 text-${lead.tagColor}-400 border border-${lead.tagColor}-500/20 px-1.5 py-0.5 rounded text-[9px] font-medium">${lead.badge}</span>
+          </div>
+        `;
+
+        if (lead.status === 'inbound') {
+          colInbound.appendChild(card);
+          countIn++;
+        } else if (lead.status === 'qualified') {
+          colQualified.appendChild(card);
+          countQu++;
+        } else if (lead.status === 'booked') {
+          colBooked.appendChild(card);
+          countBk++;
+        }
+      });
+
+      if (countIn === 0) colInbound.innerHTML = '<div class="text-[11px] text-slate-500 italic p-3 text-center border border-dashed border-slate-800/80 rounded-xl">Sin prospectos en espera</div>';
+      if (countQu === 0) colQualified.innerHTML = '<div class="text-[11px] text-slate-500 italic p-3 text-center border border-dashed border-slate-800/80 rounded-xl">Sin prospectos calificados</div>';
+      if (countBk === 0) colBooked.innerHTML = '<div class="text-[11px] text-slate-500 italic p-3 text-center border border-dashed border-slate-800/80 rounded-xl">Sin citas confirmadas</div>';
+
+      document.getElementById('count-inbound').innerText = countIn;
+      document.getElementById('count-qualified').innerText = countQu;
+      document.getElementById('count-booked').innerText = countBk;
+      document.getElementById('pipeline-value').innerText = `$${totalVal.toLocaleString()} MXN`;
+    }
+
+    function sendQuickPrompt(index) {
+      const tenant = TENANTS[activeTenantKey];
+      const text = index === 1 ? tenant.quick1.replace(/^[^\s]+ /, '').replace(/['"]/g, '') : tenant.quick2.replace(/^[^\s]+ /, '').replace(/['"]/g, '');
+      document.getElementById('user-input').value = text;
+      handleUserSendMessage();
+    }
+
+    function detectServiceAndEntities(text, tenantKey) {
+      const lower = text.toLowerCase();
+      if (tenantKey === 'pima') {
+        if (lower.includes('escan') || lower.includes('escán') || lower.includes('scanner') || lower.includes('check') || lower.includes('testigo') || lower.includes('falla') || lower.includes('computador')) {
+          return {
+            serviceName: "Diagnóstico por Escáner Computarizado",
+            estimatedValue: 450,
+            category: "scanner"
+          };
+        }
+        if (lower.includes('freno') || lower.includes('balata') || lower.includes('disco') || lower.includes('frenar')) {
+          return {
+            serviceName: "Revisión y Servicio de Frenos",
+            estimatedValue: 850,
+            category: "brakes"
+          };
+        }
+        if (lower.includes('afinaci') || lower.includes('aceite') || lower.includes('bujia') || lower.includes('bujía') || lower.includes('inyector') || lower.includes('filtro')) {
+          return {
+            serviceName: "Afinación Mayor de Motor",
+            estimatedValue: 1850,
+            category: "tuneup"
+          };
+        }
+        if (lower.includes('suspensi') || lower.includes('amortiguador') || lower.includes('tronido') || lower.includes('vibraci')) {
+          return {
+            serviceName: "Diagnóstico de Suspensión y Dirección",
+            estimatedValue: 650,
+            category: "suspension"
+          };
+        }
+        return {
+          serviceName: "Diagnóstico Automotriz en Rampa",
+          estimatedValue: 450,
+          category: "general"
+        };
+      }
+
+      if (tenantKey === 'dental') {
+        if (lower.includes('limpieza') || lower.includes('profilaxis') || lower.includes('sarro') || lower.includes('mancha')) {
+          return {
+            serviceName: "Profilaxis y Limpieza con Ultrasonido",
+            estimatedValue: 500,
+            category: "cleaning"
+          };
+        }
+        if (lower.includes('muela') || lower.includes('dolor') || lower.includes('urgencia') || lower.includes('infecci') || lower.includes('inflam')) {
+          return {
+            serviceName: "Consulta de Urgencia y Valoración Dental",
+            estimatedValue: 400,
+            category: "urgency"
+          };
+        }
+        if (lower.includes('bracket') || lower.includes('ortodoncia') || lower.includes('chueco') || lower.includes('alinear')) {
+          return {
+            serviceName: "Valoración de Ortodoncia (Brackets)",
+            estimatedValue: 350,
+            category: "ortho"
+          };
+        }
+        if (lower.includes('blanquea') || lower.includes('estetic') || lower.includes('estétic')) {
+          return {
+            serviceName: "Blanqueamiento Dental Led",
+            estimatedValue: 1800,
+            category: "whitening"
+          };
+        }
+        return {
+          serviceName: "Valoración Odontológica Integral",
+          estimatedValue: 350,
+          category: "general"
+        };
+      }
+
+      // Shukran
+      if (lower.includes('degustaci') || lower.includes('menu') || lower.includes('menú') || lower.includes('carta') || lower.includes('platillo')) {
+        return {
+          serviceName: "Menú Degustación Árabe (2 personas)",
+          estimatedValue: 480,
+          category: "tasting"
+        };
+      }
+      if (lower.includes('banquete') || lower.includes('evento') || lower.includes('fiesta') || lower.includes('cumplea') || lower.includes('grupo')) {
+        return {
+          serviceName: "Cotización de Evento / Banquete",
+          estimatedValue: 2400,
+          category: "event"
+        };
+      }
+      return {
+        serviceName: "Reservación de Mesa Tradicional",
+        estimatedValue: 650,
+        category: "table"
+      };
+    }
+
+    function extractTimeMention(text) {
+      const lower = text.toLowerCase();
+      // Match patterns like "10am", "10:30am", "10 am", "10:00", "a las 10"
+      const match = lower.match(/(?:a las\s+)?(\d{1,2}(?::\d{2})?)\s*(am|pm)?/i);
+      if (match) {
+        let hourPart = match[1];
+        let ampm = match[2] ? match[2].toUpperCase() : '';
+        if (!ampm) {
+          const h = parseInt(hourPart.split(':')[0], 10);
+          if (h >= 8 && h <= 11) ampm = 'AM';
+          else if (h === 12) ampm = 'PM';
+          else if (h >= 1 && h <= 7) ampm = 'PM';
+          else ampm = 'AM';
+        }
+        if (!hourPart.includes(':')) {
+          hourPart = `${hourPart}:00`;
+        }
+        const day = lower.includes('hoy') ? 'Hoy' : 'Mañana';
+        return `${day} a las ${hourPart} ${ampm}`;
+      }
+      return null;
+    }
+
+    function handleUserSendMessage() {
+      const input = document.getElementById('user-input');
+      const text = input.value.trim();
+      if (!text) return;
+
+      const tenant = TENANTS[activeTenantKey];
+      tenant.conversation.push({ sender: 'user', text: text });
+      input.value = '';
+      renderChat();
+
+      // Orchestrator Telemetry Animation
+      triggerOrchestratorSteps(text);
+    }
+
+    function triggerOrchestratorSteps(userText) {
+      const tenant = TENANTS[activeTenantKey];
+      if (!tenant.stage) tenant.stage = 'INIT';
+
+      const badgeCoord = document.getElementById('badge-coordinator');
+      const badgeQual = document.getElementById('badge-qualifier');
+      const badgeSched = document.getElementById('badge-scheduler');
+      const badgeCrm = document.getElementById('badge-crm');
+      const typingInd = document.getElementById('typing-indicator');
+
+      typingInd.classList.remove('hidden');
+
+      if (tenant.stage === 'INIT') {
+        // Step 1: Coordinator Triages Inbound Query
+        badgeCoord.className = "w-2.5 h-2.5 rounded-full bg-cyan-400 animate-ping";
+        document.getElementById('status-coordinator').innerText = "Triaje: Lead Inbound nuevo...";
+
+        // Extraer servicio exacto y hora si fue especificada
+        const serviceInfo = detectServiceAndEntities(userText, activeTenantKey);
+        tenant.selectedService = serviceInfo;
+
+        const timeRequested = extractTimeMention(userText);
+        tenant.appointmentTime = timeRequested || "Mañana a las 10:30 AM";
+
+        // ETAPA 1 INMEDIATA: Crear lead en 'Inbound Reciente'
+        const newLead = {
+          id: `lead-${Date.now().toString().slice(-4)}`,
+          name: "Prospecto por Identificar",
+          phone: "+52 243 555 " + Math.floor(1000 + Math.random() * 9000),
+          vehicle: activeTenantKey === 'pima' ? "Vehículo en espera" : activeTenantKey === 'dental' ? "Paciente en espera" : "Mesa en espera",
+          service: serviceInfo.serviceName,
+          value: serviceInfo.estimatedValue,
+          status: "inbound", // <-- COLUMNA 1: INBOUND RECIENTE
+          time: timeRequested ? `${timeRequested} (Solicitado)` : "Recién ingresado",
+          badge: "1. En Cola Inbound",
+          tagColor: "cyan"
+        };
+        tenant.currentActiveLeadId = newLead.id;
+        tenant.leads.unshift(newLead);
+        renderKanban();
+
+        setTimeout(() => {
+          badgeCoord.className = "w-2 h-2 rounded-full bg-emerald-500";
+          document.getElementById('status-coordinator').innerText = "Intención: Servicio & Cotización";
+
+          // Step 2: Qualifier extracts vehicle/service & urgency
+          badgeQual.className = "w-2.5 h-2.5 rounded-full bg-amber-400 animate-ping";
+          document.getElementById('status-qualifier').innerText = `Entidad: ${serviceInfo.serviceName}`;
+
+          updateJsonPreview({
+            tenant: tenant.id,
+            stage: "SERVICE_INQUIRY",
+            message_received: userText,
+            extracted_entities: {
+              service_type: serviceInfo.serviceName,
+              category: serviceInfo.category,
+              suggested_time: tenant.appointmentTime,
+              urgency: "HIGH",
+              estimated_ticket_mxn: serviceInfo.estimatedValue
+            }
+          });
+        }, 600);
+
+        setTimeout(() => {
+          badgeQual.className = "w-2 h-2 rounded-full bg-emerald-500";
+          document.getElementById('status-qualifier').innerText = "Filtro BANT: Calificado (95/100)";
+
+          // ETAPA 2: Mover automáticamente de 'Inbound' a 'Calificado (Filtro BANT)'
+          const activeLead = tenant.leads.find(l => l.id === tenant.currentActiveLeadId);
+          if (activeLead) {
+            activeLead.status = "qualified"; // <-- COLUMNA 2: CALIFICADO
+            activeLead.badge = "2. Calificado BANT";
+            activeLead.tagColor = "amber";
+            activeLead.time = `${tenant.appointmentTime} (Propuesto)`;
+          }
+          renderKanban();
+
+          // Step 3: Scheduler queries available slots
+          badgeSched.className = "w-2.5 h-2.5 rounded-full bg-indigo-400 animate-ping";
+          document.getElementById('status-scheduler').innerText = `Slot libre: ${tenant.appointmentTime}`;
+        }, 1200);
+
+        setTimeout(() => {
+          badgeSched.className = "w-2 h-2 rounded-full bg-emerald-500";
+          badgeCrm.className = "w-2 h-2 rounded-full bg-emerald-500";
+          document.getElementById('status-crm').innerText = "Esperando nombre del cliente";
+
+          // Bot asks for name
+          let reply = "";
+          if (activeTenantKey === 'pima') {
+            reply = `¡Entendido perfectamente! Para tu servicio de ${serviceInfo.serviceName} tenemos libre un espacio ${tenant.appointmentTime.toLowerCase()} con el Ing. de turno.\n\n📍 Te dejamos apartado el lugar en taller PIMA. ¿A nombre de quién registramos la orden de servicio?`;
+          } else if (activeTenantKey === 'dental') {
+            reply = `Lamentamos la molestia dental. Con gusto te reservamos un espacio de valoración para ${serviceInfo.serviceName} ${tenant.appointmentTime.toLowerCase()} con nuestra especialista.\n\n¿Nos confirmas tu nombre completo para bloquear tu turno?`;
+          } else {
+            reply = `¡Excelente elección! Te reservamos tu espacio para ${serviceInfo.serviceName} ${tenant.appointmentTime.toLowerCase()} para que disfruten nuestras especialidades árabes.\n\n¿A nombre de quién dejamos la reservación?`;
+          }
+
+          tenant.conversation.push({ sender: 'bot', text: reply });
+          typingInd.classList.add('hidden');
+          tenant.stage = 'AWAITING_NAME';
+          renderChat();
+        }, 1800);
+
+      } else if (tenant.stage === 'AWAITING_NAME') {
+        // User provided their name!
+        let customerName = userText.replace(/^(mi nombre es|soy|a nombre de|me llamo|para|nombre)\s+/i, '').trim();
+        // Remove quotes if provided
+        customerName = customerName.replace(/['"]/g, '').trim();
+        if (customerName.length > 25) customerName = customerName.substring(0, 25);
+        if (!customerName) customerName = "Cliente Confirmado";
+        tenant.customerName = customerName;
+
+        badgeCoord.className = "w-2.5 h-2.5 rounded-full bg-cyan-400 animate-ping";
+        document.getElementById('status-coordinator').innerText = `Nombre detectado: ${customerName}`;
+
+        setTimeout(() => {
+          badgeCoord.className = "w-2 h-2 rounded-full bg-emerald-500";
+
+          // Scheduler books calendar event
+          badgeSched.className = "w-2.5 h-2.5 rounded-full bg-indigo-400 animate-ping";
+          document.getElementById('status-scheduler').innerText = "Bloqueando evento en Google Calendar...";
+        }, 600);
+
+        setTimeout(() => {
+          badgeSched.className = "w-2 h-2 rounded-full bg-emerald-500";
+          document.getElementById('status-scheduler').innerText = "Evento creado: EventID #98421";
+
+          // ETAPA 3: Mover automáticamente de 'Calificado' a 'Cita en Calendario'
+          badgeCrm.className = "w-2.5 h-2.5 rounded-full bg-emerald-400 animate-ping";
+          document.getElementById('status-crm').innerText = "Moviendo a 'Cita en Calendario'...";
+
+          const lead = tenant.leads.find(l => l.id === tenant.currentActiveLeadId) || tenant.leads[0];
+          if (lead) {
+            lead.name = customerName;
+            lead.status = "booked"; // <-- COLUMNA 3: CITA EN CALENDARIO
+            lead.badge = "3. Confirmado Google Calendar";
+            lead.tagColor = "emerald";
+            lead.time = `${tenant.appointmentTime} (Confirmado)`;
+          }
+          renderKanban();
+
+          const activeService = tenant.selectedService ? tenant.selectedService.serviceName : (activeTenantKey === 'pima' ? "Diagnóstico por Escáner Computarizado" : activeTenantKey === 'dental' ? "Valoración Dental" : "Reservación Tradicional");
+
+          updateJsonPreview({
+            tenant: tenant.id,
+            stage: "APPOINTMENT_CONFIRMED",
+            customer_name: customerName,
+            calendar: {
+              provider: "Google Calendar API",
+              event_id: "evt_" + Math.random().toString(36).substring(2, 9),
+              summary: `${activeService} - ${customerName}`,
+              time: tenant.appointmentTime,
+              status: "CONFIRMED"
+            },
+            notification_sent_to_owner: true
+          });
+
+          // Confirmation Reply
+          let reply = "";
+          if (activeTenantKey === 'pima') {
+            reply = `¡Listo, ${customerName}! 🚗🔧\n\nTu cita ha quedado confirmada formalmente:\n📅 Horario: ${tenant.appointmentTime}\n📍 Ubicación: Blvrd Josefa Ortiz de Domínguez #372, Izúcar\n🔍 Servicio: ${activeService}\n\nTe apartamos la Rampa #2. Te enviaremos un recordatorio interactivo por aquí 2 horas antes. ¿Tienes alguna pregunta adicional?`;
+          } else if (activeTenantKey === 'dental') {
+            reply = `¡Muchísimas gracias, ${customerName}! 🦷✨\n\nTu cita ha quedado confirmada en nuestra agenda:\n📅 Horario: ${tenant.appointmentTime}\n📍 Ubicación: Calle Emiliano Zapata No. 2, Izúcar\n🔍 Servicio: ${activeService}\n👩‍⚕️ Atención: Dra. Especialista en turno\n\nTe dejamos reservado el Sillón 1. ¡Te esperamos para cuidar tu salud dental!`;
+          } else {
+            reply = `¡Todo listo, ${customerName}! 🌿🍽️\n\nTu reservación ha quedado confirmada:\n📅 Horario: ${tenant.appointmentTime}\n📍 Ubicación: Av. Oaxaca #216, Izúcar\n🔍 Servicio: ${activeService}\n👥 Área: Mesa Asignada\n\nCuentas con 15 minutos de tolerancia para tu llegada. ¡Será un gusto recibirte en Shukran!`;
+          }
+
+          tenant.conversation.push({ sender: 'bot', text: reply });
+          typingInd.classList.add('hidden');
+          badgeCrm.className = "w-2 h-2 rounded-full bg-emerald-500";
+          document.getElementById('status-crm').innerText = "Cita Sincronizada OK";
+          tenant.stage = 'BOOKED';
+          renderChat();
+        }, 1500);
+
+      } else {
+        // STAGE 'BOOKED': El cliente ya tiene cita pero interactúa (reagendamiento, cotización específica, dudas)
+        const lower = userText.toLowerCase();
+        const name = tenant.customerName || "estimado cliente";
+
+        badgeCoord.className = "w-2.5 h-2.5 rounded-full bg-cyan-400 animate-ping";
+        document.getElementById('status-coordinator').innerText = "Analizando intención contextual...";
+
+        setTimeout(() => {
+          badgeCoord.className = "w-2 h-2 rounded-full bg-emerald-500";
+
+          let reply = "";
+
+          // -------------------------------------------------------------
+          // CASO A: SOLICITUD DE CAMBIO DE HORA / REAGENDAMIENTO
+          // -------------------------------------------------------------
+          const detectedNewTime = extractTimeMention(userText);
+          const isReschedule = detectedNewTime || lower.includes('cambiar') || lower.includes('cambio') || lower.includes('reagendar') || lower.includes('otra hora') || lower.includes('agendar para') || lower.includes('a las') || lower.includes('10am') || lower.includes('10:00');
+
+          if (isReschedule) {
+            const updatedTime = detectedNewTime || "Mañana a las 10:00 AM";
+            tenant.appointmentTime = updatedTime;
+
+            document.getElementById('status-coordinator').innerText = "Intención: RESCHEDULE_TIME";
+            badgeSched.className = "w-2.5 h-2.5 rounded-full bg-indigo-400 animate-ping";
+            document.getElementById('status-scheduler').innerText = `Reagendando a: ${updatedTime}...`;
+
+            // Actualizar tarjeta en Kanban
+            const lead = tenant.leads.find(l => l.id === tenant.currentActiveLeadId) || tenant.leads[0];
+            if (lead) {
+              lead.time = `${updatedTime} (Reagendado)`;
+              lead.badge = "3. Cita Reagendada";
+              renderKanban();
+            }
+
+            // Actualizar JSON
+            updateJsonPreview({
+              tenant: tenant.id,
+              stage: "APPOINTMENT_RESCHEDULED",
+              customer_name: name,
+              calendar: {
+                provider: "Google Calendar API",
+                event_id: "evt_resched_" + Math.random().toString(36).substring(2, 7),
+                previous_time: "Mañana 10:30 AM",
+                updated_time: updatedTime,
+                status: "RESCHEDULED_CONFIRMED"
+              },
+              notification_sent_to_owner: true
+            });
+
+            setTimeout(() => {
+              badgeSched.className = "w-2 h-2 rounded-full bg-emerald-500";
+              document.getElementById('status-scheduler').innerText = `Cita actualizada: ${updatedTime}`;
+            }, 600);
+
+            const activeService = tenant.selectedService ? tenant.selectedService.serviceName : (activeTenantKey === 'pima' ? "Diagnóstico por Escáner Computarizado" : activeTenantKey === 'dental' ? "Valoración Dental" : "Reservación Tradicional");
+
+            if (activeTenantKey === 'pima') {
+              reply = `¡Con gusto, ${name}! 🚗🔧 Hemos actualizado tu cita en nuestro calendario.\n\nTu nuevo horario queda formalmente confirmado para:\n📅 Horario: ${updatedTime}\n📍 Ubicación: Blvrd Josefa Ortiz de Domínguez #372, Izúcar\n🔍 Servicio: ${activeService}\n\nApartamos la Rampa #2 para ti. Te llegará un recordatorio por WhatsApp 2 horas antes. ¿Deseas consultar algo más?`;
+            } else if (activeTenantKey === 'dental') {
+              reply = `¡Con gusto, ${name}! 🦷✨ Actualizamos tu turno en la agenda médica.\n\nTu nuevo horario queda confirmado para:\n📅 Horario: ${updatedTime}\n📍 Ubicación: Calle Emiliano Zapata No. 2, Izúcar\n🔍 Servicio: ${activeService}\n\nDejamos reservado el Sillón 1. ¿Tienes alguna otra duda o consulta?`;
+            } else {
+              reply = `¡Con todo gusto, ${name}! 🌿🍽️ Hemos actualizado tu reservación.\n\nTu nuevo horario queda formalmente confirmado para:\n📅 Horario: ${updatedTime}\n📍 Ubicación: Av. Oaxaca #216, Izúcar\n👥 Área: Mesa Asignada\n\n¡Será un placer recibirte a esa hora! ¿Deseas agregar algún platillo especial?`;
+            }
+          }
+
+          // -------------------------------------------------------------
+          // CASO B: PRECIOS, COSTOS Y COTIZACIONES ESPECÍFICAS FICTICIAS
+          // -------------------------------------------------------------
+          else if (lower.includes('precio') || lower.includes('costo') || lower.includes('cuanto') || lower.includes('cuánto') || lower.includes('tarifa') || lower.includes('presupuesto') || lower.includes('sale') || lower.includes('cotiz') || lower.includes('cobran')) {
+            document.getElementById('status-coordinator').innerText = "RAG: Catálogo de Tarifas y Precios";
+
+            if (activeTenantKey === 'pima') {
+              // Precios PIMA
+              if (lower.includes('escan') || lower.includes('escán') || lower.includes('scanner') || (tenant.selectedService && tenant.selectedService.category === 'scanner')) {
+                reply = `Con gusto, ${name}. En Centro de Diagnóstico Automotriz PIMA el **Diagnóstico por Escáner Computarizado** tiene un costo de **$450 MXN**.\n\nIncluye:\n• Conexión con escáner profesional multimarcas (OBD-II).\n• Lectura profunda de módulos (Motor, Transmisión, Frenos ABS, Airbags).\n• Interpretación técnica de códigos de falla.\n• Borrado de testigos en tablero.\n• Entrega de reporte técnico impreso y digital por WhatsApp.\n\n💡 **Garantía y Promoción PIMA:** Si decides realizar la reparación de la falla con nosotros en el taller, ¡los **$450 MXN** del escaneo se te bonifican al 100% en tu nota final!\n\nAceptamos efectivo, transferencias SPEI y todas las tarjetas bancarias (hasta 3 MSI con tarjetas participantes). ¡Te esperamos ${tenant.appointmentTime}!`;
+              } else if (lower.includes('freno') || lower.includes('balata') || (tenant.selectedService && tenant.selectedService.category === 'brakes')) {
+                reply = `Con gusto, ${name}. Los costos del servicio de frenos en Taller PIMA son:\n\n• **Revisión, limpieza y ajuste preventivo (4 ruedas):** $650 MXN.\n• **Rectificado de discos o tambores:** $250 MXN por par.\n• **Cambio de balatas cerámicas premium (con purgado y mano de obra):** De $1,100 a $1,450 MXN (según modelo).\n\n💡 Incluye revisión de mangueras, nivel de líquido DOT 4 y prueba dinámica de frenado.`;
+              } else if (lower.includes('afinaci') || (tenant.selectedService && tenant.selectedService.category === 'tuneup')) {
+                reply = `Con gusto, ${name}. La **Afinación Mayor para motor 4 cilindros** tiene un costo de **$1,850 MXN**.\n\nIncluye:\n• 4 bujías de platino / iridio.\n• Lavado de inyectores por tina de ultrasonido y laboratorio.\n• Aceite sintético multigrado y filtro de aceite nuevo.\n• Filtro de aire y filtro de gasolina nuevos.\n• Lavado de cuerpo de aceleración y reprogramación de ralentí.`;
+              } else {
+                reply = `Con gusto, ${name}. En Taller PIMA manejamos precios transparentes y garantía por escrito:\n\n• **Diagnóstico por Escáner Computarizado:** $450 MXN (100% bonificable a la reparación).\n• **Servicio de Frenos:** Desde $650 MXN.\n• **Afinación Mayor (4 cil.):** $1,850 MXN.\n• **Diagnóstico de Suspensión:** $350 MXN.\n\nAceptamos efectivo, tarjetas y transferencia SPEI.`;
+              }
+            } else if (activeTenantKey === 'dental') {
+              // Precios Dental Anglo
+              if (lower.includes('limpieza') || lower.includes('profilaxis') || (tenant.selectedService && tenant.selectedService.category === 'cleaning')) {
+                reply = `Con gusto, ${name}. En Clínica Dental Anglo la **Limpieza Dental con Ultrasonido (Profilaxis)** tiene un costo de **$500 MXN**.\n\nIncluye:\n• Eliminación completa de sarro y placa bacteriana con cavitrón ultrasónico.\n• Pulido de esmalte con pasta profiláctica sabor menta.\n• Aplicación tópica de flúor remineralizante.\n• Valoración diagnóstica con cámara intraoral.`;
+              } else if (lower.includes('muela') || lower.includes('dolor') || lower.includes('urgencia') || (tenant.selectedService && tenant.selectedService.category === 'urgency')) {
+                reply = `Con gusto, ${name}. La **Consulta de Urgencia y Valoración Dental** tiene un costo de **$400 MXN**, e incluye la radiografía periapical digital para diagnosticar el origen del dolor y la receta de medicamentos para aliviar la molestia.\n\n• Extracciones simples: desde $600 MXN.\n• Muela del juicio: desde $1,400 MXN con anestesia digital sin dolor.\n\n💡 Si inicias el tratamiento el mismo día, ¡la consulta se te bonifica!`;
+              } else if (lower.includes('bracket') || lower.includes('ortodoncia') || (tenant.selectedService && tenant.selectedService.category === 'ortho')) {
+                reply = `Con gusto, ${name}. Para **Ortodoncia (Brackets)**:\n• Consulta de valoración y estudio fotográfico: **$350 MXN** (bonificable).\n• Pago inicial de colocación: $2,500 MXN.\n• Mensualidades fijas de control y ajuste: **$600 MXN**.\n\nContamos con brackets metálicos y estéticos de autoligado.`;
+              } else {
+                reply = `Con gusto, ${name}. Lista de tarifas principales en Clínica Dental Anglo:\n\n• **Valoración Odontológica:** $350 MXN.\n• **Limpieza con Ultrasonido:** $500 MXN.\n• **Resina estética:** $650 MXN.\n• **Extracción simple:** Desde $600 MXN.\n\nAceptamos todas las tarjetas y pagos con tarjeta de crédito.`;
+              }
+            } else {
+              // Precios Shukran Restaurante
+              if (lower.includes('degustaci') || lower.includes('menu') || lower.includes('menú') || (tenant.selectedService && tenant.selectedService.category === 'tasting')) {
+                reply = `Con gusto, ${name}. Nuestro **Menú Degustación Árabe para 2 personas** tiene un costo de **$480 MXN**.\n\nIncluye nuestras mejores especialidades:\n• 2 Kibbeh tradicionales de res con especias libanesas.\n• 4 Hojas de parra rellenas de arroz y carne.\n• Porción generosa de Hummus con aceite de oliva extra virgen.\n• Ensalada Tabule fresca con perejil y trigo bulgur.\n• Pan pita artesanal recién horneado.`;
+              } else if (lower.includes('banquete') || lower.includes('evento') || (tenant.selectedService && tenant.selectedService.category === 'event')) {
+                reply = `Con gusto, ${name}. Para eventos y reuniones contamos con paquetes desde **$220 MXN por comensal**.\n\nIncluye entrada libanesa, platillo fuerte tradicional (Shawarma o Arroz árabe con almendras y cordero), bebidas artesanales y café árabe aromatizado con cardamomo.`;
+              } else {
+                reply = `Con gusto, ${name}. El consumo promedio por comensal en Shukran es de **$220 a $350 MXN**. Nuestro popular **Menú Degustación para dos** cuesta **$480 MXN** y contamos con platillos individuales a la carta desde $135 MXN. Aceptamos efectivo y todas las tarjetas.`;
+              }
+            }
+          }
+
+          // -------------------------------------------------------------
+          // CASO C: SÍNTOMA VEHICULAR, MÉDICO O REPORTE EXTRA
+          // -------------------------------------------------------------
+          else if (lower.includes('ruido') || lower.includes('freno') || lower.includes('frenar') || lower.includes('check engine') || lower.includes('motor') || lower.includes('aceite') || lower.includes('afinaci') || lower.includes('llanta') || lower.includes('vibraci') || lower.includes('muela') || lower.includes('dolor') || lower.includes('terraza') || lower.includes('platillo')) {
+            document.getElementById('status-coordinator').innerText = "RAG: Anotando síntoma complementario...";
+
+            if (activeTenantKey === 'pima') {
+              reply = `¡Anotado de inmediato en tu orden de servicio, ${name}! 🚗🔧\n\nAgregamos el reporte de "${userText}" a tu cita de ${tenant.appointmentTime} para que el ingeniero revise los discos, balatas y el código del escáner en la Rampa #2.\n\n¿Hay algún otro síntoma que hayas notado en el auto?`;
+            } else if (activeTenantKey === 'dental') {
+              reply = `¡Anotado en tu expediente médico, ${name}! 🦷\n\nRegistramos "${userText}" para que la doctora enfoque la valoración clínica directamente en esa zona en tu turno de ${tenant.appointmentTime}.\n\n¿El malestar aumenta con alimentos fríos o calientes?`;
+            } else {
+              reply = `¡Con gusto, ${name}! 🍽️\n\nTomamos nota de tu solicitud sobre "${userText}" para tenerlo listo en tu mesa en tu cita de ${tenant.appointmentTime}.\n\n¿Requieres alguna atención especial adicional?`;
+            }
+
+            // Actualizar la tarjeta del lead con el síntoma adicional
+            const lead = tenant.leads.find(l => l.id === tenant.currentActiveLeadId) || tenant.leads[0];
+            if (lead) {
+              lead.service = `${lead.service} + ${userText.substring(0, 20)}`;
+              renderKanban();
+            }
+          }
+
+          // -------------------------------------------------------------
+          // CASO D: UBICACIÓN Y DIRECCIÓN
+          // -------------------------------------------------------------
+          else if (lower.includes('donde') || lower.includes('dónde') || lower.includes('ubicacion') || lower.includes('ubicación') || lower.includes('direccion') || lower.includes('dirección') || lower.includes('llegar') || lower.includes('mapa')) {
+            document.getElementById('status-coordinator').innerText = "RAG: Localización Geográfica";
+
+            if (activeTenantKey === 'pima') {
+              reply = `Estamos ubicados en Blvrd Josefa Ortiz de Domínguez #372, Izúcar de Matamoros. Puedes buscarnos en Google Maps como "Centro de Diagnóstico Automotriz PIMA". Contamos con estacionamiento y sala de espera con Wi-Fi.`;
+            } else if (activeTenantKey === 'dental') {
+              reply = `Nos encontramos en Calle Emiliano Zapata No. 2 (a media cuadra de la Carretera Internacional), Barrio San Juan Coahuixtla, Izúcar de Matamoros.`;
+            } else {
+              reply = `Estamos en Av. Oaxaca #216, Col. San Miguel, Izúcar de Matamoros. Contamos con área climatizada y estacionamiento propio.`;
+            }
+          }
+
+          // -------------------------------------------------------------
+          // CASO E: HORARIOS DE ATENCIÓN
+          // -------------------------------------------------------------
+          else if (lower.includes('horario') || lower.includes('hora') || lower.includes('abren') || lower.includes('cierran')) {
+            document.getElementById('status-coordinator').innerText = "RAG: Horarios Operativos";
+
+            if (activeTenantKey === 'pima') {
+              reply = `Nuestro horario de taller es de Lunes a Sábado de 8:30 AM a 6:30 PM. Tu cita está confirmada para ${tenant.appointmentTime}.`;
+            } else if (activeTenantKey === 'dental') {
+              reply = `Atendemos de Lunes a Sábado de 9:00 AM a 7:30 PM. Tu turno médico está confirmado para ${tenant.appointmentTime}.`;
+            } else {
+              reply = `Abrimos de Martes a Domingo de 1:00 PM a 10:00 PM. Tu mesa está reservada para ${tenant.appointmentTime}.`;
+            }
+          }
+
+          // -------------------------------------------------------------
+          // CASO F: AGRADECIMIENTO / CONFIRMACIÓN
+          // -------------------------------------------------------------
+          else if (lower.includes('gracias') || lower.includes('ok') || lower.includes('perfecto') || lower.includes('enterado') || lower.includes('sale') || lower.includes('va')) {
+            reply = `¡A ti, ${name}! Quedamos a tus órdenes y te esperamos para tu atención de ${tenant.appointmentTime}. ¡Que tengas un excelente día!`;
+          }
+
+          // -------------------------------------------------------------
+          // CASO G: FALLBACK INTELIGENTE
+          // -------------------------------------------------------------
+          else {
+            reply = `¡Enterado, ${name}! Tomamos nota de: "${userText}" para complementar tu atención de ${tenant.appointmentTime}. ¿Deseas consultar precios, formas de pago o ubicación?`;
+          }
+
+          tenant.conversation.push({ sender: 'bot', text: reply });
+          typingInd.classList.add('hidden');
+          renderChat();
+        }, 800);
+      }
+    }
+
+    function updateJsonPreview(data) {
+      document.getElementById('json-preview').innerText = JSON.stringify(data, null, 2);
+    }
+
+    function resetCurrentChat() {
+      const tenant = TENANTS[activeTenantKey];
+      tenant.stage = 'INIT';
+      delete tenant.customerName;
+      delete tenant.selectedService;
+      delete tenant.appointmentTime;
+      delete tenant.currentActiveLeadId;
+      tenant.leads = []; // Limpia tarjetas para empezar de cero
+      tenant.conversation = [
+        {
+          sender: "bot",
+          text: activeTenantKey === 'pima'
+            ? "¡Hola! Bienvenido al Centro de Diagnóstico Automotriz PIMA. 🚗🔧\n\nSoy el asistente virtual oficial. ¿En qué podemos ayudarte hoy?"
+            : activeTenantKey === 'dental'
+            ? "¡Hola! Gracias por escribir a Clínica Dental Anglo. 🦷✨\n\n¿Deseas agendar una valoración o tienes alguna molestia urgente?"
+            : "¡Marhaba! Bienvenido a Shukran Restaurante. 🌿🍽️\n\n¿Deseas reservar una mesa o consultar nuestro menú tradicional?"
+        }
+      ];
+      renderKanban();
+      renderChat();
+    }
+
+    // Init Lucide icons and page
+    document.addEventListener("DOMContentLoaded", () => {
+      lucide.createIcons();
+      switchTenant('pima');
+    });
+  </script>
+</body>
+</html>
+

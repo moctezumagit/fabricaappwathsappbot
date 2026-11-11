@@ -1,0 +1,30 @@
+# Archivos temporales y perfiles/capturas de pruebas
+temp/
+
+# Credenciales y variables de entorno
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*credentials*.json
+*service-account*.json
+secrets/
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dependencias y build
+node_modules/
+dist/
+build/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+

@@ -618,3 +618,16 @@ C:\Users\User\Documents\REPOSITORIOSANTIGRAVITY\fabricaappwathsappbot\
 * **Reportes:** `pruebas-personas/REPORTE-2026-12-04-R40.md`, `REPORTE-2026-12-04-R40-FIX.md`; transcripciones `pruebas-personas-2026-12-04-r40-verify/`.
 * **Conteo meta 20:** **0 de 20** (re-corrida tras arreglo).
 * **Siguiente:** paso 4 (plan Alex Dey, PARTES 4–5) y paso 5 (R41, PARTES 6–9) — **bloqueados: esas PARTES aún no han llegado.**
+---
+
+## 🔄 Sincronización GitHub — 2026-12-15 (laptop-nestor)
+- **Repositorio:** https://github.com/moctezumagit/fabricaappwathsappbot
+- **Rama:** `bot-v3-cierre`
+- **Fecha:** 2026-12-15
+- **Commit de cambios pendientes:** `be2cad9` (2044 archivos)
+- **Estado del push:** BLOQUEADO por autenticación GitHub en `laptop-nestor` (token `gh` inválido para `moctezumagit` y sin credenciales guardadas en Git Credential Manager; `could not read Username for 'https://github.com'`). Commit local listo para `git push -u origin bot-v3-cierre` tras re-autenticar.
+- **Exclusiones (no versionadas / permanecen solo en local):**
+  - Secretos y credenciales: `.env`, `google-service-account.json`, `*.pem`, `*.key`, `*.p12`, `*.pfx`, `*credentials*.json`, `*secret*.json`, `*token*.json`, `*cookies*`, `secrets/`.
+  - Medios pesados (audio/video): `presentacion-t17/*.wav` (6 archivos), `presentacion-t17/*.mp4` (3 archivos), y cualquier `*.mp4/*.wav/*.mov/*.avi/*.mkv/*.mp3`.
+  - Temporales, cachés, binarios y respaldos: `temp/` (perfiles CDP, `cap-setup.exe` 129 MB, `model.tflite` 35 MB, `*.zip` y `*.old`), `node_modules/`, `dist/`, `build/`, `*.log`.
+  - Repositorios externos anidados (evitar gitlinks): `auditoria-cerrador/cerradordewhatsApp/`, `auditoria-cerrador/whatsapp-agentkit/`.

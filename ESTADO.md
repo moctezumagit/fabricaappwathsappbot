@@ -625,7 +625,7 @@ C:\Users\User\Documents\REPOSITORIOSANTIGRAVITY\fabricaappwathsappbot\
 - **Rama:** `bot-v3-cierre`
 - **Fecha:** 2026-12-15
 - **Commit de cambios pendientes:** `be2cad9` (2044 archivos)
-- **Estado del push:** BLOQUEADO por autenticación GitHub en `laptop-nestor` (token `gh` inválido para `moctezumagit` y sin credenciales guardadas en Git Credential Manager; `could not read Username for 'https://github.com'`). Commit local listo para `git push -u origin bot-v3-cierre` tras re-autenticar.
+- **Estado del push:** Subido correctamente a `origin/bot-v3-cierre` el 2026-12-15 (commit principal `be2cad9`, 2 044 archivos; validado en remoto).
 - **Exclusiones (no versionadas / permanecen solo en local):**
   - Secretos y credenciales: `.env`, `google-service-account.json`, `*.pem`, `*.key`, `*.p12`, `*.pfx`, `*credentials*.json`, `*secret*.json`, `*token*.json`, `*cookies*`, `secrets/`.
   - Medios pesados (audio/video): `presentacion-t17/*.wav` (6 archivos), `presentacion-t17/*.mp4` (3 archivos), y cualquier `*.mp4/*.wav/*.mov/*.avi/*.mkv/*.mp3`.

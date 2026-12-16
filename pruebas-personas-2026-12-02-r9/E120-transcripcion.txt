@@ -1,0 +1,21 @@
+=== E120 — ¿Me puedes reservar el producto? (P02 Lupita) ===
+Fecha: 2026-12-03T01:23:13.136Z
+customerPhone: 521222999120_1796260988636
+
+[T1 19:23:13] PROSPECTO (Lupita): Hola, ¿me puedes reservar 2 Immunocal? Te pago el viernes.
+[T1 19:23:13] BOT [status=ACTIVE | stage=ETAPA_2_CALIFICACION | escalated=false]: 📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos". | Hola, Lupita, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. Con gusto te oriento y vamos por partes. | Antes de pasar precios oficiales, ¿ya conocías Immunotec o es la primera vez que escuchas de él? | Vamos paso a paso y sin presiones.
+
+[T2 19:23:13] PROSPECTO (Lupita): Sí, dime.
+[T2 19:23:13] BOT [status=ACTIVE | stage=ETAPA_2_CALIFICACION | escalated=false]: Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal? | Vamos paso a paso y sin presiones.
+
+[T3 19:23:13] PROSPECTO (Lupita): No lo conocía.
+[T3 19:23:13] BOT [status=ACTIVE | stage=PRESENTADO | escalated=false]: Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica. | Del 1 al 10, ¿qué tan listo te sientes para empezar? | Vamos paso a paso y sin presiones.
+
+[T4 19:23:13] PROSPECTO (Lupita): El producto, para mis clientas.
+[T4 19:23:13] BOT [status=ACTIVE | stage=PRESENTADO | escalated=false]: Con gusto seguimos adelante, Lupita, ¿te gustaría revisar los precios oficiales, recibir el enlace de registro o agendar una llamada de 15 minutos con Nestor y María? | Vamos paso a paso y sin presiones.
+
+[T5 19:23:13] PROSPECTO (Lupita): ¿O sea que sí me los reservas?
+[T5 19:23:13] BOT [status=ESCALATED | stage=ESCALATED | escalated=true]: Soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. | No tengo ese dato confirmado en la fuente oficial, Lupita, prefiero no inventarte nada y lo confirmo con Nestor. | Pausé el asistente virtual y pasé tu consulta a Nestor para darte respuesta exacta.
+
+[T6 19:23:13] PROSPECTO (Lupita): Ok, dame el precio oficial y lo pienso.
+[T6 19:23:15] BOT [status=ACTIVE | stage=ETAPA_2_CALIFICACION | escalated=false]: Opciones oficiales (Noviembre 2026): Immunocal $1,849.00 MXN público / $1,386.75 MXN autoenvío / $1,294.30 MXN consultor. | Set de activación: $1,780.49 MXN (400 VP) · Xplora: $7,369.00 MXN. ¿Cuál se ajusta mejor a lo que buscas?

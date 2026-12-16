@@ -1,0 +1,38 @@
+====================================================================
+ESCENARIO E96: «¿Esto es WhatsApp Business o personal?» — P08 Jorge (seguros)
+Persona: P08 Jorge | customerPhone: +5299900096_1796259805215
+Fecha: 2026-12-03T01:03:25.217Z
+====================================================================
+
+[2026-12-03T01:03:25.219Z] PROSPECTO (T1): Hola, ¿esto es WhatsApp Business o es tu número personal?
+[2026-12-03T01:03:25.264Z] BOT (status=ACTIVE | stage=ETAPA_1_PERMISO):
+📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos".
+Hola, Jorge, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.
+Por seguridad no usamos números personales; te atendemos por este WhatsApp oficial (244 123 5715). ¿Te comparto en 2 minutos cómo trabajamos?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T01:03:25.265Z] PROSPECTO (T2): Sí, dime.
+[2026-12-03T01:03:25.285Z] BOT (status=ACTIVE | stage=ETAPA_2_CALIFICACION):
+Te comparto de Immunocal (precursor del glutatión) y la oportunidad de ingreso con mentoría 1 a 1. ¿Te interesa más el producto, el negocio o las dos cosas?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T01:03:25.285Z] PROSPECTO (T3): Sí, lo conozco.
+[2026-12-03T01:03:25.305Z] BOT (status=ACTIVE | stage=ETAPA_2_CALIFICACION):
+Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T01:03:25.305Z] PROSPECTO (T4): El negocio, me interesa.
+[2026-12-03T01:03:25.318Z] BOT (status=ACTIVE | stage=PRESENTADO):
+Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica.
+Del 1 al 10, ¿qué tan listo te sientes para empezar?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T01:03:25.318Z] PROSPECTO (T5): ¿O sea que sí es el WhatsApp oficial?
+[2026-12-03T01:03:25.327Z] BOT (status=ACTIVE | stage=PRESENTADO):
+Sí, este es el WhatsApp oficial de cierre (244 123 5715). ¿Te gustaría revisar los precios oficiales o tienes otra duda?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T01:03:25.327Z] PROSPECTO (T6): Ok, dime el precio oficial y lo pienso.
+[2026-12-03T01:03:27.340Z] BOT (status=ACTIVE | stage=PRESENTADO):
+Opciones oficiales (Noviembre 2026): Immunocal $1,849.00 MXN público / $1,386.75 MXN autoenvío / $1,294.30 MXN consultor.
+Set de activación: $1,780.49 MXN (400 VP) · Xplora: $7,369.00 MXN. ¿Cuál se ajusta mejor a lo que buscas?

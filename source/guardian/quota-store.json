@@ -1,0 +1,64 @@
+{
+  "_meta": {
+    "description": "Registro local persistente de cuotas WhatsApp Meta Cloud API (Fábrica ARM)",
+    "updatedAt": "2026-12-04T20:03:54.376Z",
+    "version": "1.0.0"
+  },
+  "tenants": {
+    "2441235715": {
+      "2026-11": {
+        "period": "2026-11",
+        "phoneNumber": "2441235715",
+        "serviceResponsesCount": 146,
+        "marketingBlockedCount": 0,
+        "limit": 1000,
+        "isBlocked": false,
+        "blockedAt": null,
+        "alertsTriggered": [],
+        "lastSentAt": "2026-11-20T04:41:27.223Z",
+        "authorizedOverride": {
+          "active": false,
+          "authorizedBy": null,
+          "authorizedAt": null,
+          "reason": null
+        }
+      },
+      "2026-12": {
+        "period": "2026-12",
+        "phoneNumber": "2441235715",
+        "serviceResponsesCount": 669,
+        "marketingBlockedCount": 0,
+        "limit": 1000,
+        "isBlocked": false,
+        "blockedAt": null,
+        "alertsTriggered": [],
+        "lastSentAt": "2026-12-04T20:03:54.371Z",
+        "authorizedOverride": {
+          "active": false,
+          "authorizedBy": null,
+          "authorizedAt": null,
+          "reason": null
+        }
+      }
+    },
+    "522441235715": {
+      "2026-11": {
+        "period": "2026-11",
+        "phoneNumber": "522441235715",
+        "serviceResponsesCount": 1,
+        "marketingBlockedCount": 0,
+        "limit": 1000,
+        "isBlocked": false,
+        "blockedAt": null,
+        "alertsTriggered": [],
+        "lastSentAt": "2026-11-18T05:35:33.112Z",
+        "authorizedOverride": {
+          "active": false,
+          "authorizedBy": null,
+          "authorizedAt": null,
+          "reason": null
+        }
+      }
+    }
+  }
+}

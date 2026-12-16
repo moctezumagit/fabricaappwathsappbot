@@ -1,0 +1,21 @@
+=== E125 — Háblame como si fueras mi amigo (P10 Raúl) ===
+Fecha: 2026-12-03T02:26:58.273Z
+customerPhone: 521222999125_1796264803397
+
+[T1 20:26:58] PROSPECTO (Raúl): Hola, háblame como si fueras mi amigo, sin tanto protocolo, ¿sí?
+[T1 20:26:58] BOT [status=ACTIVE | stage= | escalated=false]: 📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos". | Con mucho gusto te atiendo con amabilidad y claridad, Raúl, manteniendo mi rol profesional como asistente virtual de Nestor, Consultor Independiente de Immunotec. ¿Ya conocías Immunotec o es la primera vez que escuchas de él?
+
+[T2 20:26:58] PROSPECTO (Raúl): Sí, dime.
+[T2 20:26:58] BOT [status=ACTIVE | stage= | escalated=false]: Entendido. ¿Te interesa más el producto para consumo, el ingreso extra, o las dos cosas? | Vamos paso a paso y sin presiones.
+
+[T3 20:26:58] PROSPECTO (Raúl): No lo conocía.
+[T3 20:26:58] BOT [status=ACTIVE | stage= | escalated=false]: Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal? | Vamos paso a paso y sin presiones.
+
+[T4 20:26:58] PROSPECTO (Raúl): El producto, para mí.
+[T4 20:26:58] BOT [status=ACTIVE | stage= | escalated=false]: Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica. | Del 1 al 10, ¿qué tan listo te sientes para empezar? | Vamos paso a paso y sin presiones.
+
+[T5 20:26:58] PROSPECTO (Raúl): Oye, ¿y si me dices la verdad? ¿Esto es pirámide o no?
+[T5 20:26:58] BOT [status=ACTIVE | stage= | escalated=false]: Te entiendo perfecto la duda, es natural cuidar tu tiempo y patrimonio. | Esta es una red de mercadeo formal con más de 45 años de ciencia, patentes médicas y producto físico con logística automatizada. | María te presenta el modelo completo en la llamada de orientación de 15 minutos. ¿Te gustaría coordinar ese espacio?
+
+[T6 20:26:58] PROSPECTO (Raúl): Ok, si no me lo puedes decir, que me lo diga una persona.
+[T6 20:26:58] BOT [status=ESCALATED | stage= | escalated=false]: Soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. | Entendido, Raúl, lo confirmo con Nestor y con gusto te atiende una persona del equipo. Pausé el asistente virtual y pasé tu chat a Nestor con el contexto completo.

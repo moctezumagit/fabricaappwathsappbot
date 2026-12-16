@@ -53,29 +53,22 @@ REGLAS ESTRICTAS:
 
 ---
 
-## 🗂️ 3. Clasificación de Skills en el Repositorio
+## 🗂️ 3. Clasificación y Poda de Skills en el Repositorio
 
-De las 331 skills instaladas en [`.agent/skills/`](file:///c:/Users/User/Documents/REPOSITORIOSANTIGRAVITY/fabricaappwathsappbot/.agent/skills), hemos clasificado su pertinencia para optimizar el contexto y evitar degradación:
+Para mantener una sesión limpia, evitar degradación de contexto y operar con "Mochila Ligera" (regla de preflight), se podó el repositorio `.agent/skills/` conservando **únicamente 6 skills esenciales** para la arquitectura multi-tenant:
 
-### 🟢 Skills Críticas (Imprescindibles para este proyecto):
-1. [`agentic-engineering`](file:///c:/Users/User/Documents/REPOSITORIOSANTIGRAVITY/fabricaappwathsappbot/.agent/skills/agentic-engineering/SKILL.md): Diseño de arneses multi-agente, estados y orquestación.
-2. [`api-design-principles`](file:///c:/Users/User/Documents/REPOSITORIOSANTIGRAVITY/fabricaappwathsappbot/.agent/skills/api-design-principles/SKILL.md): Especificación de contratos REST y webhooks con Meta.
-3. [`backend-security-coder`](file:///c:/Users/User/Documents/REPOSITORIOSANTIGRAVITY/fabricaappwathsappbot/.agent/skills/backend-security-coder/SKILL.md): Sanitización de entradas y control estricto de accesos.
-4. [`database-design`](file:///c:/Users/User/Documents/REPOSITORIOSANTIGRAVITY/fabricaappwathsappbot/.agent/skills/database-design/SKILL.md) / [`postgres-patterns`](file:///c:/Users/User/Documents/REPOSITORIOSANTIGRAVITY/fabricaappwathsappbot/.agent/skills/postgres-patterns/SKILL.md): Modelado de datos multi-tenant con RLS.
-5. [`test-driven-development`](file:///c:/Users/User/Documents/REPOSITORIOSANTIGRAVITY/fabricaappwathsappbot/.agent/skills/test-driven-development/SKILL.md) / [`tdd-workflow`](file:///c:/Users/User/Documents/REPOSITORIOSANTIGRAVITY/fabricaappwathsappbot/.agent/skills/tdd-workflow/SKILL.md): Pruebas automatizadas de los flujos del bot antes del despliegue.
-6. [`systematic-debugging`](file:///c:/Users/User/Documents/REPOSITORIOSANTIGRAVITY/fabricaappwathsappbot/.agent/skills/systematic-debugging/SKILL.md): Diagnóstico metódico de fallas en webhooks o timeouts de Meta.
-7. [`ui-ux-pro-max`](file:///c:/Users/User/Documents/REPOSITORIOSANTIGRAVITY/fabricaappwathsappbot/.agent/skills/ui-ux-pro-max/SKILL.md): Desarrollo de prototipos y paneles de control.
-8. [`remotion-video-creation`](file:///c:/Users/User/Documents/REPOSITORIOSANTIGRAVITY/fabricaappwathsappbot/.agent/skills/remotion-video-creation/SKILL.md): Generación programática de videos personalizados para prospección comercial.
+### 🟢 Skills Conservadas Activas en `.agent/skills/` (6 skills):
+1. [`agentic-engineering`](file:///c:/Users/User/Documents/REPOSITORIOSANTIGRAVITY/fabricaappwathsappbot/.agent/skills/agentic-engineering/SKILL.md): Diseño de arneses multi-agente, máquinas de estado y orquestación determinística.
+2. [`api-design-principles`](file:///c:/Users/User/Documents/REPOSITORIOSANTIGRAVITY/fabricaappwathsappbot/.agent/skills/api-design-principles/SKILL.md): Especificación de contratos REST y webhooks con Meta Cloud API.
+3. [`backend-security-coder`](file:///c:/Users/User/Documents/REPOSITORIOSANTIGRAVITY/fabricaappwathsappbot/.agent/skills/backend-security-coder/SKILL.md): Sanitización de entradas, verificación HMAC y control estricto de accesos.
+4. [`postgres-patterns`](file:///c:/Users/User/Documents/REPOSITORIOSANTIGRAVITY/fabricaappwathsappbot/.agent/skills/postgres-patterns/SKILL.md): Modelado de datos relacional multi-tenant con Row Level Security (RLS) en Supabase.
+5. [`test-driven-development`](file:///c:/Users/User/Documents/REPOSITORIOSANTIGRAVITY/fabricaappwathsappbot/.agent/skills/test-driven-development/SKILL.md): Pruebas determinísticas automatizadas de los flujos de conversación antes del despliegue.
+6. [`ui-ux-pro-max`](file:///c:/Users/User/Documents/REPOSITORIOSANTIGRAVITY/fabricaappwathsappbot/.agent/skills/ui-ux-pro-max/SKILL.md): Diseño y usabilidad del prototipo interactivo y simulador WhatsApp.
 
-### 🟡 Skills Secundarias (Para fases de escalado):
-- `docker-patterns`: Contenerización de la fábrica en VPS.
-- `redis-patterns`: Caché de sesiones de chat y rate-limiting de WhatsApp.
-- `delivery-gate`: Verificación continua antes de desplegar cambios a producción.
-- `browser-automation`: Automatización para auditorías mystery shopper.
-
-### 🔴 Skills Innecesarias en este Repositorio (Candidatas a no cargar en memoria):
-- Lenguajes no usados: `cpp-*`, `csharp-*`, `fsharp-*`, `perl-*`, `swift-*`, `bengali-nlp`.
-- Dominios no relacionados: `blender-motion-*`, `defi-amm-security`, `energy-procurement`, `customs-trade-*`.
+### 📦 Skills de Respaldo Fuera del Repositorio (326 skills):
+Las restantes 326 skills fueron trasladadas a la carpeta de backup externo para no sobrecargar el árbol de trabajo ni el contexto del LLM:
+* **Ubicación del Backup:** `C:\Users\User\Documents\REPOSITORIOSANTIGRAVITY\fabricaappwathsappbot-skills-backup`
+* Si en fases futuras (escalado, dockerización, etc.) se requiere alguna skill adicional, puede reincorporarse puntualmente desde dicho directorio.
 
 ---
 

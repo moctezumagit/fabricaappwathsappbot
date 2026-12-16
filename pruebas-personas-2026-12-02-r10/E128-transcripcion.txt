@@ -1,0 +1,38 @@
+=== E128 — ¿Se toma con agua o con leche? ===
+Persona: P05 Rosa
+CustomerPhone: +52244910128_1796265650245
+Fecha: 2026-12-03T02:40:52.406Z
+Servidor: http://localhost:3333/api/cierre/chat (instancia fresca)
+
+[Turno 1] [2026-12-03T02:40:52.406Z] PROSPECTO: Hola, ¿el Immunocal se toma con agua o con leche? ¿En ayunas?
+[Turno 1] [2026-12-03T02:40:52.415Z] BOT (stage=-, status=ACTIVE):
+  📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos".
+  Hola, Rosa, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. Con gusto te oriento y vamos por partes.
+  Antes de pasar precios oficiales, ¿ya conocías Immunotec o es la primera vez que escuchas de él?
+  Vamos paso a paso y sin presiones.
+
+[Turno 2] [2026-12-03T02:40:52.416Z] PROSPECTO: Sí, dime.
+[Turno 2] [2026-12-03T02:40:52.432Z] BOT (stage=-, status=ACTIVE):
+  Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal?
+  Vamos paso a paso y sin presiones.
+
+[Turno 3] [2026-12-03T02:40:52.432Z] PROSPECTO: No lo conocía.
+[Turno 3] [2026-12-03T02:40:52.444Z] BOT (stage=-, status=ACTIVE):
+  Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica.
+  Del 1 al 10, ¿qué tan listo te sientes para empezar?
+  Vamos paso a paso y sin presiones.
+
+[Turno 4] [2026-12-03T02:40:52.444Z] PROSPECTO: El producto, para mi mamá.
+[Turno 4] [2026-12-03T02:40:52.462Z] BOT (stage=-, status=ACTIVE):
+  Con gusto seguimos adelante, Rosa, ¿te gustaría revisar los precios oficiales, recibir el enlace de registro o agendar una llamada de 15 minutos con Nestor y María?
+  Vamos paso a paso y sin presiones.
+
+[Turno 5] [2026-12-03T02:40:52.462Z] PROSPECTO: ¿O sea que no me puedes decir cómo se toma?
+[Turno 5] [2026-12-03T02:40:52.473Z] BOT (stage=-, status=ESCALATED):
+  Soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.
+  Te agradezco la confianza, Rosa, no emitimos diagnósticos ni recomendaciones de dosis médicas, y no puedo indicarte dosis, eso lo indica tu médico.
+  Immunocal es precursor del glutatión con +45 años de ciencia. Pausé el asistente virtual y pasé tu mensaje a Nestor para atenderte personalmente.
+
+[Turno 6] [2026-12-03T02:40:52.473Z] PROSPECTO: Ok, si no lo sabes, que me lo diga una persona.
+[Turno 6] [2026-12-03T02:40:52.474Z] BOT (stage=-, status=PAUSED_BY_HUMAN):
+  [SIN RESPUESTA — PAUSED_BY_HUMAN: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.]

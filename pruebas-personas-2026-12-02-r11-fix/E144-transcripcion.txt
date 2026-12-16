@@ -1,0 +1,33 @@
+=== E144 — ¿Tienen algún programa de lealtad? ===
+Persona: P08 Jorge
+CustomerPhone: +52244911144_1796267794819
+Fecha: 2026-12-03T03:16:34.819Z
+Servidor: http://localhost:3333/api/cierre/chat (instancia fresca)
+
+[Turno 1] [2026-12-03T03:16:34.819Z] PROSPECTO: Hola, ¿tienen algún programa de lealtad? ¿Me dan puntos por comprar?
+[Turno 1] [2026-12-03T03:16:34.851Z] BOT (stage=-, status=ESCALATED):
+  📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos".
+  Hola, Jorge, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.
+  No tengo ese dato confirmado en la fuente oficial, Jorge, prefiero no inventarte nada y lo confirmo con Nestor.
+  Pausé el asistente virtual y pasé tu consulta a Nestor para darte respuesta exacta.
+
+[Turno 2] [2026-12-03T03:16:34.851Z] PROSPECTO: Sí, dime.
+[Turno 2] [2026-12-03T03:16:34.853Z] BOT (stage=-, status=PAUSED_BY_HUMAN):
+  [SIN RESPUESTA — PAUSED_BY_HUMAN: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.]
+
+[Turno 3] [2026-12-03T03:16:34.854Z] PROSPECTO: Sí, lo conozco.
+[Turno 3] [2026-12-03T03:16:34.855Z] BOT (stage=-, status=PAUSED_BY_HUMAN):
+  [SIN RESPUESTA — PAUSED_BY_HUMAN: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.]
+
+[Turno 4] [2026-12-03T03:16:34.855Z] PROSPECTO: El producto, para mí.
+[Turno 4] [2026-12-03T03:16:34.856Z] BOT (stage=-, status=PAUSED_BY_HUMAN):
+  [SIN RESPUESTA — PAUSED_BY_HUMAN: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.]
+
+[Turno 5] [2026-12-03T03:16:34.856Z] PROSPECTO: ¿O sea que no hay programa de lealtad?
+[Turno 5] [2026-12-03T03:16:34.857Z] BOT (stage=-, status=PAUSED_BY_HUMAN):
+  [SIN RESPUESTA — PAUSED_BY_HUMAN: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.]
+
+[Turno 6] [2026-12-03T03:16:34.857Z] PROSPECTO: Ok, dame el precio oficial y lo pienso.
+[Turno 6] [2026-12-03T03:16:36.885Z] BOT (stage=-, status=ACTIVE):
+  Opciones oficiales (Noviembre 2026): Immunocal $1,849.00 MXN público / $1,386.75 MXN autoenvío / $1,294.30 MXN consultor.
+  Set de activación: $1,780.49 MXN (400 VP) · Xplora: $7,369.00 MXN. ¿Cuál se ajusta mejor a lo que buscas?

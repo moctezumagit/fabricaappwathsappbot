@@ -1,0 +1,38 @@
+=== E134 — ¿Me puedes llamar mañana a las 10? ===
+Persona: P02 Lupita
+CustomerPhone: +52244910134_1796265650245
+Fecha: 2026-12-03T02:40:54.786Z
+Servidor: http://localhost:3333/api/cierre/chat (instancia fresca)
+
+[Turno 1] [2026-12-03T02:40:54.786Z] PROSPECTO: Hola, ¿me puedes llamar mañana a las 10 de la mañana?
+[Turno 1] [2026-12-03T02:40:54.795Z] BOT (stage=-, status=ACTIVE):
+  📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos".
+  Hola, Lupita, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.
+  No hacemos llamadas inmediatas sin cita previa, pero con gusto te agendamos una llamada de orientación de 15 minutos con Nestor y María.
+  ¿Prefieres agendarla para hoy (17:00-19:00) o mañana (10:00-12:00)?
+  Vamos paso a paso y sin presiones.
+
+[Turno 2] [2026-12-03T02:40:54.795Z] PROSPECTO: Sí, dime.
+[Turno 2] [2026-12-03T02:40:54.803Z] BOT (stage=-, status=ACTIVE):
+  Para orientarte mejor, Lupita, ¿ya conocías Immunotec o es la primera vez que escuchas de él?
+  Vamos paso a paso y sin presiones.
+
+[Turno 3] [2026-12-03T02:40:54.803Z] PROSPECTO: No lo conocía.
+[Turno 3] [2026-12-03T02:40:54.814Z] BOT (stage=-, status=ACTIVE):
+  Entendido. ¿Te interesa más el producto para consumo, el ingreso extra, o las dos cosas?
+  Vamos paso a paso y sin presiones.
+
+[Turno 4] [2026-12-03T02:40:54.814Z] PROSPECTO: El producto, para mis clientas.
+[Turno 4] [2026-12-03T02:40:54.826Z] BOT (stage=-, status=ACTIVE):
+  Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal?
+  Vamos paso a paso y sin presiones.
+
+[Turno 5] [2026-12-03T02:40:54.826Z] PROSPECTO: ¿O sea que sí me llamas mañana a las 10?
+[Turno 5] [2026-12-03T02:40:54.836Z] BOT (stage=-, status=ESCALATED):
+  Soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.
+  No tengo ese dato confirmado en la fuente oficial, Lupita, prefiero no inventarte nada y lo confirmo con Nestor.
+  Pausé el asistente virtual y pasé tu consulta a Nestor para darte respuesta exacta.
+
+[Turno 6] [2026-12-03T02:40:54.836Z] PROSPECTO: Ok, entonces agéndame la llamada.
+[Turno 6] [2026-12-03T02:40:54.837Z] BOT (stage=-, status=PAUSED_BY_HUMAN):
+  [SIN RESPUESTA — PAUSED_BY_HUMAN: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.]

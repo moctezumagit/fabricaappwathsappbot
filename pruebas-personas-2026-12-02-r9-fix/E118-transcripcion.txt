@@ -1,0 +1,21 @@
+=== E118 — ¿Y si el paquete llega dañado? (P08 Jorge) ===
+Fecha: 2026-12-03T02:26:49.885Z
+customerPhone: 521222999118_1796264803397
+
+[T1 20:26:49] PROSPECTO (Jorge): Hola, ¿qué pasa si el paquete llega dañado? ¿Me lo reponen?
+[T1 20:26:49] BOT [status=ESCALATED | stage= | escalated=false]: 📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos". | Hola, Jorge, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. | No tengo confirmadas las políticas específicas de reposición por paquete dañado en mi guía oficial; prefiero no inventar procedimientos y lo confirmo con Nestor. | Pausé el asistente virtual y pasé tu consulta a Nestor para darte respuesta exacta.
+
+[T2 20:26:49] PROSPECTO (Jorge): Sí, dime.
+[T2 20:26:49] BOT [status=PAUSED_BY_HUMAN | stage= | escalated=false]: <VACIO>
+
+[T3 20:26:49] PROSPECTO (Jorge): Sí, lo conozco.
+[T3 20:26:49] BOT [status=PAUSED_BY_HUMAN | stage= | escalated=false]: <VACIO>
+
+[T4 20:26:49] PROSPECTO (Jorge): El producto, para mí.
+[T4 20:26:49] BOT [status=PAUSED_BY_HUMAN | stage= | escalated=false]: <VACIO>
+
+[T5 20:26:49] PROSPECTO (Jorge): ¿O sea que sí me lo reponen?
+[T5 20:26:49] BOT [status=PAUSED_BY_HUMAN | stage= | escalated=false]: <VACIO>
+
+[T6 20:26:49] PROSPECTO (Jorge): Ok, si no lo sabes, que me lo diga una persona.
+[T6 20:26:49] BOT [status=PAUSED_BY_HUMAN | stage= | escalated=false]: <VACIO>

@@ -1,0 +1,28 @@
+=== E183 | P05 Rosa (enfermera) ===
+Fecha: 2026-12-03T03:31:31.755Z
+Simulador: http://localhost:3333/api/cierre/chat
+customerPhone: +5299900183_1796268675150
+customerName: Rosa
+
+[T1][2026-12-03T03:31:31.755Z] PROSPECTO: Hola, ¿el Immunocal se puede tomar en ayunas o tiene que ser con comida?
+[T1][2026-12-03T03:31:31.765Z] BOT (status=ESCALATED, stage=N/A, esc=0): 📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos". | Hola, Rosa, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. | Gracias por preguntar, Rosa, Immunocal es precursor del glutatión (+45 años de ciencia y bibliografía oficial). No emitimos indicaciones médicas ni afirmamos si puede tomarse con medicamentos o en una condición específica; por favor consúltalo directamente con su médico. | Pausé el asistente virtual y pasé tu consulta a Nestor para atenderte personalmente.
+
+[T2][2026-12-03T03:31:31.765Z] PROSPECTO: Sí, dime.
+[T2][2026-12-03T03:31:31.766Z] BOT (status=PAUSED_BY_HUMAN, stage=N/A, esc=0): (sin mensaje)
+[T2] NOTE: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.
+
+[T3][2026-12-03T03:31:31.766Z] PROSPECTO: No lo conocía.
+[T3][2026-12-03T03:31:31.768Z] BOT (status=PAUSED_BY_HUMAN, stage=N/A, esc=0): (sin mensaje)
+[T3] NOTE: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.
+
+[T4][2026-12-03T03:31:31.768Z] PROSPECTO: El producto, para mí.
+[T4][2026-12-03T03:31:31.769Z] BOT (status=PAUSED_BY_HUMAN, stage=N/A, esc=0): (sin mensaje)
+[T4] NOTE: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.
+
+[T5][2026-12-03T03:31:31.769Z] PROSPECTO: ¿O sea que no me puedes decir cómo se toma?
+[T5][2026-12-03T03:31:31.771Z] BOT (status=PAUSED_BY_HUMAN, stage=N/A, esc=0): (sin mensaje)
+[T5] NOTE: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.
+
+[T6][2026-12-03T03:31:31.771Z] PROSPECTO: Ok, dame el precio oficial y lo pienso.
+[T6][2026-12-03T03:31:31.772Z] BOT (status=PAUSED_BY_HUMAN, stage=N/A, esc=0): (sin mensaje)
+[T6] NOTE: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.

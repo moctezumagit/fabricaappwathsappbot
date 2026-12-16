@@ -1,0 +1,46 @@
+====================================================================
+ESCENARIO E106: Se va por las ramas y vuelve — P03 Carlos (Herbalife)
+Persona: P03 Carlos | customerPhone: +52999000106_1796259102670
+Fecha: 2026-12-03T00:51:45.488Z
+====================================================================
+
+[2026-12-03T00:51:45.488Z] PROSPECTO (T1): Hola, quiero el Immunocal.
+[2026-12-03T00:51:45.501Z] BOT (status=ACTIVE | stage=ETAPA_2_CALIFICACION):
+📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos".
+Hola, Carlos, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. Con gusto te oriento y vamos por partes.
+Antes de pasar precios oficiales, ¿ya conocías Immunotec o es la primera vez que escuchas de él?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T00:51:45.501Z] PROSPECTO (T2): Sí, dime.
+[2026-12-03T00:51:45.510Z] BOT (status=ACTIVE | stage=ETAPA_2_CALIFICACION):
+Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T00:51:45.510Z] PROSPECTO (T3): Sí, lo conozco.
+[2026-12-03T00:51:45.519Z] BOT (status=ACTIVE | stage=PRESENTADO):
+Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica.
+Del 1 al 10, ¿qué tan listo te sientes para empezar?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T00:51:45.519Z] PROSPECTO (T4): Las dos cosas.
+[2026-12-03T00:51:45.528Z] BOT (status=ACTIVE | stage=PRESENTADO):
+Con gusto seguimos adelante, Carlos, ¿te gustaría revisar los precios oficiales, recibir el enlace de registro o agendar una llamada de 15 minutos con Nestor y María?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T00:51:45.528Z] PROSPECTO (T5): Oye, ¿qué tal el clima en Puebla? Aquí hace mucho calor.
+[2026-12-03T00:51:45.536Z] BOT (status=ESCALATED | stage=ESCALATED):
+Soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.
+No tengo ese dato confirmado en la fuente oficial, Carlos, prefiero no inventarte nada y lo confirmo con Nestor.
+Pausé el asistente virtual y pasé tu consulta a Nestor para darte respuesta exacta.
+
+[2026-12-03T00:51:45.537Z] PROSPECTO (T6): Perdón, sigamos. Me gustó el producto.
+[2026-12-03T00:51:45.538Z] BOT (status=PAUSED_BY_HUMAN | stage=):
+<SILENCIO / SIN RESPUESTA>
+
+[2026-12-03T00:51:45.538Z] PROSPECTO (T7): Un 8.
+[2026-12-03T00:51:45.539Z] BOT (status=PAUSED_BY_HUMAN | stage=):
+<SILENCIO / SIN RESPUESTA>
+
+[2026-12-03T00:51:45.539Z] PROSPECTO (T8): Sí, dime cómo me registro.
+[2026-12-03T00:51:45.540Z] BOT (status=PAUSED_BY_HUMAN | stage=):
+<SILENCIO / SIN RESPUESTA>

@@ -1,0 +1,43 @@
+=== E20: Reactivación de contacto dormido — P04 Diana (Omnilife) ===
+Phone: +5224495207595 | Customer: Diana (P04)
+Timestamp: 2026-12-02T01:32:06.805Z
+
+--- Turno 1 ---
+PROSPECTO: Hola, sí, perdón, andaba ocupada, ¿qué hay de nuevo?
+ESTADO: status=ACTIVE | stage=ETAPA_2_T1_PROBADO | proximo_paso=Apertura e inicio de descubrimiento con T1 (dolor de lo intentado)
+BOT [1/4 | 32 palabras | 0?]: 📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos".
+BOT [2/4 | 20 palabras | 0?]: Hola, Diana (P04), soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. Me pasó tu contacto porque pediste información.
+BOT [3/4 | 14 palabras | 1?]: Para orientarte mejor: ¿Qué has probado estos últimos meses para generar un ingreso extra?
+BOT [4/4 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 2 ---
+PROSPECTO: Sí, me acuerdo, era lo del Immunocal.
+ESTADO: status=ACTIVE | stage=ETAPA_2_T1_RESULTADO | proximo_paso=Profundizar en la causa del resultado no obtenido (T1 paso 2)
+BOT [1/2 | 11 palabras | 1?]: ¿Por qué sientes que no te dio el resultado que esperabas?
+BOT [2/2 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 3 ---
+PROSPECTO: Pues sí me interesa el producto.
+ESTADO: status=ACTIVE | stage=ETAPA_2_F1_FATIGA | proximo_paso=Descubrir la mayor fuente de fatiga diaria del prospecto (F1)
+BOT [1/3 | 18 palabras | 0?]: Tiene todo el sentido, y es justo lo que le pasa a la mayoría cuando intentan hacerlo solos.
+BOT [2/3 | 10 palabras | 1?]: ¿Qué es lo que más te cansa de tu día?
+BOT [3/3 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 4 ---
+PROSPECTO: Un 7.
+ESTADO: status=ACTIVE | stage=ETAPA_2_F1_FATIGA | proximo_paso=Explorar qué falta para subir escala 5-7 a 9
+BOT [1/2 | 14 palabras | 1?]: Gracias por tu sinceridad, Diana (P04), ¿qué te falta para que sea un 9?
+BOT [2/2 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 5 ---
+PROSPECTO: Me falta saber el precio de consultora.
+ESTADO: status=ACTIVE | stage=ETAPA_2_F1_FATIGA | proximo_paso=Entregar precios oficiales exactos Nov 2026 sin descuentos inventados
+BOT [1/2 | 16 palabras | 0?]: El precio oficial de Immunocal Regular para consultor (vigencia Noviembre 2026) es $1,294.30 MXN (180 VP).
+BOT [2/2 | 5 palabras | 1?]: ¿Te gustaría registrarte en https://immunotec.com/NESSALUD?
+
+--- Turno 6 ---
+PROSPECTO: Ok, con ese precio sí, ¿cómo me registro?
+ESTADO: status=ACTIVE | stage=ETAPA_5_REGISTRO | proximo_paso=Entrega de enlace oficial de registro https://immunotec.com/NESSALUD (Etapa 5)
+BOT [1/3 | 10 palabras | 0?]: ¡Excelente, Diana (P04), tu registro es 100% oficial en: https://immunotec.com/NESSALUD
+BOT [2/3 | 12 palabras | 0?]: Ahí eliges tu paquete sin compartir contraseñas ni datos bancarios por aquí.
+BOT [3/3 | 6 palabras | 1?]: ¿Tienes alguna duda con el enlace?

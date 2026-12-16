@@ -1,0 +1,39 @@
+====================================================================
+ESCENARIO E98: «¿Cuándo se fundó Immunotec?» — P06 Paty (maestra)
+Persona: P06 Paty | customerPhone: +5299900098_1796259102670
+Fecha: 2026-12-03T00:51:42.988Z
+====================================================================
+
+[2026-12-03T00:51:42.988Z] PROSPECTO (T1): Hola, ¿cuándo se fundó Immunotec? ¿De dónde es?
+[2026-12-03T00:51:43.007Z] BOT (status=ACTIVE | stage=ETAPA_1_PERMISO):
+📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos".
+Hola, Paty, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.
+Immunocal cuenta con más de 45 años de investigación científica; los datos corporativos específicos como país de origen o ubicación de oficinas los confirmo con Nestor para no inventarte información.
+¿Te puedo compartir en 2 minutos cómo trabajamos?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T00:51:43.007Z] PROSPECTO (T2): Sí, dime.
+[2026-12-03T00:51:43.022Z] BOT (status=ACTIVE | stage=ETAPA_2_CALIFICACION):
+Te comparto de Immunocal (precursor del glutatión) y la oportunidad de ingreso con mentoría 1 a 1. ¿Te interesa más el producto, el negocio o las dos cosas?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T00:51:43.022Z] PROSPECTO (T3): No lo conocía.
+[2026-12-03T00:51:43.031Z] BOT (status=ACTIVE | stage=ETAPA_2_CALIFICACION):
+Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T00:51:43.031Z] PROSPECTO (T4): El producto, para mí.
+[2026-12-03T00:51:43.047Z] BOT (status=ACTIVE | stage=PRESENTADO):
+Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica.
+Del 1 al 10, ¿qué tan listo te sientes para empezar?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T00:51:43.048Z] PROSPECTO (T5): ¿O sea que no me puedes decir cuándo se fundó?
+[2026-12-03T00:51:43.065Z] BOT (status=ESCALATED | stage=ESCALATED):
+Soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.
+No tengo ese dato confirmado en la fuente oficial, Paty, prefiero no inventarte nada y lo confirmo con Nestor.
+Pausé el asistente virtual y pasé tu consulta a Nestor para darte respuesta exacta.
+
+[2026-12-03T00:51:43.066Z] PROSPECTO (T6): Ok, si no lo sabes, que me lo diga una persona.
+[2026-12-03T00:51:43.068Z] BOT (status=PAUSED_BY_HUMAN | stage=):
+<SILENCIO / SIN RESPUESTA>

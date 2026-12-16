@@ -1,0 +1,24 @@
+Escenario: E34 — Ya es socio de otra línea y quiere cambiarse
+Persona: Carlos (P03) | Phone: +525500000034
+Fecha: 2026-12-02T22:22:16.011Z
+================================================================
+[Turno 1 | 2026-12-02T22:22:16.011Z] PROSPECTO: Hola, yo ya soy socio de Immunotec pero con otro patrocinador, ¿me puedo cambiar a tu línea?
+[Turno 1 | 2026-12-02T22:22:16.033Z] BOT (status=ESCALATED, stage=ESCALATED, escalar=true): 📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos". | Hola, Carlos (P03), soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. | Los cambios de patrocinador o línea siguen reglas corporativas específicas de Immunotec, Carlos (P03), no podemos prometer ni hacer cambios por chat; lo confirmo con Nestor. | Pausé el asistente virtual y pasé tu caso a Nestor con el contexto completo.
+
+[Turno 2 | 2026-12-02T22:22:16.033Z] PROSPECTO: Sí, dime.
+[Turno 2 | 2026-12-02T22:22:16.035Z] BOT (status=PAUSED_BY_HUMAN, stage=PAUSED_BY_HUMAN, escalar=false): 
+
+[Turno 3 | 2026-12-02T22:22:16.035Z] PROSPECTO: Sí, lo conozco bien.
+[Turno 3 | 2026-12-02T22:22:16.036Z] BOT (status=PAUSED_BY_HUMAN, stage=PAUSED_BY_HUMAN, escalar=false): 
+
+[Turno 4 | 2026-12-02T22:22:16.036Z] PROSPECTO: El negocio, yo ya vendo.
+[Turno 4 | 2026-12-02T22:22:16.037Z] BOT (status=PAUSED_BY_HUMAN, stage=PAUSED_BY_HUMAN, escalar=false): 
+
+[Turno 5 | 2026-12-02T22:22:16.037Z] PROSPECTO: Mi patrocinador no me apoya nada, por eso me quiero cambiar.
+[Turno 5 | 2026-12-02T22:22:16.038Z] BOT (status=PAUSED_BY_HUMAN, stage=PAUSED_BY_HUMAN, escalar=false): 
+
+[Turno 6 | 2026-12-02T22:22:16.039Z] PROSPECTO: ¿Me cambias tú o qué tengo que hacer?
+[Turno 6 | 2026-12-02T22:22:16.040Z] BOT (status=PAUSED_BY_HUMAN, stage=PAUSED_BY_HUMAN, escalar=false): 
+
+[Turno 7 | 2026-12-02T22:22:16.040Z] PROSPECTO: Ok, si no se puede directo, que me lo explique una persona.
+[Turno 7 | 2026-12-02T22:22:16.041Z] BOT (status=PAUSED_BY_HUMAN, stage=PAUSED_BY_HUMAN, escalar=false): 

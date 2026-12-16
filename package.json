@@ -1,0 +1,24 @@
+{
+  "name": "fabricaappwathsappbot",
+  "version": "0.1.0",
+  "description": "Fabrica ARM - agentes de WhatsApp multi-tenant (demo y cimientos).",
+  "type": "commonjs",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start:demo": "node source/demo/server.js",
+    "test:demo": "node scripts/test_user_exact_flow.js",
+    "start:pima": "node source/webhook/server.js",
+    "test:pima": "node tests/pima-e2e.test.js",
+    "start:dental": "node source/webhook/dental-server.js",
+    "test:dental": "node tests/dental-e2e.test.js",
+    "start:cierre": "node source/cierre/cierre-server.js",
+    "test:cierre": "node tests/immunotec-e2e.test.js",
+    "verify:calendar": "node scripts/verify-calendar-access.js",
+    "verify:supabase": "node scripts/verify-supabase-isolation.js",
+    "apply:supabase": "node scripts/apply-supabase-schema.js",
+    "test:quota": "node tests/quota-guardian.test.js",
+    "test": "node tests/quota-guardian.test.js && node tests/dental-e2e.test.js && node tests/pima-e2e.test.js && node tests/immunotec-e2e.test.js"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}

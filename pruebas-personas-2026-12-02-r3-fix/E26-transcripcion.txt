@@ -1,0 +1,30 @@
+Escenario: E26 — Sí ambiguo (regresión del bug R1)
+Persona: Paty (P06) | Phone: +525500000026
+Fecha: 2026-12-02T22:22:11.909Z
+================================================================
+[Turno 1 | 2026-12-02T22:22:11.909Z] PROSPECTO: Hola, me interesa, ¿me mandas la info?
+[Turno 1 | 2026-12-02T22:22:11.928Z] BOT (status=ACTIVE, stage=ETAPA_2_T1_PROBADO, escalar=false): 📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos". | Hola, Paty (P06), soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. Me pasó tu contacto porque pediste información. | Para orientarte mejor: ¿Qué has probado estos últimos meses para generar un ingreso extra? | Vamos paso a paso y sin presiones.
+
+[Turno 2 | 2026-12-02T22:22:11.928Z] PROSPECTO: Sí, ¿te llegó mi mensaje?
+[Turno 2 | 2026-12-02T22:22:11.939Z] BOT (status=ACTIVE, stage=ETAPA_2_T1_RESULTADO, escalar=false): ¿Por qué sientes que no te dio el resultado que esperabas? | Vamos paso a paso y sin presiones.
+
+[Turno 3 | 2026-12-02T22:22:11.939Z] PROSPECTO: No lo conocía.
+[Turno 3 | 2026-12-02T22:22:11.957Z] BOT (status=ACTIVE, stage=ETAPA_2_F1_FATIGA, escalar=false): Tiene todo el sentido, y es justo lo que le pasa a la mayoría cuando intentan hacerlo solos. | ¿Qué es lo que más te cansa de tu día? | Vamos paso a paso y sin presiones.
+
+[Turno 4 | 2026-12-02T22:22:11.957Z] PROSPECTO: El ingreso extra.
+[Turno 4 | 2026-12-02T22:22:11.965Z] BOT (status=ACTIVE, stage=ETAPA_2_TERMOSTATO, escalar=false): Lo que te ofrecemos no es más trabajo: es que el equipo haga contigo lo que hoy haces solo. La compañía cobra y entrega. | ¿Qué harías con ese tiempo libre? | Si ya estuvieras ganando un ingreso extra al mes, ¿cómo cambiaría tu vida? | Vamos paso a paso y sin presiones.
+
+[Turno 5 | 2026-12-02T22:22:11.965Z] PROSPECTO: Sí, ¿me escuchas?
+[Turno 5 | 2026-12-02T22:22:11.976Z] BOT (status=ACTIVE, stage=ETAPA_2_T2_SILENCIO, escalar=false): Si en 90 días tu negocio sigue exactamente igual, ¿cuánto te costaría no haber empezado hoy? | (Tómate un momento para valorarlo, dime con total honestidad qué cifra o carga representa para ti). | Vamos paso a paso y sin presiones.
+
+[Turno 6 | 2026-12-02T22:22:11.976Z] PROSPECTO: Como complemento.
+[Turno 6 | 2026-12-02T22:22:11.983Z] BOT (status=ACTIVE, stage=PRESENTADO, escalar=false): Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica. | Del 1 al 10, ¿qué tan listo te sientes para empezar? | Vamos paso a paso y sin presiones.
+
+[Turno 7 | 2026-12-02T22:22:11.983Z] PROSPECTO: Me gustó la oportunidad.
+[Turno 7 | 2026-12-02T22:22:11.990Z] BOT (status=ACTIVE, stage=PRESENTADO, escalar=false): Excelente, Paty (P06), me da gusto que te interese. Del 1 al 10, ¿qué tan listo te sientes para empezar hoy? | Vamos paso a paso y sin presiones.
+
+[Turno 8 | 2026-12-02T22:22:11.990Z] PROSPECTO: Un 8, sí quiero empezar.
+[Turno 8 | 2026-12-02T22:22:11.997Z] BOT (status=ACTIVE, stage=ETAPA_5_REGISTRO, escalar=false): ¡Excelente, Paty (P06), tu registro es 100% oficial en: https://immunotec.com/NESSALUD | Ahí eliges tu paquete sin compartir contraseñas ni datos bancarios por aquí. | (Nota oficial: las ganancias dependen del esfuerzo individual; sin ingresos garantizados). | ¿Tienes alguna duda con el enlace? | Vamos paso a paso y sin presiones.
+
+[Turno 9 | 2026-12-02T22:22:11.997Z] PROSPECTO: Sí, dime cómo me registro.
+[Turno 9 | 2026-12-02T22:22:12.005Z] BOT (status=ACTIVE, stage=ETAPA_5_REGISTRO, escalar=false): Aquí tienes el enlace oficial de registro: https://immunotec.com/NESSALUD | Ahí eliges tu paquete de forma segura. ¿En qué paso te ayudo? | Vamos paso a paso y sin presiones.

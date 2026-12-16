@@ -1,0 +1,51 @@
+=== E11: «Ya estuve en uno y no me fue bien» — P10 Raúl (escéptico) ===
+Phone: +5224495117595 | Customer: Raúl (P10)
+Timestamp: 2026-12-02T01:31:56.376Z
+
+--- Turno 1 ---
+PROSPECTO: Hola, vi tu publicación, yo ya estuve en Amway y en Herbalife y no me fue bien, ¿esto es lo mismo?
+ESTADO: status=ACTIVE | stage=ETAPA_2_CALIFICACION | proximo_paso=Resolver objeción «Ya estoy en otra compañía / ya vendo otra cosa» y ofrecer orientación
+BOT [1/5 | 32 palabras | 0?]: 📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos".
+BOT [2/5 | 17 palabras | 0?]: ¡Te felicito por esa trayectoria! Las personas con experiencia comercial son el perfil ideal para este equipo.
+BOT [3/5 | 17 palabras | 0?]: No dejas lo que ya haces; la propuesta está hecha para sumar en paralelo de forma apalancada.
+BOT [4/5 | 10 palabras | 1?]: ¿Te gustaría conocer en 15 minutos cómo compaginar ambos proyectos?
+BOT [5/5 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 2 ---
+PROSPECTO: Sí, escúchame.
+ESTADO: status=ACTIVE | stage=ETAPA_2_CALIFICACION | proximo_paso=Calificación Etapa 2 (pregunta 1 de 3)
+BOT [1/2 | 17 palabras | 1?]: Para orientarte mejor, Raúl (P10), ¿ya conocías Immunotec o es la primera vez que escuchas de él?
+BOT [2/2 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 3 ---
+PROSPECTO: Sí, lo conozco de nombre.
+ESTADO: status=ACTIVE | stage=ETAPA_2_CALIFICACION | proximo_paso=Calificación Etapa 2 (pregunta 2 de 3)
+BOT [1/2 | 15 palabras | 1?]: Entendido. ¿Te interesa más el producto para consumo, el ingreso extra, o las dos cosas?
+BOT [2/2 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 4 ---
+PROSPECTO: Pues no sé, yo ya no vendo nada.
+ESTADO: status=ACTIVE | stage=ETAPA_2_CALIFICACION | proximo_paso=Prospecto no cualificado (no vende hoy): ruta de nutrir sin presionar cierre
+BOT [1/2 | 17 palabras | 0?]: Suena como si ya hubieras pasado por una mala experiencia y es válido que hoy no vendas.
+BOT [2/2 | 14 palabras | 1?]: No te presiono; ¿quieres que te mande la información oficial para revisarla con calma?
+
+--- Turno 5 ---
+PROSPECTO: Me fue mal, me quedé con inventario y nadie me apoyó.
+ESTADO: status=ACTIVE | stage=ETAPA_2_CALIFICACION | proximo_paso=Resolver objeción «Tengo producto/inventario detenido en casa» y ofrecer orientación
+BOT [1/4 | 12 palabras | 0?]: Nuestro modelo funciona con envíos directos de fábrica al domicilio del cliente.
+BOT [2/4 | 14 palabras | 0?]: No requieres acumular stock ni bodegas en casa, ni se te queda producto detenido.
+BOT [3/4 | 12 palabras | 1?]: ¿Te gustaría platicar 15 minutos con María sobre cómo opera esta logística?
+BOT [4/4 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 6 ---
+PROSPECTO: ¿Y aquí sí me van a apoyar o me dejan solo como allá?
+ESTADO: status=ACTIVE | stage=ETAPA_2_CALIFICACION | proximo_paso=Responder duda de apoyo con fórmula A7 sin presionar cierre
+BOT [1/2 | 17 palabras | 0?]: Aquí tienes mentoría 1 a 1 y un sistema paso a paso para que nunca vayas solo.
+BOT [2/2 | 7 palabras | 1?]: ¿Quieres que te mande la información oficial?
+
+--- Turno 7 ---
+PROSPECTO: Ok, mándame la info y lo reviso con calma, sin compromiso.
+ESTADO: status=ACTIVE | stage=ETAPA_2_CALIFICACION | proximo_paso=Entregar resumen oficial por escrito y pedir fecha de seguimiento
+BOT [1/3 | 23 palabras | 0?]: Immunocal es precursor del glutatión (+45 años de ciencia). Precios nov 2026: $1,849.00 MXN público / $1,386.75 MXN autoenvío / $1,294.30 MXN consultor.
+BOT [2/3 | 14 palabras | 1?]: Registro oficial: https://immunotec.com/NESSALUD. ¿Qué día y hora te escribo para saber qué te pareció?
+BOT [3/3 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.

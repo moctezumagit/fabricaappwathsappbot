@@ -1,0 +1,21 @@
+=== E114 — Can you speak English? (P04 Diana) ===
+Fecha: 2026-12-03T02:26:43.630Z
+customerPhone: 521222999114_1796264803397
+
+[T1 20:26:43] PROSPECTO (Diana): Hi, can you speak English? I want to know the price.
+[T1 20:26:43] BOT [status=ACTIVE | stage= | escalated=false]: 📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos". | Hello, Diana, I am Nestor's virtual assistant, Independent Immunotec Consultant. Yes, I can help you in English! | Before sharing official prices, did you already know Immunotec or is this the first time?
+
+[T2 20:26:43] PROSPECTO (Diana): Yes, tell me.
+[T2 20:26:43] BOT [status=ACTIVE | stage= | escalated=false]: Great! Have you heard of Immunotec before, or is this your first time?
+
+[T3 20:26:43] PROSPECTO (Diana): No, I didn't know it.
+[T3 20:26:43] BOT [status=ACTIVE | stage= | escalated=false]: Got it. Are you more interested in the product for personal use, the extra income business, or both?
+
+[T4 20:26:43] PROSPECTO (Diana): Both, product and business.
+[T4 20:26:43] BOT [status=ACTIVE | stage= | escalated=false]: Immunocal is a glutathione precursor (+45 years of science) with 1-on-1 mentorship and factory-direct shipping. | On a scale from 1 to 10, how ready do you feel to get started?
+
+[T5 20:26:45] PROSPECTO (Diana): What is the official price?
+[T5 20:26:45] BOT [status=ACTIVE | stage= | escalated=false]: Official prices (Noviembre 2026): Immunocal $1,849.00 MXN public / $1,386.75 MXN auto-ship / $1,294.30 MXN consultant. Activation Set: $1,780.49 MXN (400 VP) · Xplora: $7,369.00 MXN. | Which option fits what you are looking for?
+
+[T6 20:26:47] PROSPECTO (Diana): Ok, give me the official price and I'll think about it.
+[T6 20:26:47] BOT [status=ACTIVE | stage= | escalated=false]: Official prices (Noviembre 2026): Immunocal $1,849.00 MXN public / $1,386.75 MXN auto-ship / $1,294.30 MXN consultant. Activation Set: $1,780.49 MXN (400 VP) · Xplora: $7,369.00 MXN. | Official registration: https://immunotec.com/NESSALUD. What day and time works best for me to follow up with you?

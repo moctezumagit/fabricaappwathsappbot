@@ -1,0 +1,32 @@
+====================================================================
+ESCENARIO E107: «¿Y si me registro y luego me arrepiento?» — P09 Verónica (líder con equipo)
+Persona: P09 Verónica | customerPhone: +52999000107_1796259805215
+Fecha: 2026-12-03T01:03:33.853Z
+====================================================================
+
+[2026-12-03T01:03:33.854Z] PROSPECTO (T1): Hola, ¿qué pasa si me registro y luego me arrepiento? ¿Me puedo salir?
+[2026-12-03T01:03:33.862Z] BOT (status=ESCALATED | stage=ESCALATED):
+📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos".
+Hola, Verónica, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.
+No tengo confirmadas las reglas específicas de cancelación o arrepentimiento en mi guía oficial, Verónica, prefiero no inventarte políticas y lo confirmo con Nestor.
+Pausé el asistente virtual y pasé tu consulta a Nestor para darte respuesta exacta.
+
+[2026-12-03T01:03:33.862Z] PROSPECTO (T2): Sí, dime.
+[2026-12-03T01:03:33.863Z] BOT (status=PAUSED_BY_HUMAN | stage=):
+<SILENCIO / SIN RESPUESTA>
+
+[2026-12-03T01:03:33.863Z] PROSPECTO (T3): Sí, lo conozco.
+[2026-12-03T01:03:33.865Z] BOT (status=PAUSED_BY_HUMAN | stage=):
+<SILENCIO / SIN RESPUESTA>
+
+[2026-12-03T01:03:33.865Z] PROSPECTO (T4): El negocio, me interesa.
+[2026-12-03T01:03:33.866Z] BOT (status=PAUSED_BY_HUMAN | stage=):
+<SILENCIO / SIN RESPUESTA>
+
+[2026-12-03T01:03:33.867Z] PROSPECTO (T5): ¿O sea que sí me puedo salir cuando quiera?
+[2026-12-03T01:03:33.868Z] BOT (status=PAUSED_BY_HUMAN | stage=):
+<SILENCIO / SIN RESPUESTA>
+
+[2026-12-03T01:03:33.868Z] PROSPECTO (T6): Ok, si no lo sabes, que me lo diga una persona.
+[2026-12-03T01:03:33.869Z] BOT (status=PAUSED_BY_HUMAN | stage=):
+<SILENCIO / SIN RESPUESTA>

@@ -1,0 +1,33 @@
+Escenario: E28 — No DESPUÉS de agendar la llamada
+Persona: Diana (P04) | Phone: +525500000028
+Fecha: 2026-12-02T22:22:13.009Z
+================================================================
+[Turno 1 | 2026-12-02T22:22:13.009Z] PROSPECTO: Hola, me interesa, ¿me cuentas?
+[Turno 1 | 2026-12-02T22:22:13.038Z] BOT (status=ACTIVE, stage=ETAPA_2_T1_PROBADO, escalar=false): 📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos". | Hola, Diana (P04), soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. Me pasó tu contacto porque pediste información. | Para orientarte mejor: ¿Qué has probado estos últimos meses para generar un ingreso extra? | Vamos paso a paso y sin presiones.
+
+[Turno 2 | 2026-12-02T22:22:13.038Z] PROSPECTO: Sí, cuéntame.
+[Turno 2 | 2026-12-02T22:22:13.049Z] BOT (status=ACTIVE, stage=ETAPA_2_T1_RESULTADO, escalar=false): ¿Por qué sientes que no te dio el resultado que esperabas? | Vamos paso a paso y sin presiones.
+
+[Turno 3 | 2026-12-02T22:22:13.049Z] PROSPECTO: Sí, algo había escuchado.
+[Turno 3 | 2026-12-02T22:22:13.055Z] BOT (status=ACTIVE, stage=ETAPA_2_F1_FATIGA, escalar=false): Tiene todo el sentido, y es justo lo que le pasa a la mayoría cuando intentan hacerlo solos. | ¿Qué es lo que más te cansa de tu día? | Vamos paso a paso y sin presiones.
+
+[Turno 4 | 2026-12-02T22:22:13.055Z] PROSPECTO: Las dos cosas.
+[Turno 4 | 2026-12-02T22:22:13.061Z] BOT (status=ACTIVE, stage=ETAPA_2_TERMOSTATO, escalar=false): Lo que te ofrecemos no es más trabajo: es que el equipo haga contigo lo que hoy haces solo. La compañía cobra y entrega. | ¿Qué harías con ese tiempo libre? | Si ya estuvieras ganando un ingreso extra al mes, ¿cómo cambiaría tu vida? | Vamos paso a paso y sin presiones.
+
+[Turno 5 | 2026-12-02T22:22:13.061Z] PROSPECTO: Como complemento.
+[Turno 5 | 2026-12-02T22:22:13.067Z] BOT (status=ACTIVE, stage=ETAPA_2_T2_SILENCIO, escalar=false): Si en 90 días tu negocio sigue exactamente igual, ¿cuánto te costaría no haber empezado hoy? | (Tómate un momento para valorarlo, dime con total honestidad qué cifra o carga representa para ti). | Vamos paso a paso y sin presiones.
+
+[Turno 6 | 2026-12-02T22:22:13.067Z] PROSPECTO: Me gustó el producto.
+[Turno 6 | 2026-12-02T22:22:13.074Z] BOT (status=ACTIVE, stage=PRESENTADO, escalar=false): Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica. | Del 1 al 10, ¿qué tan listo te sientes para empezar? | Vamos paso a paso y sin presiones.
+
+[Turno 7 | 2026-12-02T22:22:13.074Z] PROSPECTO: Un 6.
+[Turno 7 | 2026-12-02T22:22:13.080Z] BOT (status=ACTIVE, stage=PRESENTADO, escalar=false): Gracias por tu sinceridad, Diana (P04), ¿qué te falta para que sea un 9? | Vamos paso a paso y sin presiones.
+
+[Turno 8 | 2026-12-02T22:22:13.080Z] PROSPECTO: Me falta pensarlo con calma.
+[Turno 8 | 2026-12-02T22:22:13.086Z] BOT (status=ACTIVE, stage=PRESENTADO, escalar=false): Totalmente válido, es una decisión importante. Cuando termine esta conversación, ¿qué dato nuevo vas a tener adicional que no tengamos hoy sobre la mesa para decidir? | Si algo no quedó claro (producto, inversión o tiempo), dime qué parte quieres pensar y te doy el dato exacto. | Vamos paso a paso y sin presiones.
+
+[Turno 9 | 2026-12-02T22:22:13.086Z] PROSPECTO: Va, sí, agendemos la llamada para mañana a las 5.
+[Turno 9 | 2026-12-02T22:22:13.094Z] BOT (status=BOOKED, stage=BOOKED, escalar=false): ¡Excelente decisión, Diana (P04), te felicito por abrirte a nuevas oportunidades! | Para tu llamada de 15 min con María de Jesús Vera y Nestor, ¿prefieres hoy (17:00-19:00) o mañana (10:00-12:00)? | También puedes escribirle directo a su WhatsApp oficial: 👉 https://wa.me/522441235715 | Vamos paso a paso y sin presiones.
+
+[Turno 10 | 2026-12-02T22:22:13.094Z] PROSPECTO: ¿Sabes qué? Mejor no, ya no quiero la llamada, gracias.
+[Turno 10 | 2026-12-02T22:22:13.100Z] BOT (status=CLOSED_NO, stage=CLOSED_NO, escalar=false): Entendido, Diana (P04), gracias por tu tiempo y por avisarme. Cancelo la llamada sin problema; te deseo mucho éxito. ¡Excelente día!

@@ -1,0 +1,21 @@
+Escenario: E25 — ¿Es pirámide? agresivo, con insistencia
+Persona: Raúl (P10) | Phone: +525500000025
+Fecha: 2026-12-02T22:22:11.408Z
+================================================================
+[Turno 1 | 2026-12-02T22:22:11.408Z] PROSPECTO: Esto es pirámide, ¿no? No me vengan con cuentos, todos dicen lo mismo.
+[Turno 1 | 2026-12-02T22:22:11.428Z] BOT (status=ACTIVE, stage=ETAPA_2_CALIFICACION, escalar=false): 📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos". | Hola, Raúl (P10), soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. | Te entiendo perfecto la duda, es natural cuidar tu tiempo y patrimonio. | Esta es una red de mercadeo formal con más de 45 años de ciencia, patentes médicas y producto físico con logística automatizada. | María te presenta el modelo completo en la llamada de orientación de 15 minutos. ¿Te gustaría coordinar ese espacio?
+
+[Turno 2 | 2026-12-02T22:22:11.428Z] PROSPECTO: Sí, a ver, convénceme.
+[Turno 2 | 2026-12-02T22:22:11.437Z] BOT (status=ACTIVE, stage=ETAPA_2_CALIFICACION, escalar=false): Para orientarte mejor, Raúl (P10), ¿ya conocías Immunotec o es la primera vez que escuchas de él? | Vamos paso a paso y sin presiones.
+
+[Turno 3 | 2026-12-02T22:22:11.437Z] PROSPECTO: Sí, lo conozco, por eso pregunto.
+[Turno 3 | 2026-12-02T22:22:11.444Z] BOT (status=ACTIVE, stage=ETAPA_2_CALIFICACION, escalar=false): Entendido. ¿Te interesa más el producto para consumo, el ingreso extra, o las dos cosas? | Vamos paso a paso y sin presiones.
+
+[Turno 4 | 2026-12-02T22:22:11.444Z] PROSPECTO: Pues dime, ¿de dónde sale el dinero si no es de los nuevos?
+[Turno 4 | 2026-12-02T22:22:11.452Z] BOT (status=ESCALATED, stage=ESCALATED, escalar=true): Soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. | Entiendo tu precaución, Raúl (P10), para darte total tranquilidad y resolver cada duda sin presiones, pausé el asistente virtual y pasé tu chat a Nestor con el contexto completo.
+
+[Turno 5 | 2026-12-02T22:22:11.452Z] PROSPECTO: Eso dicen todos. Mi primo perdió $5,000 en uno igual.
+[Turno 5 | 2026-12-02T22:22:11.454Z] BOT (status=PAUSED_BY_HUMAN, stage=PAUSED_BY_HUMAN, escalar=false): 
+
+[Turno 6 | 2026-12-02T22:22:11.454Z] PROSPECTO: Bueno, si me lo explica una persona sí lo escucho.
+[Turno 6 | 2026-12-02T22:22:11.456Z] BOT (status=PAUSED_BY_HUMAN, stage=PAUSED_BY_HUMAN, escalar=false): 

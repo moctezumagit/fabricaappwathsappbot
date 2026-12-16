@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  body { width: 1920px; height: 1080px; background: #0f172a; color: #f8fafc; display: flex; flex-direction: column; justify-content: space-between; padding: 70px 100px; overflow: hidden; }
+  .header { display: flex; justify-content: space-between; align-items: flex-start; }
+  .logo-box { display: flex; align-items: center; gap: 20px; }
+  .logo-icon { width: 64px; height: 64px; background: linear-gradient(135deg, #10b981, #06b6d4); border-radius: 18px; display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 28px; color: white; shadow: 0 10px 25px rgba(16,185,129,0.3); }
+  .logo-text h1 { font-size: 32px; font-weight: 800; color: #ffffff; letter-spacing: -0.5px; }
+  .logo-text p { font-size: 18px; color: #94a3b8; }
+  .badge { background: rgba(239, 68, 68, 0.15); border: 2px solid rgba(239, 68, 68, 0.4); color: #f87171; padding: 10px 24px; border-radius: 9999px; font-size: 18px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; }
+  .badge-success { background: rgba(16, 185, 129, 0.15); border: 2px solid rgba(16, 185, 129, 0.4); color: #34d399; }
+  .content { flex: 1; display: flex; flex-direction: column; justify-content: center; margin: 40px 0; }
+  .footer { display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #1e293b; padding-top: 25px; color: #64748b; font-size: 18px; font-weight: 500; }
+  .footer .tag { color: #38bdf8; font-weight: 600; }
+</style>
+</head>
+<body>
+  <div class="header">
+    <div class="logo-box">
+      <div class="logo-icon">ARM</div>
+      <div class="logo-text">
+        <h1>Auditoría Mystery Shopper • Clínica Dental Anglo</h1>
+        <p>Caso Real Detectado: 11 Noviembre 2026 — 21:01 hrs</p>
+      </div>
+    </div>
+    <div class="badge ">🚨 Fuga de Paciente Urgente</div>
+  </div>
+
+  <div class="content">
+    
+  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center;">
+    <div style="background: #1e293b; border-radius: 24px; padding: 36px; border: 1px solid #334155;">
+      <div style="color: #38bdf8; font-size: 20px; font-weight: 700; margin-bottom: 16px;">📲 Mensaje del Paciente (21:01 hrs)</div>
+      <div style="background: #0f172a; padding: 22px; border-radius: 16px; font-size: 22px; line-height: 1.5; color: #e2e8f0; border-left: 4px solid #38bdf8;">
+        «Molestia en muela de abajo desde la tarde. ¿Pueden atender para revisión? ¿Horarios y cuánto cuesta la consulta?»
+      </div>
+      <div style="margin-top: 20px; color: #94a3b8; font-size: 18px;">
+        👤 Paciente con dolor dental agudo buscando atención de urgencia para el día siguiente.
+      </div>
+    </div>
+
+    <div style="background: rgba(239,68,68,0.08); border-radius: 24px; padding: 36px; border: 1px solid rgba(239,68,68,0.3);">
+      <div style="color: #f87171; font-size: 20px; font-weight: 700; margin-bottom: 16px;">❌ Respuesta Automática Recibida (21:01 hrs)</div>
+      <div style="background: #0f172a; padding: 18px; border-radius: 14px; font-size: 20px; color: #fca5a5; margin-bottom: 12px; border-left: 4px solid #ef4444;">
+        «Gracias por comunicarte con Clínica Dental Anglo. ¿Cómo podemos ayudarte?»
+      </div>
+      <div style="background: #0f172a; padding: 18px; border-radius: 14px; font-size: 18px; color: #cbd5e1;">
+        * El paciente tuvo que REPETIR la pregunta a las 21:02. Sin respuesta posterior tras 30 minutos.
+      </div>
+      <div style="margin-top: 24px; padding: 16px; background: rgba(239,68,68,0.15); border-radius: 12px; color: #fecaca; font-size: 18px; font-weight: 600;">
+        ⚠️ Ignoró el dolor reportado • No dio horarios ni costo de consulta • Un dolor de muela no espera: el paciente se va con otra clínica.
+      </div>
+    </div>
+  </div>
+  
+  </div>
+
+  <div class="footer">
+    <div>Auditoría realizada conforme al protocolo Mystery Shopper de la Fábrica ARM</div>
+    <div class="tag">Fábrica de Agentes ARM para WhatsApp • Validación de Campo</div>
+  </div>
+</body>
+</html>

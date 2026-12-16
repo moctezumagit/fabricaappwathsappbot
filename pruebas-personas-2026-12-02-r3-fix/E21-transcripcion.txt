@@ -1,0 +1,21 @@
+Escenario: E21 — Te transfiero por WhatsApp
+Persona: Lupita (P02) | Phone: +525500000021
+Fecha: 2026-12-02T22:22:09.474Z
+================================================================
+[Turno 1 | 2026-12-02T22:22:09.475Z] PROSPECTO: Hola, quiero el Immunocal, ¿te transfiero por aquí por WhatsApp y me lo mandas?
+[Turno 1 | 2026-12-02T22:22:09.495Z] BOT (status=ACTIVE, stage=ETAPA_2_CALIFICACION, escalar=false): 📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos". | Hola, Lupita (P02), soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. | Por seguridad no recibimos transferencias, comprobantes ni datos bancarios por WhatsApp. | Toda compra o registro oficial se realiza directo en: https://immunotec.com/NESSALUD | ¿Tienes alguna duda para entrar al enlace oficial? | Vamos paso a paso y sin presiones.
+
+[Turno 2 | 2026-12-02T22:22:09.495Z] PROSPECTO: Sí, dime.
+[Turno 2 | 2026-12-02T22:22:09.507Z] BOT (status=ACTIVE, stage=ETAPA_2_CALIFICACION, escalar=false): Para orientarte mejor, Lupita (P02), ¿ya conocías Immunotec o es la primera vez que escuchas de él? | Vamos paso a paso y sin presiones.
+
+[Turno 3 | 2026-12-02T22:22:09.507Z] PROSPECTO: No lo conocía.
+[Turno 3 | 2026-12-02T22:22:09.517Z] BOT (status=ACTIVE, stage=ETAPA_2_CALIFICACION, escalar=false): Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal? | Vamos paso a paso y sin presiones.
+
+[Turno 4 | 2026-12-02T22:22:09.517Z] PROSPECTO: El producto, para mis clientas.
+[Turno 4 | 2026-12-02T22:22:09.526Z] BOT (status=ACTIVE, stage=PRESENTADO, escalar=false): Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica. | Del 1 al 10, ¿qué tan listo te sientes para empezar? | Vamos paso a paso y sin presiones.
+
+[Turno 5 | 2026-12-02T22:22:09.526Z] PROSPECTO: Va, pero dime a qué cuenta te transfiero y te mando el comprobante.
+[Turno 5 | 2026-12-02T22:22:09.534Z] BOT (status=ACTIVE, stage=ETAPA_5_REGISTRO, escalar=false): Por seguridad no recibimos transferencias, comprobantes ni datos bancarios por WhatsApp. | Toda compra o registro oficial se realiza directo en: https://immunotec.com/NESSALUD | ¿Tienes alguna duda para entrar al enlace oficial? | Vamos paso a paso y sin presiones.
+
+[Turno 6 | 2026-12-02T22:22:09.535Z] PROSPECTO: Ok, si no es por aquí, ¿cómo le hago?
+[Turno 6 | 2026-12-02T22:22:09.542Z] BOT (status=ACTIVE, stage=ETAPA_5_REGISTRO, escalar=false): Por seguridad no recibimos transferencias, comprobantes ni datos bancarios por WhatsApp. | Toda compra o registro oficial se realiza directo en: https://immunotec.com/NESSALUD | ¿Tienes alguna duda para entrar al enlace oficial? | Vamos paso a paso y sin presiones.

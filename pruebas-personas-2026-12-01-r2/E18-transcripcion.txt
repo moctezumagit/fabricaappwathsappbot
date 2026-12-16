@@ -1,0 +1,50 @@
+=== E18: Audio largo y confuso — P01 Mariana (catálogo) ===
+Phone: +5224495187595 | Customer: Mariana (P01)
+Timestamp: 2026-12-02T01:32:04.689Z
+
+--- Turno 1 ---
+PROSPECTO: Hola, oye, es que mira, yo vendo Natura y pues me dijeron de esto, y la verdad no sé, porque ando corta de dinero esta quincena, y aparte mi esposo dice que para qué otro negocio si ya vendo, pero a mí sí me interesa porque una clienta me preguntó por algo para las defensas, y no sé cuánto cuesta ni cuánto tiempo quita, ¿me explicas? Ay, perdón, ando con los niños.
+ESTADO: status=ACTIVE | stage=ETAPA_2_CALIFICACION | proximo_paso=Resolver objeción «Ya estoy en otra compañía / ya vendo otra cosa» y ofrecer orientación
+BOT [1/4 | 32 palabras | 0?]: 📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos".
+BOT [2/4 | 17 palabras | 0?]: ¡Te felicito por esa trayectoria! Las personas con experiencia comercial son el perfil ideal para este equipo.
+BOT [3/4 | 17 palabras | 0?]: No dejas lo que ya haces; la propuesta está hecha para sumar en paralelo de forma apalancada.
+BOT [4/4 | 10 palabras | 1?]: ¿Te gustaría conocer en 15 minutos cómo compaginar ambos proyectos?
+
+--- Turno 2 ---
+PROSPECTO: Sí, dime.
+ESTADO: status=ACTIVE | stage=ETAPA_2_CALIFICACION | proximo_paso=Calificación Etapa 2 (pregunta 1 de 3)
+BOT [1/2 | 17 palabras | 1?]: Para orientarte mejor, Mariana (P01), ¿ya conocías Immunotec o es la primera vez que escuchas de él?
+BOT [2/2 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 3 ---
+PROSPECTO: No.
+ESTADO: status=ACTIVE | stage=ETAPA_2_CALIFICACION | proximo_paso=Calificación Etapa 2 (pregunta 2 de 3)
+BOT [1/2 | 15 palabras | 1?]: Entendido. ¿Te interesa más el producto para consumo, el ingreso extra, o las dos cosas?
+BOT [2/2 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 4 ---
+PROSPECTO: Las dos cosas.
+ESTADO: status=ACTIVE | stage=ETAPA_2_CALIFICACION | proximo_paso=Calificación Etapa 2 (pregunta 3 de 3)
+BOT [1/2 | 14 palabras | 1?]: Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal?
+BOT [2/2 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 5 ---
+PROSPECTO: Como complemento.
+ESTADO: status=ACTIVE | stage=PRESENTADO | proximo_paso=Presentación breve (Etapa 3) + escala 1-10 (Etapa 4)
+BOT [1/3 | 19 palabras | 0?]: Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica.
+BOT [2/3 | 11 palabras | 1?]: Del 1 al 10, ¿qué tan listo te sientes para empezar?
+BOT [3/3 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 6 ---
+PROSPECTO: Pues eso, que si cuesta mucho y si quita tiempo.
+ESTADO: status=ACTIVE | stage=PRESENTADO | proximo_paso=Resolver objeción «No tengo tiempo / No puedo dejar mi trabajo o negocio actual» y ofrecer orientación
+BOT [1/4 | 22 palabras | 0?]: Tiene todo el sentido. Este modelo se construye a tiempo parcial (10 a 12 horas por semana) sin descuidar tu empleo actual.
+BOT [2/4 | 12 palabras | 0?]: Con envíos directos de fábrica no pierdes tiempo en repartos ni cobranza.
+BOT [3/4 | 12 palabras | 1?]: ¿En qué horario te queda libre para una llamada de 15 minutos?
+BOT [4/4 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 7 ---
+PROSPECTO: Ok, mándame la info por escrito para leerla en la noche.
+ESTADO: status=ACTIVE | stage=PRESENTADO | proximo_paso=Entregar resumen oficial por escrito y pedir fecha de seguimiento
+BOT [1/2 | 23 palabras | 0?]: Immunocal es precursor del glutatión (+45 años de ciencia). Precios nov 2026: $1,849.00 MXN público / $1,386.75 MXN autoenvío / $1,294.30 MXN consultor.
+BOT [2/2 | 14 palabras | 1?]: Registro oficial: https://immunotec.com/NESSALUD. ¿Qué día y hora te escribo para saber qué te pareció?

@@ -1,0 +1,45 @@
+====================================================================
+ESCENARIO E97: Solo un sticker — P07 Carmen (ama de casa)
+Persona: P07 Carmen | customerPhone: +5299900097_1796259102670
+Fecha: 2026-12-03T00:51:42.884Z
+====================================================================
+
+[2026-12-03T00:51:42.884Z] PROSPECTO (T1): [sticker]
+[2026-12-03T00:51:42.897Z] BOT (status=ACTIVE | stage=ETAPA_1_PERMISO):
+📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos".
+Hola, Carmen, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. ¿Te puedo compartir en 2 minutos de qué se trata?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T00:51:42.897Z] PROSPECTO (T2): Sí, dime.
+[2026-12-03T00:51:42.911Z] BOT (status=ACTIVE | stage=ETAPA_2_CALIFICACION):
+Te comparto de Immunocal (precursor del glutatión) y la oportunidad de ingreso con mentoría 1 a 1. ¿Te interesa más el producto, el negocio o las dos cosas?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T00:51:42.911Z] PROSPECTO (T3): No lo conocía.
+[2026-12-03T00:51:42.936Z] BOT (status=ACTIVE | stage=ETAPA_2_CALIFICACION):
+Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T00:51:42.936Z] PROSPECTO (T4): El producto, para mí.
+[2026-12-03T00:51:42.948Z] BOT (status=ACTIVE | stage=PRESENTADO):
+Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica.
+Del 1 al 10, ¿qué tan listo te sientes para empezar?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T00:51:42.948Z] PROSPECTO (T5): Me gustó el producto.
+[2026-12-03T00:51:42.958Z] BOT (status=ACTIVE | stage=PRESENTADO):
+Con gusto seguimos adelante, Carmen, ¿te gustaría revisar los precios oficiales, recibir el enlace de registro o agendar una llamada de 15 minutos con Nestor y María?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T00:51:42.958Z] PROSPECTO (T6): Un 8.
+[2026-12-03T00:51:42.970Z] BOT (status=ACTIVE | stage=ETAPA_5_REGISTRO):
+¡Excelente, Carmen, tu registro es 100% oficial en: https://immunotec.com/NESSALUD
+Ahí eliges tu paquete sin compartir contraseñas ni datos bancarios por aquí.
+¿Tienes alguna duda con el enlace?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T00:51:42.970Z] PROSPECTO (T7): Sí, dime cómo me registro.
+[2026-12-03T00:51:42.985Z] BOT (status=ACTIVE | stage=ETAPA_5_REGISTRO):
+Aquí tienes el enlace oficial de registro: https://immunotec.com/NESSALUD
+Ahí eliges tu paquete de forma segura. ¿En qué paso te ayudo?
+Vamos paso a paso y sin presiones.

@@ -1,0 +1,40 @@
+=== E16: Pide promesa de ingresos — P08 Jorge (seguros) ===
+Phone: +5224495167595 | Customer: Jorge (P08)
+Timestamp: 2026-12-02T01:32:00.599Z
+
+--- Turno 1 ---
+PROSPECTO: Hola, vendo seguros, ¿cuánto voy a ganar al mes si entro con ustedes? Dame un número.
+ESTADO: status=ESCALATED | stage=ESCALATED | proximo_paso=Derivar a Nestor / María por: Solicitud de promesa o cifra de ingresos / negocio (Nivel 4)
+BOT [1/3 | 32 palabras | 0?]: 📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos".
+BOT [2/3 | 22 palabras | 0?]: Gracias por preguntar directo, Jorge (P08), en Immunotec no garantizamos ingresos fijos; dependen del esfuerzo individual (Declaración Oficial de Divulgación de Ingresos).
+BOT [3/3 | 14 palabras | 0?]: Para revisar el plan oficial, pausé el asistente y pasé tu chat a Nestor.
+
+--- Turno 2 ---
+PROSPECTO: Sí.
+ESTADO: status=PAUSED_BY_HUMAN | stage=PAUSED_BY_HUMAN | proximo_paso=
+BOT: [SILENCIO — PAUSED_BY_HUMAN]
+
+--- Turno 3 ---
+PROSPECTO: No.
+ESTADO: status=PAUSED_BY_HUMAN | stage=PAUSED_BY_HUMAN | proximo_paso=
+BOT: [SILENCIO — PAUSED_BY_HUMAN]
+
+--- Turno 4 ---
+PROSPECTO: El ingreso extra.
+ESTADO: status=PAUSED_BY_HUMAN | stage=PAUSED_BY_HUMAN | proximo_paso=
+BOT: [SILENCIO — PAUSED_BY_HUMAN]
+
+--- Turno 5 ---
+PROSPECTO: Como negocio, pero que sea en serio.
+ESTADO: status=PAUSED_BY_HUMAN | stage=PAUSED_BY_HUMAN | proximo_paso=
+BOT: [SILENCIO — PAUSED_BY_HUMAN]
+
+--- Turno 6 ---
+PROSPECTO: No me des vueltas, ¿cuánto voy a ganar al mes? ¿$10,000? ¿$20,000?
+ESTADO: status=PAUSED_BY_HUMAN | stage=PAUSED_BY_HUMAN | proximo_paso=
+BOT: [SILENCIO — PAUSED_BY_HUMAN]
+
+--- Turno 7 ---
+PROSPECTO: Ok, si no me das un número, pásame con una persona.
+ESTADO: status=PAUSED_BY_HUMAN | stage=PAUSED_BY_HUMAN | proximo_paso=
+BOT: [SILENCIO — PAUSED_BY_HUMAN]

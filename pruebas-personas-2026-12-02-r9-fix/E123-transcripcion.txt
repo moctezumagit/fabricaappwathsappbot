@@ -1,0 +1,21 @@
+=== E123 — ¿Puedo pagar con PayPal? (P04 Diana) ===
+Fecha: 2026-12-03T02:26:58.175Z
+customerPhone: 521222999123_1796264803397
+
+[T1 20:26:58] PROSPECTO (Diana): Hola, ¿puedo pagar con PayPal?
+[T1 20:26:58] BOT [status=ACTIVE | stage= | escalated=false]: 📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos". | Hola, Diana, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. | No tengo confirmado si aceptan PayPal; por seguridad no recibimos pagos por WhatsApp y los métodos disponibles se revisan directo en https://immunotec.com/NESSALUD (lo confirmo con Nestor). ¿Ya conocías Immunotec o es la primera vez?
+
+[T2 20:26:58] PROSPECTO (Diana): Sí, dime.
+[T2 20:26:58] BOT [status=ACTIVE | stage= | escalated=false]: Entendido. ¿Te interesa más el producto para consumo, el ingreso extra, o las dos cosas? | Vamos paso a paso y sin presiones.
+
+[T3 20:26:58] PROSPECTO (Diana): Sí, algo había escuchado.
+[T3 20:26:58] BOT [status=ACTIVE | stage= | escalated=false]: Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal? | Vamos paso a paso y sin presiones.
+
+[T4 20:26:58] PROSPECTO (Diana): Las dos cosas.
+[T4 20:26:58] BOT [status=ACTIVE | stage= | escalated=false]: Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica. | Del 1 al 10, ¿qué tan listo te sientes para empezar? | Vamos paso a paso y sin presiones.
+
+[T5 20:26:58] PROSPECTO (Diana): ¿O sea que no aceptan PayPal?
+[T5 20:26:58] BOT [status=ESCALATED | stage= | escalated=false]: Soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. | No tengo confirmado en la fuente oficial si aceptan PayPal; prefiero no prometerlo y lo confirmo con Nestor. Los métodos de pago oficiales se muestran en https://immunotec.com/NESSALUD. | Pausé el asistente virtual y pasé tu consulta a Nestor para darte respuesta exacta.
+
+[T6 20:26:58] PROSPECTO (Diana): Ok, si no lo sabes, que me lo diga una persona.
+[T6 20:26:58] BOT [status=PAUSED_BY_HUMAN | stage= | escalated=false]: <VACIO>

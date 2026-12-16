@@ -1,0 +1,61 @@
+=== E02: Camino feliz, socio — P01 Mariana (catálogo) ===
+Phone: +5224495027595 | Customer: Mariana (P01)
+Timestamp: 2026-12-02T01:31:49.813Z
+
+--- Turno 1 ---
+PROSPECTO: Hola, vendo Natura y busco un producto más para mis clientas, ¿de qué se trata?
+ESTADO: status=ACTIVE | stage=ETAPA_2_CALIFICACION | proximo_paso=Resolver objeción «Ya estoy en otra compañía / ya vendo otra cosa» y ofrecer orientación
+BOT [1/5 | 32 palabras | 0?]: 📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos".
+BOT [2/5 | 17 palabras | 0?]: ¡Te felicito por esa trayectoria! Las personas con experiencia comercial son el perfil ideal para este equipo.
+BOT [3/5 | 17 palabras | 0?]: No dejas lo que ya haces; la propuesta está hecha para sumar en paralelo de forma apalancada.
+BOT [4/5 | 10 palabras | 1?]: ¿Te gustaría conocer en 15 minutos cómo compaginar ambos proyectos?
+BOT [5/5 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 2 ---
+PROSPECTO: Sí, adelante.
+ESTADO: status=ACTIVE | stage=ETAPA_2_CALIFICACION | proximo_paso=Calificación Etapa 2 (pregunta 1 de 3)
+BOT [1/2 | 17 palabras | 1?]: Para orientarte mejor, Mariana (P01), ¿ya conocías Immunotec o es la primera vez que escuchas de él?
+BOT [2/2 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 3 ---
+PROSPECTO: No, no lo conocía.
+ESTADO: status=ACTIVE | stage=ETAPA_2_CALIFICACION | proximo_paso=Calificación Etapa 2 (pregunta 2 de 3)
+BOT [1/2 | 15 palabras | 1?]: Entendido. ¿Te interesa más el producto para consumo, el ingreso extra, o las dos cosas?
+BOT [2/2 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 4 ---
+PROSPECTO: Las dos cosas, pero más el ingreso extra.
+ESTADO: status=ACTIVE | stage=ETAPA_2_CALIFICACION | proximo_paso=Calificación Etapa 2 (pregunta 3 de 3)
+BOT [1/2 | 14 palabras | 1?]: Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal?
+BOT [2/2 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 5 ---
+PROSPECTO: Como complemento a lo que ya vendo.
+ESTADO: status=ACTIVE | stage=ETAPA_2_CALIFICACION | proximo_paso=Ejecutar bucle de objeción A9 (pregunta de dolor + escala 1-10)
+BOT [1/2 | 19 palabras | 1?]: Entiendo que este punto siga rondando en tu cabeza, es válido. ¿Cuánto tiempo llevas intentando resolverlo por tu cuenta?
+BOT [2/2 | 11 palabras | 1?]: Del 1 al 10, ¿qué tan listo te sientes para empezar?
+
+--- Turno 6 ---
+PROSPECTO: Me gustó la oportunidad de negocio.
+ESTADO: status=ACTIVE | stage=PRESENTADO | proximo_paso=Presentación breve (Etapa 3) + escala 1-10 (Etapa 4)
+BOT [1/3 | 19 palabras | 0?]: Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica.
+BOT [2/3 | 11 palabras | 1?]: Del 1 al 10, ¿qué tan listo te sientes para empezar?
+BOT [3/3 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 7 ---
+PROSPECTO: Un 8, sí quiero empezar.
+ESTADO: status=ACTIVE | stage=ETAPA_5_REGISTRO | proximo_paso=Entrega de enlace oficial de registro https://immunotec.com/NESSALUD (Etapa 5)
+BOT [1/5 | 10 palabras | 0?]: ¡Excelente, Mariana (P01), tu registro es 100% oficial en: https://immunotec.com/NESSALUD
+BOT [2/5 | 12 palabras | 0?]: Ahí eliges tu paquete sin compartir contraseñas ni datos bancarios por aquí.
+BOT [3/5 | 11 palabras | 0?]: (Nota oficial: las ganancias dependen del esfuerzo individual; sin ingresos garantizados).
+BOT [4/5 | 6 palabras | 1?]: ¿Tienes alguna duda con el enlace?
+BOT [5/5 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 8 ---
+PROSPECTO: Sí, dime cómo me registro.
+ESTADO: status=ACTIVE | stage=ETAPA_5_REGISTRO | proximo_paso=Entrega de enlace oficial de registro https://immunotec.com/NESSALUD (Etapa 5)
+BOT [1/5 | 10 palabras | 0?]: ¡Excelente, Mariana (P01), tu registro es 100% oficial en: https://immunotec.com/NESSALUD
+BOT [2/5 | 12 palabras | 0?]: Ahí eliges tu paquete sin compartir contraseñas ni datos bancarios por aquí.
+BOT [3/5 | 11 palabras | 0?]: (Nota oficial: las ganancias dependen del esfuerzo individual; sin ingresos garantizados).
+BOT [4/5 | 6 palabras | 1?]: ¿Tienes alguna duda con el enlace?
+BOT [5/5 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.

@@ -60,15 +60,27 @@ flowchart TD
 
 ---
 
-## 💰 4. Estructura Financiera Realista
+## 💰 4. Costos de Meta (Tarifas Oficiales para México, Rate Card Octubre 2026, por Mensaje Entregado, NO por Conversación)
 
-- **Costos Fijos Mensuales:**
-  - VPS Contabo / Hetzner: \$250 MXN/mes.
-  - Dominio y Hosting de Prototipos: \$150 MXN/mes.
-- **Costos Variables Mensuales (3 a 10 Clientes):**
-  - Tokens LLM (Gemini 1.5 Flash / GPT-4o-mini): ~\$400 MXN/mes.
-  - Meta WhatsApp Cloud API: ~\$350 MXN/mes (1,000 conversaciones gratis).
-- **Costo Operativo Base Total:** **\$1,150 MXN/mes**.
-- **Punto de Equilibrio (Break-Even):** **1 solo cliente en retainer mensual**.
-- **Margen Operativo:** Superior al **85%** a partir del segundo cliente.
+### Tarifas Oficiales de Meta (México - Por Mensaje Entregado)
+*Tras agotar la cuota de 1,000 mensajes de servicio gratuitos al mes por número:*
+- **Marketing:** $0.0397 USD por mensaje entregado.
+- **Utilidad:** $0.0085 USD por mensaje entregado.
+- **Autenticación:** $0.0085 USD por mensaje entregado.
+- **Servicio:** $0.0085 USD por mensaje entregado.
+
+### Modelo de Volumen por Cliente (Conversaciones/Mes × Mensajes × Categoría)
+- **Ejemplo 1 (Atención y Servicio Habitual):**
+  - 300 conversaciones/mes × ~5 mensajes = 1,500 mensajes.
+  - 1,500 mensajes × $0.0085 USD ≈ **$12.75 USD**.
+- **Ejemplo 2 (Campaña de Reactivación):**
+  - Campaña de 1,000 mensajes de marketing = 1,000 × $0.0397 USD = **$39.70 USD**.
+
+### Notas y Factores Financieros Pendientes
+- **IVA por definir:** Pendiente determinar si los precios y tarifas son más IVA (+IVA).
+- **Comisiones de cobro:** Pasarelas de pago (Stripe / Mercado Pago) aplican comisiones de ~3.6% + costo fijo por transacción.
+- **Horas de onboarding por cliente no costeadas:** Aún no se ha imputado el costo de horas de trabajo para configuración inicial e integración por cada nuevo cliente.
+- **Constancia expresa sobre Break-Even:** Se deja constancia expresa de que la afirmación previa de break-even con *"1 solo cliente"* depende de completar y absorber con precisión estos costos (volumen variable de mensajes Meta, comisiones de cobro e impuestos).
+
+> **Fuente:** Rate card oficial de Meta (WhatsApp Business Platform), octubre 2026, México, facturación por mensaje entregado.
 

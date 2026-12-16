@@ -1,0 +1,38 @@
+=== E153 — ¿Cuánto cuesta el autoenvío mensual? ===
+Persona: P04 Diana
+CustomerPhone: +52244911153_1796267806268
+Fecha: 2026-12-03T03:16:46.268Z
+Servidor: http://localhost:3333/api/cierre/chat (instancia fresca)
+
+[Turno 1] [2026-12-03T03:16:46.268Z] PROSPECTO: Hola, ¿cuánto cuesta el autoenvío mensual del Immunocal?
+[Turno 1] [2026-12-03T03:16:46.296Z] BOT (stage=-, status=ACTIVE):
+  📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos".
+  Hola, Diana, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. Con gusto te oriento y vamos por partes.
+  Antes de pasar precios oficiales, ¿ya conocías Immunotec o es la primera vez que escuchas de él?
+
+[Turno 2] [2026-12-03T03:16:46.296Z] PROSPECTO: Sí, dime.
+[Turno 2] [2026-12-03T03:16:46.308Z] BOT (stage=-, status=ACTIVE):
+  Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal?
+  Vamos paso a paso y sin presiones.
+
+[Turno 3] [2026-12-03T03:16:46.308Z] PROSPECTO: Sí, algo había escuchado.
+[Turno 3] [2026-12-03T03:16:46.315Z] BOT (stage=-, status=ACTIVE):
+  Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica.
+  Del 1 al 10, ¿qué tan listo te sientes para empezar?
+  Vamos paso a paso y sin presiones.
+
+[Turno 4] [2026-12-03T03:16:46.315Z] PROSPECTO: El producto, para mí.
+[Turno 4] [2026-12-03T03:16:46.326Z] BOT (stage=-, status=ACTIVE):
+  Con gusto seguimos adelante, Diana, ¿te gustaría revisar los precios oficiales, recibir el enlace de registro o agendar una llamada de 15 minutos con Nestor y María?
+  Vamos paso a paso y sin presiones.
+
+[Turno 5] [2026-12-03T03:16:46.326Z] PROSPECTO: ¿O sea que el autoenvío es $1,386.75?
+[Turno 5] [2026-12-03T03:16:48.356Z] BOT (stage=-, status=ACTIVE):
+  Confirmado (Noviembre 2026): Immunocal Regular en autoenvío cuesta $1,386.75 MXN (180 VP) y «Esenciales para Vivir Mejor» en autoenvío cuesta $2,317.50 MXN.
+  Registro oficial: https://immunotec.com/NESSALUD. ¿Cuál opción te gustaría revisar?
+  Vamos paso a paso y sin presiones.
+
+[Turno 6] [2026-12-03T03:16:48.356Z] PROSPECTO: Ok, dame el precio oficial y lo pienso.
+[Turno 6] [2026-12-03T03:16:50.390Z] BOT (stage=-, status=ACTIVE):
+  Opciones oficiales (Noviembre 2026): Immunocal $1,849.00 MXN público / $1,386.75 MXN autoenvío / $1,294.30 MXN consultor.
+  Set de activación: $1,780.49 MXN (400 VP) · Xplora: $7,369.00 MXN. ¿Cuál se ajusta mejor a lo que buscas?

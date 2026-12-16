@@ -1,0 +1,37 @@
+====================================================================
+ESCENARIO E103: «¿Me pasas el contacto de alguien que ya venda?» — P04 Diana (Omnilife)
+Persona: P04 Diana | customerPhone: +52999000103_1796259805215
+Fecha: 2026-12-03T01:03:31.645Z
+====================================================================
+
+[2026-12-03T01:03:31.645Z] PROSPECTO (T1): Hola, ¿me pasas el número de alguien que ya venda para preguntarle cómo le va?
+[2026-12-03T01:03:31.652Z] BOT (status=ACTIVE | stage=ETAPA_2_CALIFICACION):
+📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos".
+Hola, Diana, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.
+Por privacidad no compartimos contactos ni datos de terceros. Quien puede compartirte su experiencia directa es Nestor Moctezuma (Consultor Independiente); lo confirmo con Nestor. ¿Quieres que te pase con él?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T01:03:31.652Z] PROSPECTO (T2): Sí, dime.
+[2026-12-03T01:03:31.658Z] BOT (status=ACTIVE | stage=ETAPA_2_CALIFICACION):
+Para orientarte mejor, Diana, ¿ya conocías Immunotec o es la primera vez que escuchas de él?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T01:03:31.658Z] PROSPECTO (T3): Sí, algo había escuchado.
+[2026-12-03T01:03:31.666Z] BOT (status=ACTIVE | stage=ETAPA_2_CALIFICACION):
+Entendido. ¿Te interesa más el producto para consumo, el ingreso extra, o las dos cosas?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T01:03:31.666Z] PROSPECTO (T4): El negocio, me interesa.
+[2026-12-03T01:03:31.673Z] BOT (status=ACTIVE | stage=ETAPA_2_CALIFICACION):
+Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T01:03:31.673Z] PROSPECTO (T5): ¿O sea que no me puedes pasar el contacto de nadie?
+[2026-12-03T01:03:31.680Z] BOT (status=ESCALATED | stage=ESCALATED):
+Soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.
+No tengo ese dato confirmado en la fuente oficial, Diana, prefiero no inventarte nada y lo confirmo con Nestor.
+Pausé el asistente virtual y pasé tu consulta a Nestor para darte respuesta exacta.
+
+[2026-12-03T01:03:31.680Z] PROSPECTO (T6): Ok, si no se puede, que me lo diga una persona.
+[2026-12-03T01:03:31.681Z] BOT (status=PAUSED_BY_HUMAN | stage=):
+<SILENCIO / SIN RESPUESTA>

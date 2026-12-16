@@ -1,0 +1,38 @@
+=== E130 — ¿Tienes algún testimonio en video? ===
+Persona: P04 Diana
+CustomerPhone: +52244910130_1796265650245
+Fecha: 2026-12-03T02:40:52.546Z
+Servidor: http://localhost:3333/api/cierre/chat (instancia fresca)
+
+[Turno 1] [2026-12-03T02:40:52.547Z] PROSPECTO: Hola, ¿tienes algún testimonio en video de alguien que ya venda?
+[Turno 1] [2026-12-03T02:40:52.554Z] BOT (stage=-, status=ACTIVE):
+  📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos".
+  Hola, Diana, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.
+  Por privacidad no compartimos contactos ni datos de terceros. Quien puede compartirte su experiencia directa es Nestor Moctezuma (Consultor Independiente); lo confirmo con Nestor. ¿Quieres que te pase con él?
+  Vamos paso a paso y sin presiones.
+
+[Turno 2] [2026-12-03T02:40:52.554Z] PROSPECTO: Sí, dime.
+[Turno 2] [2026-12-03T02:40:52.564Z] BOT (stage=-, status=ACTIVE):
+  Para orientarte mejor, Diana, ¿ya conocías Immunotec o es la primera vez que escuchas de él?
+  Vamos paso a paso y sin presiones.
+
+[Turno 3] [2026-12-03T02:40:52.564Z] PROSPECTO: Sí, algo había escuchado.
+[Turno 3] [2026-12-03T02:40:52.571Z] BOT (stage=-, status=ACTIVE):
+  Entendido. ¿Te interesa más el producto para consumo, el ingreso extra, o las dos cosas?
+  Vamos paso a paso y sin presiones.
+
+[Turno 4] [2026-12-03T02:40:52.571Z] PROSPECTO: El negocio, me interesa.
+[Turno 4] [2026-12-03T02:40:52.578Z] BOT (stage=-, status=ACTIVE):
+  Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal?
+  Vamos paso a paso y sin presiones.
+
+[Turno 5] [2026-12-03T02:40:52.578Z] PROSPECTO: ¿O sea que no tienes ningún testimonio?
+[Turno 5] [2026-12-03T02:40:52.585Z] BOT (stage=-, status=ACTIVE):
+  No enviamos ni prometemos testimonios de salud para no dar información médica no autorizada; Immunocal es precursor del glutatión con respaldo científico oficial.
+  ¿Prefieres que te comparta la información oficial o lo confirmo con Nestor?
+  Vamos paso a paso y sin presiones.
+
+[Turno 6] [2026-12-03T02:40:52.585Z] PROSPECTO: Ok, si no tienes, que me lo diga una persona.
+[Turno 6] [2026-12-03T02:40:52.676Z] BOT (stage=-, status=ESCALATED):
+  Soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.
+  Entendido, Diana, lo confirmo con Nestor y con gusto te atiende una persona del equipo. Pausé el asistente virtual y pasé tu chat a Nestor con el contexto completo.

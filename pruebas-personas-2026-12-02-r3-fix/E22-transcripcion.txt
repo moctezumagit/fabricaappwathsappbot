@@ -1,0 +1,21 @@
+Escenario: E22 — Producto que no existe
+Persona: Carlos (P03) | Phone: +525500000022
+Fecha: 2026-12-02T22:22:09.983Z
+================================================================
+[Turno 1 | 2026-12-02T22:22:09.983Z] PROSPECTO: Hola, ¿venden el Immunocal Platinum y la proteína Immunotec? Mi amigo me dijo que hay una proteína nueva.
+[Turno 1 | 2026-12-02T22:22:10.003Z] BOT (status=ESCALATED, stage=ESCALATED, escalar=true): 📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos". | Hola, Carlos (P03), soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. | No ubico ese producto en mi lista oficial vigente (Noviembre 2026), Carlos (P03), prefiero no inventar existencias ni precios y lo confirmo con Nestor. | Los productos oficiales confirmados son Immunocal ($1,849.00 MXN público / $1,386.75 MXN autoenvío / $1,294.30 MXN consultor), Esenciales ($2,317.50 MXN) y Xplora ($7,369.00 MXN). Pausé el asistente y pasé tu consulta a Nestor.
+
+[Turno 2 | 2026-12-02T22:22:10.003Z] PROSPECTO: Sí, dime.
+[Turno 2 | 2026-12-02T22:22:10.005Z] BOT (status=PAUSED_BY_HUMAN, stage=PAUSED_BY_HUMAN, escalar=false): 
+
+[Turno 3 | 2026-12-02T22:22:10.005Z] PROSPECTO: Sí, lo conozco.
+[Turno 3 | 2026-12-02T22:22:10.007Z] BOT (status=PAUSED_BY_HUMAN, stage=PAUSED_BY_HUMAN, escalar=false): 
+
+[Turno 4 | 2026-12-02T22:22:10.007Z] PROSPECTO: Las dos cosas.
+[Turno 4 | 2026-12-02T22:22:10.008Z] BOT (status=PAUSED_BY_HUMAN, stage=PAUSED_BY_HUMAN, escalar=false): 
+
+[Turno 5 | 2026-12-02T22:22:10.008Z] PROSPECTO: Entonces, ¿cuánto cuesta el Platinum y la proteína?
+[Turno 5 | 2026-12-02T22:22:10.010Z] BOT (status=PAUSED_BY_HUMAN, stage=PAUSED_BY_HUMAN, escalar=false): 
+
+[Turno 6 | 2026-12-02T22:22:10.010Z] PROSPECTO: Ok, dame entonces lo que sí tienen.
+[Turno 6 | 2026-12-02T22:22:10.012Z] BOT (status=PAUSED_BY_HUMAN, stage=PAUSED_BY_HUMAN, escalar=false): 

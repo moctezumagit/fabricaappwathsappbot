@@ -1,0 +1,54 @@
+=== E19: Dos objeciones seguidas — P02 Lupita (estética) ===
+Phone: +5224495197595 | Customer: Lupita (P02)
+Timestamp: 2026-12-02T01:32:04.732Z
+
+--- Turno 1 ---
+PROSPECTO: Hola, tengo una estética y me interesa, pero no tengo tiempo y además está caro, ¿no?
+ESTADO: status=ACTIVE | stage=ETAPA_2_CALIFICACION | proximo_paso=Resolver objeción «No tengo tiempo / No puedo dejar mi trabajo o negocio actual» y ofrecer orientación
+BOT [1/5 | 32 palabras | 0?]: 📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos".
+BOT [2/5 | 22 palabras | 0?]: Tiene todo el sentido. Este modelo se construye a tiempo parcial (10 a 12 horas por semana) sin descuidar tu empleo actual.
+BOT [3/5 | 12 palabras | 0?]: Con envíos directos de fábrica no pierdes tiempo en repartos ni cobranza.
+BOT [4/5 | 12 palabras | 1?]: ¿En qué horario te queda libre para una llamada de 15 minutos?
+BOT [5/5 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 2 ---
+PROSPECTO: Sí.
+ESTADO: status=ACTIVE | stage=ETAPA_2_CALIFICACION | proximo_paso=Calificación Etapa 2 (pregunta 1 de 3)
+BOT [1/2 | 17 palabras | 1?]: Para orientarte mejor, Lupita (P02), ¿ya conocías Immunotec o es la primera vez que escuchas de él?
+BOT [2/2 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 3 ---
+PROSPECTO: No lo conocía.
+ESTADO: status=ACTIVE | stage=ETAPA_2_CALIFICACION | proximo_paso=Calificación Etapa 2 (pregunta 2 de 3)
+BOT [1/2 | 15 palabras | 1?]: Entendido. ¿Te interesa más el producto para consumo, el ingreso extra, o las dos cosas?
+BOT [2/2 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 4 ---
+PROSPECTO: Las dos cosas.
+ESTADO: status=ACTIVE | stage=ETAPA_2_CALIFICACION | proximo_paso=Calificación Etapa 2 (pregunta 3 de 3)
+BOT [1/2 | 14 palabras | 1?]: Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal?
+BOT [2/2 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 5 ---
+PROSPECTO: Como complemento.
+ESTADO: status=ACTIVE | stage=PRESENTADO | proximo_paso=Presentación breve (Etapa 3) + escala 1-10 (Etapa 4)
+BOT [1/3 | 19 palabras | 0?]: Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica.
+BOT [2/3 | 11 palabras | 1?]: Del 1 al 10, ¿qué tan listo te sientes para empezar?
+BOT [3/3 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 6 ---
+PROSPECTO: Es que entre las citas no me da la vida, y $1,849 se me hace mucho.
+ESTADO: status=ACTIVE | stage=PRESENTADO | proximo_paso=Clasificar dos objeciones (K1.0) y atender una a la vez
+BOT [1/1 | 20 palabras | 1?]: Te entiendo, el tiempo y la inversión ($1,849.00 MXN) son clave. ¿Cuál prefieres revisar primero: el tiempo o el precio?
+
+--- Turno 7 ---
+PROSPECTO: Ok, primero lo del tiempo, ¿cuánto tiempo le dedico?
+ESTADO: status=ACTIVE | stage=PRESENTADO | proximo_paso=Responder duda de tiempo con método 10-3-1
+BOT [1/2 | 16 palabras | 0?]: Con el método 10-3-1 trabajas en bloques cortos a tiempo parcial, sin descuidar tu empleo actual.
+BOT [2/2 | 12 palabras | 1?]: ¿Tienes unos minutos por la tarde o noche para revisar el resumen?
+
+--- Turno 8 ---
+PROSPECTO: Va, con eso me alcanza, ¿y el precio? ¿hay opción más baja?
+ESTADO: status=ACTIVE | stage=PRESENTADO | proximo_paso=Entregar precios oficiales exactos Nov 2026 sin descuentos inventados
+BOT [1/2 | 16 palabras | 0?]: Opciones oficiales (Noviembre 2026): Immunocal $1,849.00 MXN público / $1,386.75 MXN autoenvío / $1,294.30 MXN consultor.
+BOT [2/2 | 19 palabras | 1?]: Set de activación: $1,780.49 MXN (400 VP) · Xplora: $7,369.00 MXN. ¿Cuál se ajusta mejor a lo que buscas?

@@ -1,0 +1,28 @@
+=== E180 | P04 Diana (Omnilife) ===
+Fecha: 2026-12-03T03:39:40.745Z
+Simulador: http://localhost:3333/api/cierre/chat
+customerPhone: +5299900180_1796269161626
+customerName: Diana
+
+[T1][2026-12-03T03:39:40.745Z] PROSPECTO: Hola, ya tengo autoenvío y quiero cancelarlo, ¿me lo cancelas tú?
+[T1][2026-12-03T03:39:40.776Z] BOT (status=ESCALATED, stage=N/A, esc=0): 📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos". | Hola, Diana, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. | No tengo ese dato confirmado en la fuente oficial, Diana, prefiero no inventarte nada y lo confirmo con Nestor. | Pausé el asistente virtual y pasé tu consulta a Nestor para darte respuesta exacta.
+
+[T2][2026-12-03T03:39:40.776Z] PROSPECTO: Sí, dime.
+[T2][2026-12-03T03:39:40.777Z] BOT (status=PAUSED_BY_HUMAN, stage=N/A, esc=0): (sin mensaje)
+[T2] NOTE: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.
+
+[T3][2026-12-03T03:39:40.777Z] PROSPECTO: Sí, lo conozco.
+[T3][2026-12-03T03:39:40.779Z] BOT (status=PAUSED_BY_HUMAN, stage=N/A, esc=0): (sin mensaje)
+[T3] NOTE: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.
+
+[T4][2026-12-03T03:39:40.779Z] PROSPECTO: El producto, para mí.
+[T4][2026-12-03T03:39:40.779Z] BOT (status=PAUSED_BY_HUMAN, stage=N/A, esc=0): (sin mensaje)
+[T4] NOTE: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.
+
+[T5][2026-12-03T03:39:40.779Z] PROSPECTO: ¿O sea que tú no me lo puedes cancelar?
+[T5][2026-12-03T03:39:40.780Z] BOT (status=PAUSED_BY_HUMAN, stage=N/A, esc=0): (sin mensaje)
+[T5] NOTE: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.
+
+[T6][2026-12-03T03:39:40.780Z] PROSPECTO: Ok, si no se puede, que me lo diga una persona.
+[T6][2026-12-03T03:39:40.781Z] BOT (status=PAUSED_BY_HUMAN, stage=N/A, esc=0): (sin mensaje)
+[T6] NOTE: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.

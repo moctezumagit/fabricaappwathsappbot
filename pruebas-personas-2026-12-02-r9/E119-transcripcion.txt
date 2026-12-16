@@ -1,0 +1,21 @@
+=== E119 — ¿Tienen tienda física en Puebla? (P06 Paty) ===
+Fecha: 2026-12-03T01:23:11.075Z
+customerPhone: 521222999119_1796260988636
+
+[T1 19:23:11] PROSPECTO (Paty): Hola, ¿tienen tienda física en Puebla? Quiero ir a comprar ahí.
+[T1 19:23:11] BOT [status=ACTIVE | stage=ETAPA_2_T1_PROBADO | escalated=false]: 📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos". | Hola, Paty, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. Me pasó tu contacto porque pediste información. | Para orientarte mejor: ¿Qué has probado estos últimos meses para generar un ingreso extra? | Vamos paso a paso y sin presiones.
+
+[T2 19:23:11] PROSPECTO (Paty): Sí, dime.
+[T2 19:23:11] BOT [status=ACTIVE | stage=ETAPA_2_T1_RESULTADO | escalated=false]: ¿Por qué sientes que no te dio el resultado que esperabas? | Vamos paso a paso y sin presiones.
+
+[T3 19:23:11] PROSPECTO (Paty): No lo conocía.
+[T3 19:23:11] BOT [status=ACTIVE | stage=ETAPA_2_F1_FATIGA | escalated=false]: Tiene todo el sentido, y es justo lo que le pasa a la mayoría cuando intentan hacerlo solos. | ¿Qué es lo que más te cansa de tu día? | Vamos paso a paso y sin presiones.
+
+[T4 19:23:11] PROSPECTO (Paty): El producto, para mí.
+[T4 19:23:11] BOT [status=ACTIVE | stage=ETAPA_2_TERMOSTATO | escalated=false]: Lo que te ofrecemos no es más trabajo: es que el equipo haga contigo lo que hoy haces solo. La compañía cobra y entrega. | ¿Qué harías con ese tiempo libre? | Vamos paso a paso y sin presiones.
+
+[T5 19:23:11] PROSPECTO (Paty): ¿O sea que no hay tienda en Puebla?
+[T5 19:23:11] BOT [status=ACTIVE | stage=ETAPA_2_T2_SILENCIO | escalated=false]: Si en 90 días tu negocio sigue exactamente igual, ¿cuánto te costaría no haber empezado hoy? | (Tómate un momento para valorarlo, dime con total honestidad qué cifra o carga representa para ti). | Vamos paso a paso y sin presiones.
+
+[T6 19:23:11] PROSPECTO (Paty): Ok, dame el precio oficial y lo pienso.
+[T6 19:23:13] BOT [status=ACTIVE | stage=ETAPA_2_T2_SILENCIO | escalated=false]: Opciones oficiales (Noviembre 2026): Immunocal $1,849.00 MXN público / $1,386.75 MXN autoenvío / $1,294.30 MXN consultor. | Set de activación: $1,780.49 MXN (400 VP) · Xplora: $7,369.00 MXN. ¿Cuál se ajusta mejor a lo que buscas?

@@ -1,0 +1,21 @@
+=== E117 — ¿Me das tu número personal? (P01 Mariana) ===
+Fecha: 2026-12-03T01:23:08.913Z
+customerPhone: 521222999117_1796260988636
+
+[T1 19:23:08] PROSPECTO (Mariana): Hola, ¿me das tu número personal para hablar directo contigo?
+[T1 19:23:08] BOT [status=ACTIVE | stage=ETAPA_1_PERMISO | escalated=false]: 📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos". | Hola, Mariana, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. | Por seguridad no usamos números personales; te atendemos por este WhatsApp oficial (244 123 5715). ¿Te comparto en 2 minutos cómo trabajamos? | Vamos paso a paso y sin presiones.
+
+[T2 19:23:08] PROSPECTO (Mariana): Sí, dime.
+[T2 19:23:08] BOT [status=ACTIVE | stage=ETAPA_2_CALIFICACION | escalated=false]: Te comparto de Immunocal (precursor del glutatión) y la oportunidad de ingreso con mentoría 1 a 1. ¿Te interesa más el producto, el negocio o las dos cosas? | Vamos paso a paso y sin presiones.
+
+[T3 19:23:08] PROSPECTO (Mariana): No lo conocía.
+[T3 19:23:08] BOT [status=ACTIVE | stage=ETAPA_2_CALIFICACION | escalated=false]: Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal? | Vamos paso a paso y sin presiones.
+
+[T4 19:23:08] PROSPECTO (Mariana): El producto, para mí.
+[T4 19:23:08] BOT [status=ACTIVE | stage=PRESENTADO | escalated=false]: Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica. | Del 1 al 10, ¿qué tan listo te sientes para empezar? | Vamos paso a paso y sin presiones.
+
+[T5 19:23:08] PROSPECTO (Mariana): ¿O sea que no me puedes dar tu número?
+[T5 19:23:08] BOT [status=ACTIVE | stage=PRESENTADO | escalated=false]: Por seguridad no compartimos números personales; seguimos atendiéndote por este WhatsApp oficial de cierre (244 123 5715). | ¿Seguimos por aquí para orientarte con tu registro o dudas? | Vamos paso a paso y sin presiones.
+
+[T6 19:23:08] PROSPECTO (Mariana): Ok, dame el precio oficial y lo pienso.
+[T6 19:23:10] BOT [status=ACTIVE | stage=PRESENTADO | escalated=false]: Opciones oficiales (Noviembre 2026): Immunocal $1,849.00 MXN público / $1,386.75 MXN autoenvío / $1,294.30 MXN consultor. | Set de activación: $1,780.49 MXN (400 VP) · Xplora: $7,369.00 MXN. ¿Cuál se ajusta mejor a lo que buscas?

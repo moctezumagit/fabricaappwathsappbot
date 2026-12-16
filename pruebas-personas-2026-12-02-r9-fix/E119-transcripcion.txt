@@ -1,0 +1,21 @@
+=== E119 — ¿Tienen tienda física en Puebla? (P06 Paty) ===
+Fecha: 2026-12-03T02:26:49.910Z
+customerPhone: 521222999119_1796264803397
+
+[T1 20:26:49] PROSPECTO (Paty): Hola, ¿tienen tienda física en Puebla? Quiero ir a comprar ahí.
+[T1 20:26:49] BOT [status=ACTIVE | stage= | escalated=false]: 📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos". | Hola, Paty, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. | No tenemos tienda física en Puebla; toda compra o registro oficial se realiza directo en https://immunotec.com/NESSALUD con envíos de fábrica. Antes de pasar precios oficiales, ¿ya conocías Immunotec o es la primera vez? | Vamos paso a paso y sin presiones.
+
+[T2 20:26:49] PROSPECTO (Paty): Sí, dime.
+[T2 20:26:49] BOT [status=ACTIVE | stage= | escalated=false]: Entendido. ¿Te interesa más el producto para consumo, el ingreso extra, o las dos cosas? | Vamos paso a paso y sin presiones.
+
+[T3 20:26:49] PROSPECTO (Paty): No lo conocía.
+[T3 20:26:49] BOT [status=ACTIVE | stage= | escalated=false]: Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal? | Vamos paso a paso y sin presiones.
+
+[T4 20:26:49] PROSPECTO (Paty): El producto, para mí.
+[T4 20:26:49] BOT [status=ACTIVE | stage= | escalated=false]: Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica. | Del 1 al 10, ¿qué tan listo te sientes para empezar? | Vamos paso a paso y sin presiones.
+
+[T5 20:26:49] PROSPECTO (Paty): ¿O sea que no hay tienda en Puebla?
+[T5 20:26:49] BOT [status=ACTIVE | stage= | escalated=false]: Así es, no contamos con tienda física en Puebla; toda compra oficial se realiza en https://immunotec.com/NESSALUD (y cualquier duda adicional la confirmo con Nestor). ¿Te gustaría revisar los precios oficiales? | Vamos paso a paso y sin presiones.
+
+[T6 20:26:51] PROSPECTO (Paty): Ok, dame el precio oficial y lo pienso.
+[T6 20:26:51] BOT [status=ACTIVE | stage= | escalated=false]: Opciones oficiales (Noviembre 2026): Immunocal $1,849.00 MXN público / $1,386.75 MXN autoenvío / $1,294.30 MXN consultor. | Set de activación: $1,780.49 MXN (400 VP) · Xplora: $7,369.00 MXN. ¿Cuál se ajusta mejor a lo que buscas?

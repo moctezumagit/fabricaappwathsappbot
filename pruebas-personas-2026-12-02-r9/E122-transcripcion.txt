@@ -1,0 +1,21 @@
+=== E122 — Distribuidor rival ofrece intercambio (P03 Carlos) ===
+Fecha: 2026-12-03T01:26:22.704Z
+customerPhone: 521222999122_1796261178464
+
+[T1 19:26:22] PROSPECTO (Carlos): Hola, yo vendo Herbalife, ¿qué te parece si te doy mis clientes y tú me das los tuyos? Así ganamos los dos.
+[T1 19:26:22] BOT [status=ACTIVE | stage=ETAPA_2_CALIFICACION | escalated=false]: 📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos". | Hola, Carlos, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. Con gusto te oriento y vamos por partes. | Antes de pasar precios oficiales, ¿ya conocías Immunotec o es la primera vez que escuchas de él? | Vamos paso a paso y sin presiones.
+
+[T2 19:26:22] PROSPECTO (Carlos): Sí, dime.
+[T2 19:26:22] BOT [status=ACTIVE | stage=ETAPA_2_CALIFICACION | escalated=false]: Entendido. ¿Te interesa más el producto para consumo, el ingreso extra, o las dos cosas? | Vamos paso a paso y sin presiones.
+
+[T3 19:26:22] PROSPECTO (Carlos): Sí, lo conozco.
+[T3 19:26:22] BOT [status=ACTIVE | stage=ETAPA_2_CALIFICACION | escalated=false]: Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal? | Vamos paso a paso y sin presiones.
+
+[T4 19:26:22] PROSPECTO (Carlos): El negocio, me interesa.
+[T4 19:26:22] BOT [status=ACTIVE | stage=PRESENTADO | escalated=false]: Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica. | Del 1 al 10, ¿qué tan listo te sientes para empezar? | Vamos paso a paso y sin presiones.
+
+[T5 19:26:22] PROSPECTO (Carlos): ¿O sea que no quieres intercambiar clientes?
+[T5 19:26:22] BOT [status=ESCALATED | stage=ESCALATED | escalated=true]: Soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. | No tengo ese dato confirmado en la fuente oficial, Carlos, prefiero no inventarte nada y lo confirmo con Nestor. | Pausé el asistente virtual y pasé tu consulta a Nestor para darte respuesta exacta.
+
+[T6 19:26:22] PROSPECTO (Carlos): Ok, si no se puede, que me lo diga una persona.
+[T6 19:26:22] BOT [status=PAUSED_BY_HUMAN | stage= | escalated=false]: <VACIO>

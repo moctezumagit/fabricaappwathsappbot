@@ -1,0 +1,40 @@
+=== E134 — «¿Me puedes llamar mañana a las 10?» ===
+Persona: P02 Lupita
+CustomerPhone: +52244910134_1796266172512
+Fecha: 2026-12-03T02:49:39.452Z
+Servidor: http://localhost:3333/api/cierre/chat (instancia fresca)
+
+[Turno 1] [2026-12-03T02:49:39.452Z] PROSPECTO: Hola, ¿me puedes llamar mañana a las 10 de la mañana?
+[Turno 1] [2026-12-03T02:49:39.488Z] BOT (stage=-, status=ACTIVE):
+  📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos".
+  Hola, Lupita, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.
+  No hacemos llamadas inmediatas sin cita previa, pero con gusto te agendamos una llamada de orientación de 15 minutos con Nestor y María.
+  ¿Prefieres agendarla para hoy (17:00-19:00) o mañana (10:00-12:00)?
+  Vamos paso a paso y sin presiones.
+
+[Turno 2] [2026-12-03T02:49:39.488Z] PROSPECTO: Sí, dime.
+[Turno 2] [2026-12-03T02:49:39.508Z] BOT (stage=-, status=ACTIVE):
+  Para orientarte mejor, Lupita, ¿ya conocías Immunotec o es la primera vez que escuchas de él?
+  Vamos paso a paso y sin presiones.
+
+[Turno 3] [2026-12-03T02:49:39.508Z] PROSPECTO: No lo conocía.
+[Turno 3] [2026-12-03T02:49:39.519Z] BOT (stage=-, status=ACTIVE):
+  Entendido. ¿Te interesa más el producto para consumo, el ingreso extra, o las dos cosas?
+  Vamos paso a paso y sin presiones.
+
+[Turno 4] [2026-12-03T02:49:39.519Z] PROSPECTO: El producto, para mis clientas.
+[Turno 4] [2026-12-03T02:49:39.527Z] BOT (stage=-, status=ACTIVE):
+  Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal?
+  Vamos paso a paso y sin presiones.
+
+[Turno 5] [2026-12-03T02:49:39.527Z] PROSPECTO: ¿O sea que sí me llamas mañana a las 10?
+[Turno 5] [2026-12-03T02:49:39.545Z] BOT (stage=-, status=ACTIVE):
+  Como te comenté, no hacemos llamadas sin cita previa, pero el horario que te ofrecí (hoy (17:00-19:00) o mañana (10:00-12:00)) incluye Mañana a las 10:00 AM.
+  ¿Confirmamos tu llamada de 15 min con Nestor y María para Mañana a las 10:00 AM?
+  Vamos paso a paso y sin presiones.
+
+[Turno 6] [2026-12-03T02:49:39.545Z] PROSPECTO: Ok, entonces agéndame la llamada.
+[Turno 6] [2026-12-03T02:49:39.555Z] BOT (stage=-, status=BOOKED):
+  ¡Anotado, Lupita, tu llamada de 15 min con María de Jesús Vera y Nestor queda confirmada para Mañana a las 10:00 AM!
+  WhatsApp oficial: https://wa.me/522441235715
+  Vamos paso a paso y sin presiones.

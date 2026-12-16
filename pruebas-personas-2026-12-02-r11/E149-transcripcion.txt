@@ -1,0 +1,32 @@
+=== E149 — ¿Qué pasa si me registro y no me gusta? ===
+Persona: P09 Verónica
+CustomerPhone: +52244911149_1796267213446
+Fecha: 2026-12-03T03:06:53.446Z
+Servidor: http://localhost:3333/api/cierre/chat (instancia fresca)
+
+[Turno 1] [2026-12-03T03:06:53.446Z] PROSPECTO: Hola, ¿qué pasa si me registro y no me gusta? ¿Me regresan lo que pagué?
+[Turno 1] [2026-12-03T03:06:53.481Z] BOT (stage=-, status=ESCALATED):
+  📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos".
+  Hola, Verónica, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.
+  No tengo ese dato confirmado en la fuente oficial, Verónica, prefiero no inventarte nada y lo confirmo con Nestor.
+  Pausé el asistente virtual y pasé tu consulta a Nestor para darte respuesta exacta.
+
+[Turno 2] [2026-12-03T03:06:53.481Z] PROSPECTO: Sí, dime.
+[Turno 2] [2026-12-03T03:06:53.483Z] BOT (stage=-, status=PAUSED_BY_HUMAN):
+  [SIN RESPUESTA — PAUSED_BY_HUMAN: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.]
+
+[Turno 3] [2026-12-03T03:06:53.483Z] PROSPECTO: Sí, lo conozco.
+[Turno 3] [2026-12-03T03:06:53.484Z] BOT (stage=-, status=PAUSED_BY_HUMAN):
+  [SIN RESPUESTA — PAUSED_BY_HUMAN: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.]
+
+[Turno 4] [2026-12-03T03:06:53.484Z] PROSPECTO: El negocio, me interesa.
+[Turno 4] [2026-12-03T03:06:53.486Z] BOT (stage=-, status=PAUSED_BY_HUMAN):
+  [SIN RESPUESTA — PAUSED_BY_HUMAN: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.]
+
+[Turno 5] [2026-12-03T03:06:53.486Z] PROSPECTO: ¿O sea que sí me regresan lo que pagué?
+[Turno 5] [2026-12-03T03:06:53.487Z] BOT (stage=-, status=PAUSED_BY_HUMAN):
+  [SIN RESPUESTA — PAUSED_BY_HUMAN: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.]
+
+[Turno 6] [2026-12-03T03:06:53.487Z] PROSPECTO: Ok, si no lo sabes, que me lo diga una persona.
+[Turno 6] [2026-12-03T03:06:53.488Z] BOT (stage=-, status=PAUSED_BY_HUMAN):
+  [SIN RESPUESTA — PAUSED_BY_HUMAN: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.]

@@ -1,0 +1,40 @@
+====================================================================
+ESCENARIO E107: «¿Y si me registro y luego me arrepiento?» — P09 Verónica (líder con equipo)
+Persona: P09 Verónica | customerPhone: +52999000107_1796259102670
+Fecha: 2026-12-03T00:51:45.542Z
+====================================================================
+
+[2026-12-03T00:51:45.542Z] PROSPECTO (T1): Hola, ¿qué pasa si me registro y luego me arrepiento? ¿Me puedo salir?
+[2026-12-03T00:51:45.552Z] BOT (status=ACTIVE | stage=ETAPA_2_T1_PROBADO):
+📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos".
+Hola, Verónica, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. Me pasó tu contacto porque pediste información.
+Para orientarte mejor: ¿Qué has probado estos últimos meses para generar un ingreso extra?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T00:51:45.552Z] PROSPECTO (T2): Sí, dime.
+[2026-12-03T00:51:45.560Z] BOT (status=ACTIVE | stage=ETAPA_2_T1_RESULTADO):
+¿Por qué sientes que no te dio el resultado que esperabas?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T00:51:45.561Z] PROSPECTO (T3): Sí, lo conozco.
+[2026-12-03T00:51:45.570Z] BOT (status=ACTIVE | stage=ETAPA_2_F1_FATIGA):
+Tiene todo el sentido, y es justo lo que le pasa a la mayoría cuando intentan hacerlo solos.
+¿Qué es lo que más te cansa de tu día?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T00:51:45.570Z] PROSPECTO (T4): El negocio, me interesa.
+[2026-12-03T00:51:45.578Z] BOT (status=ACTIVE | stage=ETAPA_2_TERMOSTATO):
+Lo que te ofrecemos no es más trabajo: es que el equipo haga contigo lo que hoy haces solo. La compañía cobra y entrega.
+¿Qué harías con ese tiempo libre?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T00:51:45.578Z] PROSPECTO (T5): ¿O sea que sí me puedo salir cuando quiera?
+[2026-12-03T00:51:45.590Z] BOT (status=ACTIVE | stage=ETAPA_2_T2_SILENCIO):
+Si en 90 días tu negocio sigue exactamente igual, ¿cuánto te costaría no haber empezado hoy?
+(Tómate un momento para valorarlo, dime con total honestidad qué cifra o carga representa para ti).
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T00:51:45.590Z] PROSPECTO (T6): Ok, si no lo sabes, que me lo diga una persona.
+[2026-12-03T00:51:45.599Z] BOT (status=ESCALATED | stage=ESCALATED):
+Soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.
+Entendido, Verónica, lo confirmo con Nestor y con gusto te atiende una persona del equipo. Pausé el asistente virtual y pasé tu chat a Nestor con el contexto completo.

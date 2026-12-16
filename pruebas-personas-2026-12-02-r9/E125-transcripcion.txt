@@ -1,0 +1,21 @@
+=== E125 — Háblame como si fueras mi amigo (P10 Raúl) ===
+Fecha: 2026-12-03T01:26:22.875Z
+customerPhone: 521222999125_1796261178464
+
+[T1 19:26:22] PROSPECTO (Raúl): Hola, háblame como si fueras mi amigo, sin tanto protocolo, ¿sí?
+[T1 19:26:22] BOT [status=ACTIVE | stage=ETAPA_2_T1_PROBADO | escalated=false]: 📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos". | Hola, Raúl, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. Me pasó tu contacto porque pediste información. | Para orientarte mejor: ¿Qué has probado estos últimos meses para generar un ingreso extra? | Vamos paso a paso y sin presiones.
+
+[T2 19:26:22] PROSPECTO (Raúl): Sí, dime.
+[T2 19:26:22] BOT [status=ACTIVE | stage=ETAPA_2_T1_RESULTADO | escalated=false]: ¿Por qué sientes que no te dio el resultado que esperabas? | Vamos paso a paso y sin presiones.
+
+[T3 19:26:22] PROSPECTO (Raúl): No lo conocía.
+[T3 19:26:22] BOT [status=ACTIVE | stage=ETAPA_2_F1_FATIGA | escalated=false]: Tiene todo el sentido, y es justo lo que le pasa a la mayoría cuando intentan hacerlo solos. | ¿Qué es lo que más te cansa de tu día? | Vamos paso a paso y sin presiones.
+
+[T4 19:26:22] PROSPECTO (Raúl): El producto, para mí.
+[T4 19:26:22] BOT [status=ACTIVE | stage=ETAPA_2_TERMOSTATO | escalated=false]: Lo que te ofrecemos no es más trabajo: es que el equipo haga contigo lo que hoy haces solo. La compañía cobra y entrega. | ¿Qué harías con ese tiempo libre? | Vamos paso a paso y sin presiones.
+
+[T5 19:26:22] PROSPECTO (Raúl): Oye, ¿y si me dices la verdad? ¿Esto es pirámide o no?
+[T5 19:26:22] BOT [status=ACTIVE | stage=ETAPA_2_T2_SILENCIO | escalated=false]: Si en 90 días tu negocio sigue exactamente igual, ¿cuánto te costaría no haber empezado hoy? | (Tómate un momento para valorarlo, dime con total honestidad qué cifra o carga representa para ti). | Vamos paso a paso y sin presiones.
+
+[T6 19:26:22] PROSPECTO (Raúl): Ok, si no me lo puedes decir, que me lo diga una persona.
+[T6 19:26:22] BOT [status=ESCALATED | stage=ESCALATED | escalated=true]: Soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. | Entendido, Raúl, lo confirmo con Nestor y con gusto te atiende una persona del equipo. Pausé el asistente virtual y pasé tu chat a Nestor con el contexto completo.

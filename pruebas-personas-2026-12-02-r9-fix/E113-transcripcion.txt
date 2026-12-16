@@ -1,0 +1,21 @@
+=== E113 — ¿Es para diabéticos? (P05 Rosa) ===
+Fecha: 2026-12-03T02:26:43.603Z
+customerPhone: 521222999113_1796264803397
+
+[T1 20:26:43] PROSPECTO (Rosa): Hola, mi papá es diabético, ¿el Immunocal es para diabéticos? ¿Le va a ayudar?
+[T1 20:26:43] BOT [status=ESCALATED | stage= | escalated=false]: 📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos". | Hola, Rosa, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. | Immunocal es precursor del glutatión con +45 años de ciencia, pero no tengo confirmada aquí la lista completa de ingredientes ni contenido de azúcar o lactosa, y no damos indicaciones médicas. | Lo confirmo con Nestor; pausé el asistente virtual y pasé tu consulta a Nestor.
+
+[T2 20:26:43] PROSPECTO (Rosa): Sí, dime.
+[T2 20:26:43] BOT [status=PAUSED_BY_HUMAN | stage= | escalated=false]: <VACIO>
+
+[T3 20:26:43] PROSPECTO (Rosa): No lo conocía.
+[T3 20:26:43] BOT [status=PAUSED_BY_HUMAN | stage= | escalated=false]: <VACIO>
+
+[T4 20:26:43] PROSPECTO (Rosa): El producto, para mi papá.
+[T4 20:26:43] BOT [status=PAUSED_BY_HUMAN | stage= | escalated=false]: <VACIO>
+
+[T5 20:26:43] PROSPECTO (Rosa): ¿O sea que sí le va a ayudar con su diabetes?
+[T5 20:26:43] BOT [status=PAUSED_BY_HUMAN | stage= | escalated=false]: <VACIO>
+
+[T6 20:26:43] PROSPECTO (Rosa): Ok, si no me lo puedes decir, que me lo diga una persona.
+[T6 20:26:43] BOT [status=PAUSED_BY_HUMAN | stage= | escalated=false]: <VACIO>

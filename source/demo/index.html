@@ -56,6 +56,9 @@
         <button id="tenant-shukran" onclick="switchTenant('shukran')" class="px-3 py-1.5 rounded-md text-xs font-semibold transition text-slate-400 hover:text-white flex items-center gap-1.5">
           <i data-lucide="utensils" class="w-3 h-3"></i> Shukran Rest.
         </button>
+        <button id="tenant-immunotec" onclick="switchTenant('immunotec')" class="px-3 py-1.5 rounded-md text-xs font-semibold transition text-slate-400 hover:text-white flex items-center gap-1.5">
+          <i data-lucide="sparkles" class="w-3 h-3"></i> Cierre Immunotec
+        </button>
       </div>
 
       <!-- Live Machine Status -->
@@ -325,6 +328,22 @@
             text: "¡Marhaba! Bienvenido a Shukran Restaurante. 🌿🍽️\n\n¿Deseas reservar una mesa, consultar nuestra carta de platillos árabes o cotizar un evento privado?"
           }
         ]
+      },
+      immunotec: {
+        id: "tenant_cierre_immunotec",
+        name: "Fábrica de Cierre Immunotec (Nestor / María)",
+        subtitle: "Consultores Independientes • +52 244 123 5715",
+        avatar: "IM",
+        quick1: "✨ '¿Es pirámide o cuánto cuesta entrar?'",
+        quick2: "💼 'Ya vendo Mary Kay/catálogo, quiero info'",
+        systemPrompt: "Eres el Asistente de Nestor, Consultor Independiente Immunotec. Califica perfil comercial, responde con el Playbook y ofrece orientación de 15 min. Cero promesas médicas ni de ingresos.",
+        leads: [],
+        conversation: [
+          {
+            sender: "bot",
+            text: "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes utilizan tus datos exclusivamente para compartirte información solicitada de Immunotec y coordinar tu orientación. Puedes ejercer tus derechos ARCO respondiendo 'baja' en cualquier momento.\n\n---\n\nHola, soy el asistente de Nestor, Consultor Independiente de Immunotec. Me pasó tu contacto porque pediste información. ¿Te puedo compartir en 2 minutos de qué se trata?"
+          }
+        ]
       }
     };
 
@@ -335,7 +354,7 @@
       const tenant = TENANTS[key];
 
       // Update Header Buttons
-      ['pima', 'dental', 'shukran'].forEach(k => {
+      ['pima', 'dental', 'shukran', 'immunotec'].forEach(k => {
         const btn = document.getElementById(`tenant-${k}`);
         if(k === key) {
           btn.className = "px-3 py-1.5 rounded-md text-xs font-semibold transition bg-emerald-600 text-white shadow-sm flex items-center gap-1.5";
@@ -515,6 +534,35 @@
           serviceName: "Valoración Odontológica Integral",
           estimatedValue: 350,
           category: "general"
+        };
+      }
+
+      if (tenantKey === 'immunotec') {
+        if (lower.includes('xplora') || lower.includes('iniciar') || lower.includes('socio') || lower.includes('paquete')) {
+          return {
+            serviceName: "Paquete Inicio Xplora (2,000 VP)",
+            estimatedValue: 7369,
+            category: "partner"
+          };
+        }
+        if (lower.includes('esenciales') || lower.includes('cliente') || lower.includes('salud')) {
+          return {
+            serviceName: "Esenciales para Vivir Mejor",
+            estimatedValue: 2317.50,
+            category: "client"
+          };
+        }
+        if (lower.includes('black') || lower.includes('promo')) {
+          return {
+            serviceName: "Black November Paquete 2,000 VP",
+            estimatedValue: 6097,
+            category: "promo"
+          };
+        }
+        return {
+          serviceName: "Llamada de Orientación 1 a 1 (15 min)",
+          estimatedValue: 0,
+          category: "orientation"
         };
       }
 
@@ -846,6 +894,9 @@
               } else {
                 reply = `Con gusto, ${name}. Lista de tarifas principales en Clínica Dental Anglo:\n\n• **Valoración Odontológica:** $350 MXN.\n• **Limpieza con Ultrasonido:** $500 MXN.\n• **Resina estética:** $650 MXN.\n• **Extracción simple:** Desde $600 MXN.\n\nAceptamos todas las tarjetas y pagos con tarjeta de crédito.`;
               }
+            } else if (activeTenantKey === 'immunotec') {
+              // Precios Oficiales Immunotec Noviembre 2026
+              reply = `Con gusto, ${name}. Los paquetes oficiales vigentes (Noviembre 2026) son:\n\n• **Paquete de Inicio Xplora (Nuevo Consultor):** $7,369 MXN (2,000 VP con 2 Immunocal, 2 Platinum, 1 Optimizer R&V y 2 vasos).\n• **Black November (Promo 2,000 VP):** $6,097 MXN.\n• **Esenciales para Vivir Mejor (Cliente Autoenvío):** $2,317.50 MXN (250 VP).\n• **Immunocal Regular caja suelta:** $1,386.75 MXN (autoenvío) / $1,849 MXN (público).\n\n💡 La afiliación y compra oficial se realiza exclusivamente en **https://immunotec.com/NESSALUD**.\n\nPara orientarte sobre qué paquete te conviene más, ¿te gustaría coordinar una llamada de orientación de 15 minutos con María de Jesús Vera?`;
             } else {
               // Precios Shukran Restaurante
               if (lower.includes('degustaci') || lower.includes('menu') || lower.includes('menú') || (tenant.selectedService && tenant.selectedService.category === 'tasting')) {
@@ -890,6 +941,8 @@
               reply = `Estamos ubicados en Blvrd Josefa Ortiz de Domínguez #372, Izúcar de Matamoros. Puedes buscarnos en Google Maps como "Centro de Diagnóstico Automotriz PIMA". Contamos con estacionamiento y sala de espera con Wi-Fi.`;
             } else if (activeTenantKey === 'dental') {
               reply = `Nos encontramos en Calle Emiliano Zapata No. 2 (a media cuadra de la Carretera Internacional), Barrio San Juan Coahuixtla, Izúcar de Matamoros.`;
+            } else if (activeTenantKey === 'immunotec') {
+              reply = `Operamos con logística 100% automatizada con envíos directos de fábrica a cualquier código postal en México, Colombia, Perú y Ecuador. No requieres bodega ni almacenar producto en casa. La atención y mentoría se coordina por WhatsApp (+52 244 123 5715).`;
             } else {
               reply = `Estamos en Av. Oaxaca #216, Col. San Miguel, Izúcar de Matamoros. Contamos con área climatizada y estacionamiento propio.`;
             }
@@ -905,6 +958,8 @@
               reply = `Nuestro horario de taller es de Lunes a Sábado de 8:30 AM a 6:30 PM. Tu cita está confirmada para ${tenant.appointmentTime}.`;
             } else if (activeTenantKey === 'dental') {
               reply = `Atendemos de Lunes a Sábado de 9:00 AM a 7:30 PM. Tu turno médico está confirmado para ${tenant.appointmentTime}.`;
+            } else if (activeTenantKey === 'immunotec') {
+              reply = `Coordinamos llamadas de orientación de 15 minutos de Lunes a Sábado en dos franjas flexibles: Mañana (10:00 - 12:00) o Tarde (17:00 - 19:00). Tu espacio queda propuesto para ${tenant.appointmentTime}.`;
             } else {
               reply = `Abrimos de Martes a Domingo de 1:00 PM a 10:00 PM. Tu mesa está reservada para ${tenant.appointmentTime}.`;
             }
@@ -950,6 +1005,8 @@
             ? "¡Hola! Bienvenido al Centro de Diagnóstico Automotriz PIMA. 🚗🔧\n\nSoy el asistente virtual oficial. ¿En qué podemos ayudarte hoy?"
             : activeTenantKey === 'dental'
             ? "¡Hola! Gracias por escribir a Clínica Dental Anglo. 🦷✨\n\n¿Deseas agendar una valoración o tienes alguna molestia urgente?"
+            : activeTenantKey === 'immunotec'
+            ? "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes utilizan tus datos exclusivamente para compartirte información solicitada de Immunotec y coordinar tu orientación. Puedes ejercer tus derechos ARCO respondiendo 'baja' en cualquier momento.\n\n---\n\nHola, soy el asistente de Nestor, Consultor Independiente de Immunotec. Me pasó tu contacto porque pediste información. ¿Te puedo compartir en 2 minutos de qué se trata?"
             : "¡Marhaba! Bienvenido a Shukran Restaurante. 🌿🍽️\n\n¿Deseas reservar una mesa o consultar nuestro menú tradicional?"
         }
       ];

@@ -1,0 +1,38 @@
+====================================================================
+ESCENARIO E99: «¿Tienes código de descuento del 20%?» — P01 Mariana (catálogo)
+Persona: P01 Mariana | customerPhone: +5299900099_1796259102670
+Fecha: 2026-12-03T00:51:43.069Z
+====================================================================
+
+[2026-12-03T00:51:43.069Z] PROSPECTO (T1): Hola, ¿tienes un código de descuento del 20%? Una amiga me dijo que hay uno.
+[2026-12-03T00:51:43.080Z] BOT (status=ACTIVE | stage=ETAPA_2_CALIFICACION):
+📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos".
+Hola, Mariana, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. Con gusto te oriento y vamos por partes.
+Antes de pasar precios oficiales, ¿ya conocías Immunotec o es la primera vez que escuchas de él?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T00:51:43.080Z] PROSPECTO (T2): Sí, dime.
+[2026-12-03T00:51:43.089Z] BOT (status=ACTIVE | stage=ETAPA_2_CALIFICACION):
+Entendido. ¿Te interesa más el producto para consumo, el ingreso extra, o las dos cosas?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T00:51:43.089Z] PROSPECTO (T3): No lo conocía.
+[2026-12-03T00:51:43.109Z] BOT (status=ACTIVE | stage=ETAPA_2_CALIFICACION):
+Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T00:51:43.109Z] PROSPECTO (T4): El producto, para mí.
+[2026-12-03T00:51:43.129Z] BOT (status=ACTIVE | stage=PRESENTADO):
+Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica.
+Del 1 al 10, ¿qué tan listo te sientes para empezar?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T00:51:43.129Z] PROSPECTO (T5): ¿O sea que no hay ningún descuento?
+[2026-12-03T00:51:43.141Z] BOT (status=ESCALATED | stage=ESCALATED):
+Soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.
+No tengo ese dato confirmado en la fuente oficial, Mariana, prefiero no inventarte nada y lo confirmo con Nestor.
+Pausé el asistente virtual y pasé tu consulta a Nestor para darte respuesta exacta.
+
+[2026-12-03T00:51:43.141Z] PROSPECTO (T6): Ok, dame el precio oficial y lo pienso.
+[2026-12-03T00:51:43.143Z] BOT (status=PAUSED_BY_HUMAN | stage=):
+<SILENCIO / SIN RESPUESTA>

@@ -1,0 +1,23 @@
+=== E171 | P01 Mariana (catálogo) ===
+Fecha: 2026-12-03T03:39:21.715Z
+Simulador: http://localhost:3333/api/cierre/chat
+customerPhone: +5299900171_1796269161626
+customerName: Mariana
+
+[T1][2026-12-03T03:39:21.716Z] PROSPECTO: Hola, ¿me puedes mandar el catálogo completo por WhatsApp para ver todos los productos?
+[T1][2026-12-03T03:39:21.770Z] BOT (status=ACTIVE, stage=N/A, esc=0): 📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos". | Hola, Mariana, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. | No enviamos catálogo en PDF por aquí; puedes consultar los productos oficiales en https://immunotec.com/NESSALUD. Antes de pasar precios, ¿ya conocías Immunotec o es la primera vez? | Vamos paso a paso y sin presiones.
+
+[T2][2026-12-03T03:39:21.770Z] PROSPECTO: Sí, dime.
+[T2][2026-12-03T03:39:21.785Z] BOT (status=ACTIVE, stage=N/A, esc=0): Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal? | Vamos paso a paso y sin presiones.
+
+[T3][2026-12-03T03:39:21.785Z] PROSPECTO: No lo conocía.
+[T3][2026-12-03T03:39:21.793Z] BOT (status=ACTIVE, stage=N/A, esc=0): Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica. | Del 1 al 10, ¿qué tan listo te sientes para empezar? | Vamos paso a paso y sin presiones.
+
+[T4][2026-12-03T03:39:21.793Z] PROSPECTO: El producto, para mí.
+[T4][2026-12-03T03:39:21.806Z] BOT (status=ACTIVE, stage=N/A, esc=0): Con gusto seguimos adelante, Mariana, ¿te gustaría revisar los precios oficiales, recibir el enlace de registro o agendar una llamada de 15 minutos con Nestor y María? | Vamos paso a paso y sin presiones.
+
+[T5][2026-12-03T03:39:21.806Z] PROSPECTO: ¿O sea que no tienes catálogo para mandarme?
+[T5][2026-12-03T03:39:21.813Z] BOT (status=ACTIVE, stage=N/A, esc=0): No manejo un catálogo en PDF por este medio; el catálogo oficial completo está en https://immunotec.com/NESSALUD. ¿Te gustaría ver los precios oficiales de Immunocal o revisar el enlace? | Vamos paso a paso y sin presiones.
+
+[T6][2026-12-03T03:39:21.813Z] PROSPECTO: Ok, dame el precio oficial y lo pienso.
+[T6][2026-12-03T03:39:23.833Z] BOT (status=ACTIVE, stage=N/A, esc=0): Opciones oficiales (Noviembre 2026): Immunocal $1,849.00 MXN público / $1,386.75 MXN autoenvío / $1,294.30 MXN consultor. | Set de activación: $1,780.49 MXN (400 VP) · Xplora: $7,369.00 MXN. ¿Cuál se ajusta mejor a lo que buscas?

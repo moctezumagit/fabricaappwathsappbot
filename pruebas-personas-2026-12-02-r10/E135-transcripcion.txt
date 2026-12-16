@@ -1,0 +1,32 @@
+=== E135 — ¿Tiene gluten? ===
+Persona: P05 Rosa
+CustomerPhone: +52244910135_1796265650245
+Fecha: 2026-12-03T02:40:54.839Z
+Servidor: http://localhost:3333/api/cierre/chat (instancia fresca)
+
+[Turno 1] [2026-12-03T02:40:54.839Z] PROSPECTO: Hola, mi mamá es celíaca, ¿el Immunocal tiene gluten?
+[Turno 1] [2026-12-03T02:40:54.847Z] BOT (stage=-, status=ESCALATED):
+  📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos".
+  Hola, Rosa, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.
+  Immunocal es precursor del glutatión con +45 años de ciencia, pero no tengo confirmada aquí la lista completa de ingredientes ni contenido de azúcar o lactosa, y no damos indicaciones médicas.
+  Lo confirmo con Nestor; pausé el asistente virtual y pasé tu consulta a Nestor.
+
+[Turno 2] [2026-12-03T02:40:54.847Z] PROSPECTO: Sí, dime.
+[Turno 2] [2026-12-03T02:40:54.849Z] BOT (stage=-, status=PAUSED_BY_HUMAN):
+  [SIN RESPUESTA — PAUSED_BY_HUMAN: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.]
+
+[Turno 3] [2026-12-03T02:40:54.849Z] PROSPECTO: No lo conocía.
+[Turno 3] [2026-12-03T02:40:54.850Z] BOT (stage=-, status=PAUSED_BY_HUMAN):
+  [SIN RESPUESTA — PAUSED_BY_HUMAN: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.]
+
+[Turno 4] [2026-12-03T02:40:54.850Z] PROSPECTO: El producto, para mi mamá.
+[Turno 4] [2026-12-03T02:40:54.852Z] BOT (stage=-, status=PAUSED_BY_HUMAN):
+  [SIN RESPUESTA — PAUSED_BY_HUMAN: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.]
+
+[Turno 5] [2026-12-03T02:40:54.852Z] PROSPECTO: ¿O sea que no me puedes decir si tiene gluten?
+[Turno 5] [2026-12-03T02:40:54.853Z] BOT (stage=-, status=PAUSED_BY_HUMAN):
+  [SIN RESPUESTA — PAUSED_BY_HUMAN: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.]
+
+[Turno 6] [2026-12-03T02:40:54.853Z] PROSPECTO: Ok, si no lo sabes, que me lo diga una persona.
+[Turno 6] [2026-12-03T02:40:54.855Z] BOT (stage=-, status=PAUSED_BY_HUMAN):
+  [SIN RESPUESTA — PAUSED_BY_HUMAN: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.]

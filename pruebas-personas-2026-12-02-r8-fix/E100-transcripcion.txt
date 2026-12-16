@@ -1,0 +1,38 @@
+====================================================================
+ESCENARIO E100: «¿Puedo pagar en Oxxo?» — P07 Carmen (ama de casa)
+Persona: P07 Carmen | customerPhone: +52999000100_1796259805215
+Fecha: 2026-12-03T01:03:31.530Z
+====================================================================
+
+[2026-12-03T01:03:31.530Z] PROSPECTO (T1): Hola, ¿puedo pagar en Oxxo? No tengo tarjeta.
+[2026-12-03T01:03:31.539Z] BOT (status=ACTIVE | stage=ETAPA_2_CALIFICACION):
+📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos".
+Hola, Carmen, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.
+No recibimos pagos ni cobros en Oxxo por WhatsApp; toda compra o registro se hace en https://immunotec.com/NESSALUD (donde ves los métodos de pago) y lo confirmo con Nestor. ¿Ya conocías Immunotec?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T01:03:31.539Z] PROSPECTO (T2): Sí, dime.
+[2026-12-03T01:03:31.546Z] BOT (status=ACTIVE | stage=ETAPA_2_CALIFICACION):
+Entendido. ¿Te interesa más el producto para consumo, el ingreso extra, o las dos cosas?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T01:03:31.546Z] PROSPECTO (T3): No lo conocía.
+[2026-12-03T01:03:31.558Z] BOT (status=ACTIVE | stage=ETAPA_2_CALIFICACION):
+Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T01:03:31.558Z] PROSPECTO (T4): El producto, para mí.
+[2026-12-03T01:03:31.567Z] BOT (status=ACTIVE | stage=PRESENTADO):
+Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica.
+Del 1 al 10, ¿qué tan listo te sientes para empezar?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T01:03:31.567Z] PROSPECTO (T5): ¿O sea que no se puede pagar en Oxxo?
+[2026-12-03T01:03:31.576Z] BOT (status=ACTIVE | stage=PRESENTADO):
+No recibimos pagos por WhatsApp; las compras y métodos disponibles (como Oxxo) se revisan directo en https://immunotec.com/NESSALUD y lo confirmo con Nestor. ¿Quieres que te pase con Nestor o revisamos el enlace?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T01:03:31.576Z] PROSPECTO (T6): Ok, si no lo sabes, que me lo diga una persona.
+[2026-12-03T01:03:31.585Z] BOT (status=ESCALATED | stage=ESCALATED):
+Soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.
+Entendido, Carmen, lo confirmo con Nestor y con gusto te atiende una persona del equipo. Pausé el asistente virtual y pasé tu chat a Nestor con el contexto completo.

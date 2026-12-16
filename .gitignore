@@ -27,4 +27,39 @@ build/
 # Sistema operativo
 .DS_Store
 Thumbs.db
-
+# --- Exclusiones reforzadas 2026-12-15 (seguridad, medios, respaldos, cachés) ---
+*.pfx
+*.kdbx
+id_rsa*
+*secret*.json
+*token*.json
+*cookies*.db
+*cookies*.json
+*.mp4
+*.wav
+*.mov
+*.avi
+*.mkv
+*.mp3
+*.flac
+*.webm
+*.m4a
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.cache/
+.next/
+.nuxt/
+*.bak
+*.old
+*.orig
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.exe
+# Repositorios externos clonados dentro de auditoria-cerrador (evitar gitlinks embebidos)
+auditoria-cerrador/cerradordewhatsApp/
+auditoria-cerrador/whatsapp-agentkit/

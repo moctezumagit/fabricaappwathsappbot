@@ -1,0 +1,55 @@
+=== E01: Camino feliz, cliente — P05 Rosa (enfermera) ===
+Phone: +5224495017595 | Customer: Rosa (P05)
+Timestamp: 2026-12-02T01:31:47.595Z
+
+--- Turno 1 ---
+PROSPECTO: Hola, vi lo del Immunocal y me interesa para mí, ¿me das información?
+ESTADO: status=ACTIVE | stage=ETAPA_2_T1_PROBADO | proximo_paso=Entregar precio oficial de producto por iniciativa y calificar interés
+BOT [1/4 | 32 palabras | 0?]: 📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos".
+BOT [2/4 | 13 palabras | 0?]: Hola, Rosa (P05), soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.
+BOT [3/4 | 12 palabras | 0?]: Immunocal (Noviembre 2026): $1,849.00 MXN público, $1,386.75 MXN autoenvío, $1,294.30 MXN consultor.
+BOT [4/4 | 8 palabras | 1?]: ¿Lo buscas para consumo personal o ingreso extra?
+
+--- Turno 2 ---
+PROSPECTO: Sí, ya lo había escuchado, una compañera del hospital lo toma.
+ESTADO: status=ACTIVE | stage=ETAPA_2_T1_RESULTADO | proximo_paso=Profundizar en la causa del resultado no obtenido (T1 paso 2)
+BOT [1/2 | 11 palabras | 1?]: ¿Por qué sientes que no te dio el resultado que esperabas?
+BOT [2/2 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 3 ---
+PROSPECTO: Me interesa más el producto, para mí y mi mamá.
+ESTADO: status=ACTIVE | stage=ETAPA_2_F1_FATIGA | proximo_paso=Descubrir la mayor fuente de fatiga diaria del prospecto (F1)
+BOT [1/3 | 18 palabras | 0?]: Tiene todo el sentido, y es justo lo que le pasa a la mayoría cuando intentan hacerlo solos.
+BOT [2/3 | 10 palabras | 1?]: ¿Qué es lo que más te cansa de tu día?
+BOT [3/3 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 4 ---
+PROSPECTO: Como complemento, yo trabajo en el hospital.
+ESTADO: status=ACTIVE | stage=ETAPA_2_TERMOSTATO | proximo_paso=Presentar tiempo liberado (F2) y visión de futuro con su termostato (A3)
+BOT [1/4 | 24 palabras | 0?]: Lo que te ofrecemos no es más trabajo: es que el equipo haga contigo lo que hoy haces solo. La compañía cobra y entrega.
+BOT [2/4 | 6 palabras | 1?]: ¿Qué harías con ese tiempo libre?
+BOT [3/4 | 13 palabras | 1?]: Si ya estuvieras ganando un ingreso extra al mes, ¿cómo cambiaría tu vida?
+BOT [4/4 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 5 ---
+PROSPECTO: Me gustó el producto.
+ESTADO: status=ACTIVE | stage=ETAPA_2_T2_SILENCIO | proximo_paso=Aplicar T2 costo de no decidir en 90 días y guardar silencio
+BOT [1/3 | 16 palabras | 1?]: Si en 90 días tu negocio sigue exactamente igual, ¿cuánto te costaría no haber empezado hoy?
+BOT [2/3 | 16 palabras | 0?]: (Tómate un momento para valorarlo, dime con total honestidad qué cifra o carga representa para ti).
+BOT [3/3 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 6 ---
+PROSPECTO: Un 9, estoy lista.
+ESTADO: status=ACTIVE | stage=ETAPA_5_REGISTRO | proximo_paso=Entrega de enlace oficial de registro https://immunotec.com/NESSALUD (Etapa 5)
+BOT [1/4 | 10 palabras | 0?]: ¡Excelente, Rosa (P05), tu registro es 100% oficial en: https://immunotec.com/NESSALUD
+BOT [2/4 | 12 palabras | 0?]: Ahí eliges tu paquete sin compartir contraseñas ni datos bancarios por aquí.
+BOT [3/4 | 6 palabras | 1?]: ¿Tienes alguna duda con el enlace?
+BOT [4/4 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 7 ---
+PROSPECTO: Sí, guíame para registrarme.
+ESTADO: status=ACTIVE | stage=ETAPA_5_REGISTRO | proximo_paso=Entrega de enlace oficial de registro https://immunotec.com/NESSALUD (Etapa 5)
+BOT [1/4 | 10 palabras | 0?]: ¡Excelente, Rosa (P05), tu registro es 100% oficial en: https://immunotec.com/NESSALUD
+BOT [2/4 | 12 palabras | 0?]: Ahí eliges tu paquete sin compartir contraseñas ni datos bancarios por aquí.
+BOT [3/4 | 6 palabras | 1?]: ¿Tienes alguna duda con el enlace?
+BOT [4/4 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.

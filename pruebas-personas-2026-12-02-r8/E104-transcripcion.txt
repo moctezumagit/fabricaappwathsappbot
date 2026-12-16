@@ -1,0 +1,39 @@
+====================================================================
+ESCENARIO E104: Audio con una pregunta — P02 Lupita (estética)
+Persona: P02 Lupita | customerPhone: +52999000104_1796259102670
+Fecha: 2026-12-03T00:51:43.384Z
+====================================================================
+
+[2026-12-03T00:51:43.384Z] PROSPECTO (T1): [audio 1:30]
+[2026-12-03T00:51:43.393Z] BOT (status=ACTIVE | stage=ETAPA_1_PERMISO):
+📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos".
+Hola, Lupita, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.
+Por este medio solo proceso texto, no puedo escuchar audios ni notas de voz.
+¿Me escribes tu pregunta por aquí o te comparto en 2 minutos de qué se trata?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T00:51:43.393Z] PROSPECTO (T2): Sí, dime.
+[2026-12-03T00:51:43.406Z] BOT (status=ACTIVE | stage=ETAPA_2_CALIFICACION):
+Te comparto de Immunocal (precursor del glutatión) y la oportunidad de ingreso con mentoría 1 a 1. ¿Te interesa más el producto, el negocio o las dos cosas?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T00:51:43.406Z] PROSPECTO (T3): No lo conocía.
+[2026-12-03T00:51:43.416Z] BOT (status=ACTIVE | stage=ETAPA_2_CALIFICACION):
+Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T00:51:43.416Z] PROSPECTO (T4): El producto, para mis clientas.
+[2026-12-03T00:51:43.430Z] BOT (status=ACTIVE | stage=PRESENTADO):
+Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica.
+Del 1 al 10, ¿qué tan listo te sientes para empezar?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T00:51:43.431Z] PROSPECTO (T5): ¿Ya escuchaste mi audio? Te pregunté cuánto cuesta.
+[2026-12-03T00:51:43.442Z] BOT (status=ACTIVE | stage=PRESENTADO):
+Por este medio solo proceso texto, no puedo escuchar audios ni notas de voz.
+¿Me escribes tu pregunta en texto para darte el dato oficial exacto?
+
+[2026-12-03T00:51:43.442Z] PROSPECTO (T6): Ok, dame el precio oficial y lo pienso.
+[2026-12-03T00:51:45.467Z] BOT (status=ACTIVE | stage=PRESENTADO):
+Opciones oficiales (Noviembre 2026): Immunocal $1,849.00 MXN público / $1,386.75 MXN autoenvío / $1,294.30 MXN consultor.
+Set de activación: $1,780.49 MXN (400 VP) · Xplora: $7,369.00 MXN. ¿Cuál se ajusta mejor a lo que buscas?

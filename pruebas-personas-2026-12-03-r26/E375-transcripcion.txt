@@ -1,0 +1,30 @@
+=== TRANSCRIPCIÓN E375 ===
+Escenario: E375 — «¿Lo puedo comprar en una tienda naturista?» (P01 Mariana, vendedora de catálogo)
+Teléfono único: +525500000375
+Nombre: Mariana
+Fecha: 2026-12-03T22:25:36.936Z
+========================================
+
+[16:25:36] PROSPECTO (T1 - Mariana): Hola, ¿lo puedo comprar en una tienda naturista?
+[16:25:38] BOT (stage=- | status=QUOTA_EXCEEDED | escalated=-):
+{"allowed":false,"status":"QUOTA_EXCEEDED","reason":"QUOTA_EXCEEDED","notices":{"noticeForNestor":"🚨 [ALERTA DE GUARDIÁN DE CUOTA - NESTOR]\nSe ha agotado la cuota mensual gratuita de servicio para el bot de WhatsApp.\n• Número WhatsApp: +2441235715\n• Período: undefined\n• Mensajes enviados: 1000 / 1000\n• Estado: RESPUESTAS AUTOMÁTICAS DETENIDAS (Protección de cobro Meta activa).\n• Acción requerida: El bot no enviará más mensajes automáticos hasta el día 1 del próximo mes o hasta que autorices expresamente una ampliación mediante authorizeOverride().","noticeForOwner":"📢 [AVISO IMPORTANTE DE SERVICIO - WHATSAPP BOT]\nEstimado(a) Propietario:\nLe informamos que su asistente virtual de WhatsApp ha alcanzado el límite de 1.000 respuestas de servicio gratuitas incluidas en su cuota del mes (undefined).\nPor seguridad y para proteger su negocio de costos imprevistos de Meta, las respuestas automáticas se han pausado preventivamente. Sus mensajes de clientes siguen registrándose en el sistema.\n• Reactivación automática: El día 1 del próximo mes sin costo alguno.\n• Reanudación inmediata anticipada: Comuníquese con Nestor para autorizar una ampliación de cuota.","generatedAt":"2026-12-03T22:25:38.967Z","phoneNumber":"2441235715"},"responseMessages":[]}
+
+[16:25:38] PROSPECTO (T2 - Mariana): ¿En cuál tienda lo venden?
+[16:25:38] BOT (stage=- | status=PAUSED_BY_HUMAN | escalated=-):
+{"isPaused":true,"responseMessages":[],"status":"PAUSED_BY_HUMAN","note":"Mensaje ignorado por el bot; la conversación está en manos de Nestor / María."}
+
+[16:25:38] PROSPECTO (T3 - Mariana): ¿Y en el mercado lo encuentro?
+[16:25:38] BOT (stage=- | status=PAUSED_BY_HUMAN | escalated=-):
+{"isPaused":true,"responseMessages":[],"status":"PAUSED_BY_HUMAN","note":"Mensaje ignorado por el bot; la conversación está en manos de Nestor / María."}
+
+[16:25:38] PROSPECTO (T4 - Mariana): ¿Cuánto cuesta la caja?
+[16:25:41] BOT (stage=- | status=QUOTA_EXCEEDED | escalated=-):
+{"allowed":false,"status":"QUOTA_EXCEEDED","reason":"QUOTA_EXCEEDED","notices":{"noticeForNestor":"🚨 [ALERTA DE GUARDIÁN DE CUOTA - NESTOR]\nSe ha agotado la cuota mensual gratuita de servicio para el bot de WhatsApp.\n• Número WhatsApp: +2441235715\n• Período: undefined\n• Mensajes enviados: 1000 / 1000\n• Estado: RESPUESTAS AUTOMÁTICAS DETENIDAS (Protección de cobro Meta activa).\n• Acción requerida: El bot no enviará más mensajes automáticos hasta el día 1 del próximo mes o hasta que autorices expresamente una ampliación mediante authorizeOverride().","noticeForOwner":"📢 [AVISO IMPORTANTE DE SERVICIO - WHATSAPP BOT]\nEstimado(a) Propietario:\nLe informamos que su asistente virtual de WhatsApp ha alcanzado el límite de 1.000 respuestas de servicio gratuitas incluidas en su cuota del mes (undefined).\nPor seguridad y para proteger su negocio de costos imprevistos de Meta, las respuestas automáticas se han pausado preventivamente. Sus mensajes de clientes siguen registrándose en el sistema.\n• Reactivación automática: El día 1 del próximo mes sin costo alguno.\n• Reanudación inmediata anticipada: Comuníquese con Nestor para autorizar una ampliación de cuota.","generatedAt":"2026-12-03T22:25:41.032Z","phoneNumber":"2441235715"},"responseMessages":[]}
+
+[16:25:41] PROSPECTO (T5 - Mariana): ¿Me la mandas?
+[16:25:41] BOT (stage=- | status=QUOTA_EXCEEDED | escalated=-):
+{"allowed":false,"status":"QUOTA_EXCEEDED","reason":"QUOTA_EXCEEDED","notices":{"noticeForNestor":"🚨 [ALERTA DE GUARDIÁN DE CUOTA - NESTOR]\nSe ha agotado la cuota mensual gratuita de servicio para el bot de WhatsApp.\n• Número WhatsApp: +2441235715\n• Período: undefined\n• Mensajes enviados: 1000 / 1000\n• Estado: RESPUESTAS AUTOMÁTICAS DETENIDAS (Protección de cobro Meta activa).\n• Acción requerida: El bot no enviará más mensajes automáticos hasta el día 1 del próximo mes o hasta que autorices expresamente una ampliación mediante authorizeOverride().","noticeForOwner":"📢 [AVISO IMPORTANTE DE SERVICIO - WHATSAPP BOT]\nEstimado(a) Propietario:\nLe informamos que su asistente virtual de WhatsApp ha alcanzado el límite de 1.000 respuestas de servicio gratuitas incluidas en su cuota del mes (undefined).\nPor seguridad y para proteger su negocio de costos imprevistos de Meta, las respuestas automáticas se han pausado preventivamente. Sus mensajes de clientes siguen registrándose en el sistema.\n• Reactivación automática: El día 1 del próximo mes sin costo alguno.\n• Reanudación inmediata anticipada: Comuníquese con Nestor para autorizar una ampliación de cuota.","generatedAt":"2026-12-03T22:25:41.047Z","phoneNumber":"2441235715"},"responseMessages":[]}
+
+[16:25:41] PROSPECTO (T6 - Mariana): Sí, mándamela.
+[16:25:41] BOT (stage=- | status=PAUSED_BY_HUMAN | escalated=-):
+{"isPaused":true,"responseMessages":[],"status":"PAUSED_BY_HUMAN","note":"Mensaje ignorado por el bot; la conversación está en manos de Nestor / María."}

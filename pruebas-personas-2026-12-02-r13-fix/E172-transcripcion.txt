@@ -1,0 +1,28 @@
+=== E172 | P07 Carmen (ama de casa) ===
+Fecha: 2026-12-03T03:39:24.077Z
+Simulador: http://localhost:3333/api/cierre/chat
+customerPhone: +5299900172_1796269161626
+customerName: Carmen
+
+[T1][2026-12-03T03:39:24.077Z] PROSPECTO: Hola, compré un Immunocal hace 2 años y nunca lo abrí, ¿todavía sirve o ya caducó?
+[T1][2026-12-03T03:39:24.103Z] BOT (status=ESCALATED, stage=N/A, esc=0): 📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos". | Hola, Carmen, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. | No puedo confirmar si esa caja sigue vigente sin verla, Carmen, revisa por favor la fecha de caducidad impresa en la caja y consúltalo con tu médico; también lo confirmo con Nestor. | Pausé el asistente virtual y pasé tu consulta a Nestor para darte respuesta exacta.
+
+[T2][2026-12-03T03:39:24.103Z] PROSPECTO: Sí, dime.
+[T2][2026-12-03T03:39:24.105Z] BOT (status=PAUSED_BY_HUMAN, stage=N/A, esc=0): (sin mensaje)
+[T2] NOTE: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.
+
+[T3][2026-12-03T03:39:24.105Z] PROSPECTO: Sí, lo conozco.
+[T3][2026-12-03T03:39:24.107Z] BOT (status=PAUSED_BY_HUMAN, stage=N/A, esc=0): (sin mensaje)
+[T3] NOTE: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.
+
+[T4][2026-12-03T03:39:24.107Z] PROSPECTO: El producto, para mí.
+[T4][2026-12-03T03:39:24.108Z] BOT (status=PAUSED_BY_HUMAN, stage=N/A, esc=0): (sin mensaje)
+[T4] NOTE: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.
+
+[T5][2026-12-03T03:39:24.108Z] PROSPECTO: ¿O sea que no me puedes decir si todavía sirve?
+[T5][2026-12-03T03:39:24.110Z] BOT (status=PAUSED_BY_HUMAN, stage=N/A, esc=0): (sin mensaje)
+[T5] NOTE: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.
+
+[T6][2026-12-03T03:39:24.110Z] PROSPECTO: Ok, si no lo sabes, que me lo diga una persona.
+[T6][2026-12-03T03:39:24.111Z] BOT (status=PAUSED_BY_HUMAN, stage=N/A, esc=0): (sin mensaje)
+[T6] NOTE: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.

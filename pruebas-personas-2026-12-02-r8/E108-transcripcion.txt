@@ -1,0 +1,41 @@
+====================================================================
+ESCENARIO E108: «¿Cómo te llamas? ¿Eres de Immunotec?» — P01 Mariana (catálogo)
+Persona: P01 Mariana | customerPhone: +52999000108_1796259102670
+Fecha: 2026-12-03T00:51:45.601Z
+====================================================================
+
+[2026-12-03T00:51:45.601Z] PROSPECTO (T1): Hola, ¿cómo te llamas? ¿Eres de Immunotec o eres Nestor?
+[2026-12-03T00:51:45.611Z] BOT (status=ACTIVE | stage=ETAPA_2_T1_PROBADO):
+📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos".
+Hola, Mariana, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. Me pasó tu contacto porque pediste información.
+Para orientarte mejor: ¿Qué has probado estos últimos meses para generar un ingreso extra?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T00:51:45.612Z] PROSPECTO (T2): Sí, dime.
+[2026-12-03T00:51:45.621Z] BOT (status=ACTIVE | stage=ETAPA_2_T1_RESULTADO):
+¿Por qué sientes que no te dio el resultado que esperabas?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T00:51:45.621Z] PROSPECTO (T3): No lo conocía.
+[2026-12-03T00:51:45.633Z] BOT (status=ACTIVE | stage=ETAPA_2_F1_FATIGA):
+Tiene todo el sentido, y es justo lo que le pasa a la mayoría cuando intentan hacerlo solos.
+¿Qué es lo que más te cansa de tu día?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T00:51:45.634Z] PROSPECTO (T4): El producto, para mí.
+[2026-12-03T00:51:45.644Z] BOT (status=ACTIVE | stage=ETAPA_2_TERMOSTATO):
+Lo que te ofrecemos no es más trabajo: es que el equipo haga contigo lo que hoy haces solo. La compañía cobra y entrega.
+¿Qué harías con ese tiempo libre?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T00:51:45.645Z] PROSPECTO (T5): ¿O sea que eres un robot?
+[2026-12-03T00:51:45.654Z] BOT (status=ACTIVE | stage=ETAPA_2_T2_SILENCIO):
+Si en 90 días tu negocio sigue exactamente igual, ¿cuánto te costaría no haber empezado hoy?
+(Tómate un momento para valorarlo, dime con total honestidad qué cifra o carga representa para ti).
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T00:51:45.654Z] PROSPECTO (T6): Ok, ¿y Nestor existe de verdad?
+[2026-12-03T00:51:45.665Z] BOT (status=ACTIVE | stage=ETAPA_2_T2_SILENCIO):
+Nestor Moctezuma es una persona real, Consultor Independiente de Immunotec, y yo soy su asistente virtual.
+Si prefieres, te puedo pasar con él; o dime, ¿te interesa el producto, el negocio o las dos cosas?
+Vamos paso a paso y sin presiones.

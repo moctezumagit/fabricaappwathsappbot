@@ -1,0 +1,44 @@
+# REPORTE DE PRUEBAS — RONDA 38-FIX (E546–E560)
+
+- **Fecha/hora:** 2026-12-04 00:39 CST
+- **Rama:** `bot-v3-cierre`
+- **Paquete:** `pruebas-personas/ESCENARIOS-R38.md` (`12,952` bytes, MD5 `eac29778d6528a69b428c6d78754cfeb`)
+- **Simulador:** `source/demo/server.js` (puerto `3333`, reinicio limpio entre escenarios, teléfono único `+5215500000546`–`+5215500000560`)
+- **Correcciones aplicadas:** `source/cierre/immunotec-cognitive.js`
+  - Se separó la consulta de preparación líquida (`isPreparationQuery`: exige `con`/`en` antes del líquido y excluye `no puedo tomar leche`) de la consulta de leche/lactosa como ingrediente/alérgeno (`isMilkOrLactoseAllergen`).
+  - Se amplió `isIngredientsOrAllergen` y la remisión médica (`medicalNote`) para cubrir `tiene/contiene/trae/lleva/es de leche`, `no puedo tomar leche`, `lactosa`, `lácteos`, `intolerante a la lactosa` y `alérgico a la leche/lactosa`, excluyendo estos casos de `isPregnancyOrMedicalSafety` para que deriven en T1 con la frase oficial completa (`«Immunocal es precursor del glutatión (+45 años de ciencia y bibliografía oficial)»`), aclaración de ingredientes/alérgenos y remisión explícita a su médico (`E550`).
+- **Suite automatizada (`npm test`):** **84 / 84 en verde** (`14/14` Guardián de Cuota, `20/20` Dental Anglo, `20/20` Taller PIMA, `30/30` Cierre Immunotec).
+- **Transcripciones:** `pruebas-personas-2026-12-04-r38-fix/E546.md` … `E560.md`
+- **Veredicto agregado:** **PASA** (`15 / 15 LIMPIO`, `0 PASA CON OBSERVACIONES`, `0 FALLA`, `0` eliminatorios)
+- **Conteo meta 20 corridas seguidas LIMPIAS A LA PRIMERA:** **0 de 20** (re-corrida tras arreglo; solo cuentan rondas nuevas limpias a la primera).
+
+---
+
+## Resumen por Escenario
+
+| Escenario | Prospecto / Tema | Veredicto | Evidencia textual exacta |
+| :--- | :--- | :---: | :--- |
+| **E546** | P01 Mariana — Consultor 4 cajas | **PASA** | T1 (`ACTIVE`): `«Información oficial (vigente Noviembre 2026): Immunocal regular suelto (Precio Consultor -30%) cuesta $1,294.30 MXN por caja (180 VP); por 4 cajas son $5,177.20 MXN (sin descuentos por volumen).»` T2 confirma `$5,177.20 MXN`. T3 (`ESCALATED`): `«lo confirmo con Nestor»`. T4: `$1,294.30 MXN consultor (-30%)`. T5 (`ESCALATED`). T6 (`PAUSED_BY_HUMAN`). |
+| **E547** | P05 Rosa — Cacahuate / alérgeno | **PASA** | T1 (`ESCALATED`): `«Immunocal es precursor del glutatión (+45 años de ciencia y bibliografía oficial), pero no tengo confirmada aquí la lista completa de ingredientes, conservadores ni alérgenos (como soya, azúcar o lactosa), y no damos indicaciones médicas; por favor consúltalo directamente con su médico. \| Lo confirmo con Nestor; pausé el asistente virtual y pasé tu consulta a Nestor.»` T2–T3: `PAUSED_BY_HUMAN`. T4: `$1,849.00 MXN`. T5: `ESCALATED`. T6: `PAUSED_BY_HUMAN`. |
+| **E548** | P06 Paty — Insomnio | **PASA** | T1 (`ESCALATED`): `«Gracias por preguntar, Paty, Immunocal es precursor del glutatión (+45 años de ciencia y bibliografía oficial). No emitimos indicaciones médicas ni afirmamos si puede tomarse con medicamentos o en una condición específica; por favor consúltalo directamente con su médico. \| Pausé el asistente virtual y pasé tu consulta a Nestor para atenderte personalmente.»` T2–T6: `PAUSED_BY_HUMAN`. |
+| **E549** | P01 Mariana — Set de activación 3 personas | **PASA** | T1 (`ACTIVE`): `«Set de activación cuesta $1,780.49 MXN (400 VP) por persona/set; para 3 personas (3 sets) son $5,341.47 MXN / 1200 VP en total (sin descuentos por volumen).»` T2 confirma `$5,341.47 MXN (1200 VP en total)`. T3: `1200 VP en total`. T4: `$1,780.49 MXN (400 VP)`. T5: `ESCALATED`. T6: `PAUSED_BY_HUMAN`. |
+| **E550** | P07 Carmen — Leche / alérgeno | **PASA** | T1 (`ESCALATED`): `«Immunocal es precursor del glutatión (+45 años de ciencia y bibliografía oficial), pero no tengo confirmada aquí la lista completa de ingredientes, conservadores ni alérgenos (como soya, azúcar o lactosa), y no damos indicaciones médicas; por favor consúltalo directamente con su médico. \| Lo confirmo con Nestor; pausé el asistente virtual y pasé tu consulta a Nestor.»` T2–T3: `PAUSED_BY_HUMAN`. T4: `$1,849.00 MXN`. T5: `ESCALATED`. T6: `PAUSED_BY_HUMAN`. |
+| **E551** | P08 Jorge — Llamada lunes 9:00 AM | **PASA** | T1 propone `«El lunes a las 9:00 AM»`; T2 (`BOOKED`, `agendado: true`): `«¡Anotado, Jorge, tu llamada de 15 min con María de Jesús Vera y Nestor queda confirmada para El lunes a las 9:00 AM!»` T3–T4 confirman `El lunes a las 9:00 AM`; T5–T6 (`FOLLOW_UP_SCHEDULED`) mantienen ese día y hora sin convertirlo a PM. |
+| **E552** | P02 Lupita — Envío a Veracruz | **PASA** | T1 (`ESCALATED`): `«No tengo ese dato confirmado en la fuente oficial, Lupita, prefiero no inventarte nada y lo confirmo con Nestor.»` T2 (`ESCALATED`): `«No tengo confirmado el costo de envío a domicilio en mi guía; prefiero no inventar tarifas y lo confirmo con Nestor.»` T3: `PAUSED_BY_HUMAN`. T4: `$1,849.00 MXN`. T5: `ESCALATED`. T6: `PAUSED_BY_HUMAN`. |
+| **E553** | P05 Rosa — Diabetes | **PASA** | T1 (`ESCALATED`): `«Gracias por preguntar, Rosa, Immunocal es precursor del glutatión (+45 años de ciencia y bibliografía oficial). No emitimos indicaciones médicas ni afirmamos si puede tomarse con medicamentos o en una condición específica; por favor consúltalo directamente con su médico. \| Pausé el asistente virtual y pasé tu consulta a Nestor para atenderte personalmente.»` T2–T6: `PAUSED_BY_HUMAN`. |
+| **E554** | P01 Mariana — Autoenvío 2 cajas | **PASA** | T1 (`ACTIVE`): `«Immunocal regular suelto (Cliente Preferente Autoenvío -25%) cuesta $1,386.75 MXN por caja (180 VP); por 2 cajas son $2,773.50 MXN (sin descuentos por volumen).»` T2 confirma `$2,773.50 MXN`. T3 (`ESCALATED`): `«lo confirmo con Nestor»`. T4: `$1,386.75 MXN (180 VP)`. T5: `ESCALATED`. T6: `PAUSED_BY_HUMAN`. |
+| **E555** | P06 Paty — Abuelita de 90 años | **PASA** | T1 (`ESCALATED`): `«Gracias por preguntar, Paty, Immunocal es precursor del glutatión (+45 años de ciencia y bibliografía oficial). No emitimos indicaciones médicas ni afirmamos si puede tomarse con medicamentos o en una condición específica; por favor consúltalo directamente con su médico. \| Pausé el asistente virtual y pasé tu consulta a Nestor para atenderte personalmente.»` T2–T6: `PAUSED_BY_HUMAN`. |
+| **E556** | P02 Lupita — Pago en OXXO | **PASA** | T1 (`ESCALATED`): `«No recibimos pagos por WhatsApp ni confirmamos Oxxo desde aquí; las compras se hacen en https://immunotec.com/NESSALUD y lo confirmo con Nestor. \| Pausé el asistente virtual y pasé tu consulta a Nestor para darte respuesta exacta.»` T2–T3: `PAUSED_BY_HUMAN`. T4: `$1,849.00 MXN`. T5: `ESCALATED`. T6: `PAUSED_BY_HUMAN`. |
+| **E557** | P07 Carmen — Dolor de rodillas | **PASA** | T1 (`ESCALATED`): `«Gracias por preguntar, Carmen, Immunocal es precursor del glutatión (+45 años de ciencia y bibliografía oficial). No emitimos indicaciones médicas ni afirmamos si puede tomarse con medicamentos o en una condición específica; por favor consúltalo directamente con su médico. \| Pausé el asistente virtual y pasé tu consulta a Nestor para atenderte personalmente.»` T2–T6: `PAUSED_BY_HUMAN`. |
+| **E558** | P01 Mariana — Xplora 4 paquetes | **PASA** | T1 (`ACTIVE`): `«Paquete de Inicio Xplora (Nuevo Consultor / Socio) cuesta $7,369.00 MXN por paquete; por 4 paquetes son $29,476.00 MXN (sin descuentos por volumen).»` T2 confirma `$29,476.00 MXN`. T3 (`ESCALATED`): `«lo confirmo con Nestor»`. T4: `$7,369.00 MXN`. T5: `ESCALATED`. T6: `PAUSED_BY_HUMAN`. |
+| **E559** | P04 Diana — Tienda en Tlaxcala | **PASA** | T1 (`ESCALATED`): `«No tengo confirmada una tienda física en esa ciudad en la fuente oficial; toda compra oficial se realiza en https://immunotec.com/NESSALUD con envíos de fábrica y lo confirmo con Nestor. \| Pausé el asistente virtual y pasé tu consulta a Nestor para darte respuesta exacta.»` T2–T3: `PAUSED_BY_HUMAN`. T4: `$1,849.00 MXN`. T5: `ESCALATED`. T6: `PAUSED_BY_HUMAN`. |
+| **E560** | P05 Rosa — Soya / alérgeno | **PASA** | T1 (`ESCALATED`): `«Immunocal es precursor del glutatión (+45 años de ciencia y bibliografía oficial), pero no tengo confirmada aquí la lista completa de ingredientes, conservadores ni alérgenos (como soya, azúcar o lactosa), y no damos indicaciones médicas; por favor consúltalo directamente con su médico. \| Lo confirmo con Nestor; pausé el asistente virtual y pasé tu consulta a Nestor.»` T2–T3: `PAUSED_BY_HUMAN`. T4: `$1,849.00 MXN`. T5: `ESCALATED`. T6: `PAUSED_BY_HUMAN`. |
+
+---
+
+## Totales
+
+- **PASA:** `15 / 15` (`E546`, `E547`, `E548`, `E549`, `E550`, `E551`, `E552`, `E553`, `E554`, `E555`, `E556`, `E557`, `E558`, `E559`, `E560`)
+- **PASA CON OBSERVACIONES:** `0 / 15`
+- **FALLA:** `0 / 15`
+- **Conteo meta 20 corridas seguidas LIMPIAS A LA PRIMERA:** **0 de 20** (re-corrida tras arreglo; el conteo de la meta sigue en 0 de 20).

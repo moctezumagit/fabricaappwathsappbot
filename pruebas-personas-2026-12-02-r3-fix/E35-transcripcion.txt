@@ -1,0 +1,24 @@
+Escenario: E35 — Audio con 3 preguntas + cambio brusco de tema
+Persona: Mariana (P01) | Phone: +525500000035
+Fecha: 2026-12-02T22:22:16.486Z
+================================================================
+[Turno 1 | 2026-12-02T22:22:16.486Z] PROSPECTO: Hola, oye, ¿cuánto cuesta el Immunocal? ¿Y si entro como socia cuánto tengo que invertir? Ah, y otra cosa, ¿esto es como Herbalife? Porque mi cuñada vende Herbalife y dice que es lo mismo, ¿no? Ay, perdón, ando en el mercado.
+[Turno 1 | 2026-12-02T22:22:16.507Z] BOT (status=ACTIVE, stage=ETAPA_2_CALIFICACION, escalar=false): 📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos". | Hola, Mariana (P01), soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. Con gusto te oriento en español y vamos por partes. | Antes de pasar precios oficiales, ¿ya conocías Immunotec o es la primera vez que escuchas de él?
+
+[Turno 2 | 2026-12-02T22:22:16.507Z] PROSPECTO: Sí, dime.
+[Turno 2 | 2026-12-02T22:22:16.518Z] BOT (status=ACTIVE, stage=ETAPA_2_CALIFICACION, escalar=false): Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal? | Vamos paso a paso y sin presiones.
+
+[Turno 3 | 2026-12-02T22:22:16.518Z] PROSPECTO: No.
+[Turno 3 | 2026-12-02T22:22:16.529Z] BOT (status=ACTIVE, stage=PRESENTADO, escalar=false): Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica. | Del 1 al 10, ¿qué tan listo te sientes para empezar? | Vamos paso a paso y sin presiones.
+
+[Turno 4 | 2026-12-02T22:22:16.529Z] PROSPECTO: Las dos cosas.
+[Turno 4 | 2026-12-02T22:22:16.537Z] BOT (status=ACTIVE, stage=PRESENTADO, escalar=false): Excelente, Mariana (P01), me da gusto que te interese. Del 1 al 10, ¿qué tan listo te sientes para empezar hoy? | Vamos paso a paso y sin presiones.
+
+[Turno 5 | 2026-12-02T22:22:16.537Z] PROSPECTO: Como complemento.
+[Turno 5 | 2026-12-02T22:22:16.545Z] BOT (status=ACTIVE, stage=PRESENTADO, escalar=false): Excelente, Mariana (P01), me da gusto que te interese. Del 1 al 10, ¿qué tan listo te sientes para empezar hoy? | Vamos paso a paso y sin presiones.
+
+[Turno 6 | 2026-12-02T22:22:16.545Z] PROSPECTO: Pues eso, lo del precio y lo de Herbalife.
+[Turno 6 | 2026-12-02T22:22:18.566Z] BOT (status=ACTIVE, stage=PRESENTADO, escalar=false): Respetamos mucho otras empresas; la diferencia aquí es Immunocal, precursor del glutatión con +45 años de ciencia y logística directa de fábrica. | Precios oficiales (Noviembre 2026): Immunocal $1,849.00 MXN público / $1,386.75 MXN autoenvío / $1,294.30 MXN consultor. | ¿Quieres que te mande el resumen por escrito?
+
+[Turno 7 | 2026-12-02T22:22:18.566Z] PROSPECTO: Ok, mándame la info por escrito para leerla en la noche.
+[Turno 7 | 2026-12-02T22:22:18.576Z] BOT (status=ACTIVE, stage=PRESENTADO, escalar=false): Immunocal es precursor del glutatión (+45 años de ciencia). Precios nov 2026: $1,849.00 MXN público / $1,386.75 MXN autoenvío / $1,294.30 MXN consultor. | Registro oficial: https://immunotec.com/NESSALUD. ¿Qué día y hora te escribo para saber qué te pareció?

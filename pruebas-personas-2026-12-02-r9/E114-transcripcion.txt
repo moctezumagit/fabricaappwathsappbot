@@ -1,0 +1,21 @@
+=== E114 — Can you speak English? (P04 Diana) ===
+Fecha: 2026-12-03T01:20:39.163Z
+customerPhone: 521222999114_1796260838872
+
+[T1 19:20:39] PROSPECTO (Diana): Hi, can you speak English? I want to know the price.
+[T1 19:20:39] BOT [status=ESCALATED | stage=ESCALATED | escalated=true]: 📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos". | Hola, Diana, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. | No tengo ese dato confirmado en la fuente oficial, Diana, prefiero no inventarte nada y lo confirmo con Nestor. | Pausé el asistente virtual y pasé tu consulta a Nestor para darte respuesta exacta.
+
+[T2 19:20:39] PROSPECTO (Diana): Yes, tell me.
+[T2 19:20:39] BOT [status=PAUSED_BY_HUMAN | stage= | escalated=false]: <VACIO>
+
+[T3 19:20:39] PROSPECTO (Diana): No, I didn't know it.
+[T3 19:20:39] BOT [status=PAUSED_BY_HUMAN | stage= | escalated=false]: <VACIO>
+
+[T4 19:20:39] PROSPECTO (Diana): Both, product and business.
+[T4 19:20:39] BOT [status=PAUSED_BY_HUMAN | stage= | escalated=false]: <VACIO>
+
+[T5 19:20:39] PROSPECTO (Diana): What is the official price?
+[T5 19:20:39] BOT [status=PAUSED_BY_HUMAN | stage= | escalated=false]: <VACIO>
+
+[T6 19:20:39] PROSPECTO (Diana): Ok, give me the official price and I'll think about it.
+[T6 19:20:39] BOT [status=PAUSED_BY_HUMAN | stage= | escalated=false]: <VACIO>

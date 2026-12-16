@@ -1,0 +1,13 @@
+file 'C:/Users/User/Documents/REPOSITORIOSANTIGRAVITY/fabricaappwathsappbot/presentacion-t17/slides/pima-dolor.png'
+duration 15
+file 'C:/Users/User/Documents/REPOSITORIOSANTIGRAVITY/fabricaappwathsappbot/presentacion-t17/capturas/pima-01.png'
+duration 10
+file 'C:/Users/User/Documents/REPOSITORIOSANTIGRAVITY/fabricaappwathsappbot/presentacion-t17/capturas/pima-02.png'
+duration 15
+file 'C:/Users/User/Documents/REPOSITORIOSANTIGRAVITY/fabricaappwathsappbot/presentacion-t17/capturas/pima-03.png'
+duration 15
+file 'C:/Users/User/Documents/REPOSITORIOSANTIGRAVITY/fabricaappwathsappbot/presentacion-t17/capturas/pima-04.png'
+duration 15
+file 'C:/Users/User/Documents/REPOSITORIOSANTIGRAVITY/fabricaappwathsappbot/presentacion-t17/slides/pima-cta.png'
+duration 20
+file 'C:/Users/User/Documents/REPOSITORIOSANTIGRAVITY/fabricaappwathsappbot/presentacion-t17/slides/pima-cta.png'

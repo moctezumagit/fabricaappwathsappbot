@@ -1,0 +1,58 @@
+=== E10: «Lo consulto con mi pareja» — P02 Lupita (estética) ===
+Phone: +5224495107595 | Customer: Lupita (P02)
+Timestamp: 2026-12-02T01:31:56.325Z
+
+--- Turno 1 ---
+PROSPECTO: Hola, tengo una estética y me interesa el producto para mis clientas, ¿me cuentas?
+ESTADO: status=ACTIVE | stage=ETAPA_2_T1_PROBADO | proximo_paso=Apertura e inicio de descubrimiento con T1 (dolor de lo intentado)
+BOT [1/4 | 32 palabras | 0?]: 📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos".
+BOT [2/4 | 20 palabras | 0?]: Hola, Lupita (P02), soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. Me pasó tu contacto porque pediste información.
+BOT [3/4 | 14 palabras | 1?]: Para orientarte mejor: ¿Qué has probado estos últimos meses para generar un ingreso extra?
+BOT [4/4 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 2 ---
+PROSPECTO: Sí.
+ESTADO: status=ACTIVE | stage=ETAPA_2_T1_RESULTADO | proximo_paso=Profundizar en la causa del resultado no obtenido (T1 paso 2)
+BOT [1/2 | 11 palabras | 1?]: ¿Por qué sientes que no te dio el resultado que esperabas?
+BOT [2/2 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 3 ---
+PROSPECTO: No lo conocía.
+ESTADO: status=ACTIVE | stage=ETAPA_2_F1_FATIGA | proximo_paso=Descubrir la mayor fuente de fatiga diaria del prospecto (F1)
+BOT [1/3 | 18 palabras | 0?]: Tiene todo el sentido, y es justo lo que le pasa a la mayoría cuando intentan hacerlo solos.
+BOT [2/3 | 10 palabras | 1?]: ¿Qué es lo que más te cansa de tu día?
+BOT [3/3 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 4 ---
+PROSPECTO: Las dos cosas.
+ESTADO: status=ACTIVE | stage=ETAPA_2_TERMOSTATO | proximo_paso=Presentar tiempo liberado (F2) y visión de futuro con su termostato (A3)
+BOT [1/4 | 24 palabras | 0?]: Lo que te ofrecemos no es más trabajo: es que el equipo haga contigo lo que hoy haces solo. La compañía cobra y entrega.
+BOT [2/4 | 6 palabras | 1?]: ¿Qué harías con ese tiempo libre?
+BOT [3/4 | 13 palabras | 1?]: Si ya estuvieras ganando un ingreso extra al mes, ¿cómo cambiaría tu vida?
+BOT [4/4 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 5 ---
+PROSPECTO: Como complemento a mi estética.
+ESTADO: status=ACTIVE | stage=ETAPA_2_T2_SILENCIO | proximo_paso=Aplicar T2 costo de no decidir en 90 días y guardar silencio
+BOT [1/3 | 16 palabras | 1?]: Si en 90 días tu negocio sigue exactamente igual, ¿cuánto te costaría no haber empezado hoy?
+BOT [2/3 | 16 palabras | 0?]: (Tómate un momento para valorarlo, dime con total honestidad qué cifra o carga representa para ti).
+BOT [3/3 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 6 ---
+PROSPECTO: Me gusta, pero lo tengo que consultar con mi esposo, es mi socio.
+ESTADO: status=ACTIVE | stage=ETAPA_2_T2_SILENCIO | proximo_paso=Aplicar O3 si dependiera únicamente de ti e identificar filtro de decisión
+BOT [1/2 | 18 palabras | 1?]: Tiene sentido que lo converses con él/ella. Antes de dejarlo ahí: si dependiera únicamente de ti, ¿lo harías?
+BOT [2/2 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 7 ---
+PROSPECTO: Sí, él está en la estética en las tardes, ¿le puedes explicar a él también?
+ESTADO: status=ACTIVE | stage=ETAPA_2_T2_SILENCIO | proximo_paso=Aislar objeción real e invitar a pareja a llamada 1 a 1
+BOT [1/3 | 15 palabras | 1?]: Me alegra saber que tienes esa autonomía. ¿Qué necesitarías saber para tomar la decisión contigo?
+BOT [2/3 | 19 palabras | 0?]: Si gustas, en la llamada de 15 minutos con María tu pareja también puede entrar para resolver dudas juntos.
+BOT [3/3 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 8 ---
+PROSPECTO: Va, el miércoles a las 5 te escribimos los dos.
+ESTADO: status=ACTIVE | stage=FOLLOW_UP_SCHEDULED | proximo_paso=Confirmar día y hora exactos de seguimiento
+BOT [1/2 | 19 palabras | 0?]: Perfecto, quedamos anotados para ese día y hora. Te mando un saludo entonces sin presiones. ¡Que tengas excelente día!
+BOT [2/2 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.

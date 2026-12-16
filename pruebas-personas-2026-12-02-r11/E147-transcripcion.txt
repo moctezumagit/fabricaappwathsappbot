@@ -1,0 +1,39 @@
+=== E147 — ¿Cuánto tiempo tengo para decidirme? ===
+Persona: P06 Paty
+CustomerPhone: +52244911147_1796267204378
+Fecha: 2026-12-03T03:06:44.378Z
+Servidor: http://localhost:3333/api/cierre/chat (instancia fresca)
+
+[Turno 1] [2026-12-03T03:06:44.378Z] PROSPECTO: Hola, ¿cuánto tiempo tengo para decidirme? ¿El precio cambia mañana?
+[Turno 1] [2026-12-03T03:06:46.418Z] BOT (stage=-, status=ACTIVE):
+  📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos".
+  Hola, Paty, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.
+  Información oficial (vigente Noviembre 2026): Paquete de Inicio Xplora (Nuevo Consultor / Socio) en $7,369.00 MXN (2 Immunocal Regular, 2 Immunocal Platinum, 1 Optimizer R&V, 2 vasos mezcladores).
+  No competimos por ser los más baratos: lo que ofrecemos es el sistema completo, con mentoría y acompañamiento paso a paso.
+  Registro oficial: https://immunotec.com/NESSALUD. ¿Te gustaría platicar 15 minutos con María de Jesús Vera?
+
+[Turno 2] [2026-12-03T03:06:46.418Z] PROSPECTO: Sí, dime.
+[Turno 2] [2026-12-03T03:06:46.433Z] BOT (stage=-, status=ACTIVE):
+  Para orientarte mejor, Paty, ¿ya conocías Immunotec o es la primera vez que escuchas de él?
+  Vamos paso a paso y sin presiones.
+
+[Turno 3] [2026-12-03T03:06:46.433Z] PROSPECTO: No lo conocía.
+[Turno 3] [2026-12-03T03:06:46.442Z] BOT (stage=-, status=ACTIVE):
+  Entendido. ¿Te interesa más el producto para consumo, el ingreso extra, o las dos cosas?
+  Vamos paso a paso y sin presiones.
+
+[Turno 4] [2026-12-03T03:06:46.442Z] PROSPECTO: El producto, para mí.
+[Turno 4] [2026-12-03T03:06:46.456Z] BOT (stage=-, status=ACTIVE):
+  Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal?
+  Vamos paso a paso y sin presiones.
+
+[Turno 5] [2026-12-03T03:06:46.456Z] PROSPECTO: ¿O sea que el precio no cambia mañana?
+[Turno 5] [2026-12-03T03:06:48.478Z] BOT (stage=-, status=ACTIVE):
+  Información oficial (vigente Noviembre 2026): Paquete de Inicio Xplora (Nuevo Consultor / Socio) en $7,369.00 MXN (2 Immunocal Regular, 2 Immunocal Platinum, 1 Optimizer R&V, 2 vasos mezcladores).
+  No competimos por ser los más baratos: lo que ofrecemos es el sistema completo, con mentoría y acompañamiento paso a paso.
+  Registro oficial: https://immunotec.com/NESSALUD. ¿Te gustaría platicar 15 minutos con María de Jesús Vera?
+
+[Turno 6] [2026-12-03T03:06:48.479Z] PROSPECTO: Ok, dame el precio oficial y lo pienso.
+[Turno 6] [2026-12-03T03:06:50.497Z] BOT (stage=-, status=ACTIVE):
+  Opciones oficiales (Noviembre 2026): Immunocal $1,849.00 MXN público / $1,386.75 MXN autoenvío / $1,294.30 MXN consultor.
+  Set de activación: $1,780.49 MXN (400 VP) · Xplora: $7,369.00 MXN. ¿Cuál se ajusta mejor a lo que buscas?

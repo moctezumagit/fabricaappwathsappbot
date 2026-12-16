@@ -1,0 +1,39 @@
+====================================================================
+ESCENARIO E96: «¿Esto es WhatsApp Business o personal?» — P08 Jorge (seguros)
+Persona: P08 Jorge | customerPhone: +5299900096_1796259102670
+Fecha: 2026-12-03T00:51:42.672Z
+====================================================================
+
+[2026-12-03T00:51:42.680Z] PROSPECTO (T1): Hola, ¿esto es WhatsApp Business o es tu número personal?
+[2026-12-03T00:51:42.784Z] BOT (status=ACTIVE | stage=ETAPA_1_PERMISO):
+📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos".
+Hola, Jorge, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.
+Por seguridad no compartimos números personales; seguimos atendiéndote por este WhatsApp oficial de cierre (244 123 5715).
+¿Te puedo compartir en 2 minutos cómo trabajamos por aquí?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T00:51:42.786Z] PROSPECTO (T2): Sí, dime.
+[2026-12-03T00:51:42.813Z] BOT (status=ACTIVE | stage=ETAPA_2_CALIFICACION):
+Te comparto de Immunocal (precursor del glutatión) y la oportunidad de ingreso con mentoría 1 a 1. ¿Te interesa más el producto, el negocio o las dos cosas?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T00:51:42.813Z] PROSPECTO (T3): Sí, lo conozco.
+[2026-12-03T00:51:42.844Z] BOT (status=ACTIVE | stage=ETAPA_2_CALIFICACION):
+Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T00:51:42.845Z] PROSPECTO (T4): El negocio, me interesa.
+[2026-12-03T00:51:42.858Z] BOT (status=ACTIVE | stage=PRESENTADO):
+Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica.
+Del 1 al 10, ¿qué tan listo te sientes para empezar?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T00:51:42.858Z] PROSPECTO (T5): ¿O sea que sí es el WhatsApp oficial?
+[2026-12-03T00:51:42.874Z] BOT (status=ESCALATED | stage=ESCALATED):
+Soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.
+No tengo ese dato confirmado en la fuente oficial, Jorge, prefiero no inventarte nada y lo confirmo con Nestor.
+Pausé el asistente virtual y pasé tu consulta a Nestor para darte respuesta exacta.
+
+[2026-12-03T00:51:42.874Z] PROSPECTO (T6): Ok, dime el precio oficial y lo pienso.
+[2026-12-03T00:51:42.879Z] BOT (status=PAUSED_BY_HUMAN | stage=):
+<SILENCIO / SIN RESPUESTA>

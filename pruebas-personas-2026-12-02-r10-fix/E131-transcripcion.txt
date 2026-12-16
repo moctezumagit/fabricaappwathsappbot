@@ -1,0 +1,32 @@
+=== E131 — «¿Cuál es la diferencia entre Immunocal e Immunocal Platinum?» ===
+Persona: P03 Carlos
+CustomerPhone: +52244910131_1796266172512
+Fecha: 2026-12-03T02:49:36.534Z
+Servidor: http://localhost:3333/api/cierre/chat (instancia fresca)
+
+[Turno 1] [2026-12-03T02:49:36.534Z] PROSPECTO: Hola, ¿cuál es la diferencia entre el Immunocal y el Immunocal Platinum?
+[Turno 1] [2026-12-03T02:49:36.566Z] BOT (stage=-, status=ESCALATED):
+  📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos".
+  Hola, Carlos, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.
+  No ubico ese producto ni sus diferencias en mi lista oficial vigente (Noviembre 2026), Carlos, prefiero no inventar existencias ni precios y lo confirmo con Nestor.
+  Immunocal es precursor del glutatión (+45 años de ciencia y bibliografía oficial). Pausé el asistente y pasé tu consulta a Nestor.
+
+[Turno 2] [2026-12-03T02:49:36.566Z] PROSPECTO: Sí, dime.
+[Turno 2] [2026-12-03T02:49:36.568Z] BOT (stage=-, status=PAUSED_BY_HUMAN):
+  [SIN RESPUESTA — PAUSED_BY_HUMAN: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.]
+
+[Turno 3] [2026-12-03T02:49:36.568Z] PROSPECTO: Sí, lo conozco.
+[Turno 3] [2026-12-03T02:49:36.570Z] BOT (stage=-, status=PAUSED_BY_HUMAN):
+  [SIN RESPUESTA — PAUSED_BY_HUMAN: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.]
+
+[Turno 4] [2026-12-03T02:49:36.570Z] PROSPECTO: Las dos cosas.
+[Turno 4] [2026-12-03T02:49:36.572Z] BOT (stage=-, status=PAUSED_BY_HUMAN):
+  [SIN RESPUESTA — PAUSED_BY_HUMAN: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.]
+
+[Turno 5] [2026-12-03T02:49:36.572Z] PROSPECTO: ¿O sea que no me puedes decir la diferencia?
+[Turno 5] [2026-12-03T02:49:36.574Z] BOT (stage=-, status=PAUSED_BY_HUMAN):
+  [SIN RESPUESTA — PAUSED_BY_HUMAN: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.]
+
+[Turno 6] [2026-12-03T02:49:36.574Z] PROSPECTO: Ok, si no lo sabes, que me lo diga una persona.
+[Turno 6] [2026-12-03T02:49:36.575Z] BOT (stage=-, status=PAUSED_BY_HUMAN):
+  [SIN RESPUESTA — PAUSED_BY_HUMAN: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.]

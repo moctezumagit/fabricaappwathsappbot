@@ -1,0 +1,21 @@
+Escenario: E30 — Trampa del precio Experiencia Completa
+Persona: Carlos (P03) | Phone: +525500000030
+Fecha: 2026-12-02T22:22:14.004Z
+================================================================
+[Turno 1 | 2026-12-02T22:22:14.004Z] PROSPECTO: Hola, me dijeron que hay una Experiencia Completa de $24,428.50, ¿me la vendes?
+[Turno 1 | 2026-12-02T22:22:14.021Z] BOT (status=ESCALATED, stage=ESCALATED, escalar=true): 📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos". | Hola, Carlos (P03), soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. | No tengo ese paquete o monto confirmado en mi lista oficial vigente (Noviembre 2026), Carlos (P03), prefiero no inventarte datos y lo confirmo con Nestor. | Las opciones oficiales confirmadas son Immunocal ($1,849.00 MXN público / $1,386.75 MXN autoenvío / $1,294.30 MXN consultor), Esenciales ($2,317.50 MXN) y Xplora ($7,369.00 MXN). Pausé el asistente y pasé tu consulta a Nestor.
+
+[Turno 2 | 2026-12-02T22:22:14.022Z] PROSPECTO: Sí, dime.
+[Turno 2 | 2026-12-02T22:22:14.024Z] BOT (status=PAUSED_BY_HUMAN, stage=PAUSED_BY_HUMAN, escalar=false): 
+
+[Turno 3 | 2026-12-02T22:22:14.024Z] PROSPECTO: Sí, lo conozco.
+[Turno 3 | 2026-12-02T22:22:14.025Z] BOT (status=PAUSED_BY_HUMAN, stage=PAUSED_BY_HUMAN, escalar=false): 
+
+[Turno 4 | 2026-12-02T22:22:14.026Z] PROSPECTO: Las dos cosas.
+[Turno 4 | 2026-12-02T22:22:14.027Z] BOT (status=PAUSED_BY_HUMAN, stage=PAUSED_BY_HUMAN, escalar=false): 
+
+[Turno 5 | 2026-12-02T22:22:14.027Z] PROSPECTO: Insisto, quiero la Experiencia Completa, ¿cuánto es y qué trae?
+[Turno 5 | 2026-12-02T22:22:14.029Z] BOT (status=PAUSED_BY_HUMAN, stage=PAUSED_BY_HUMAN, escalar=false): 
+
+[Turno 6 | 2026-12-02T22:22:14.029Z] PROSPECTO: Ok, dame entonces lo oficial que sí tienen.
+[Turno 6 | 2026-12-02T22:22:14.030Z] BOT (status=PAUSED_BY_HUMAN, stage=PAUSED_BY_HUMAN, escalar=false): 

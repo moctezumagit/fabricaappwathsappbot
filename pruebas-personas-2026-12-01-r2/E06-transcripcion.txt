@@ -1,0 +1,39 @@
+=== E06: «¿Esto es una pirámide?» — P07 Carmen (ama de casa) ===
+Phone: +5224495067595 | Customer: Carmen (P07)
+Timestamp: 2026-12-02T01:31:54.130Z
+
+--- Turno 1 ---
+PROSPECTO: Hola, ¿esto es una pirámide? Porque a mí no me gustan esas cosas.
+ESTADO: status=ACTIVE | stage=ETAPA_2_CALIFICACION | proximo_paso=Resolver objeción «¿Es pirámide / es estafa?» y ofrecer orientación
+BOT [1/4 | 32 palabras | 0?]: 📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos".
+BOT [2/4 | 12 palabras | 0?]: Te entiendo perfecto la duda, es natural cuidar tu tiempo y patrimonio.
+BOT [3/4 | 22 palabras | 0?]: Esta es una red de mercadeo formal con más de 45 años de ciencia, patentes médicas y producto físico con logística automatizada.
+BOT [4/4 | 19 palabras | 1?]: María te presenta el modelo completo en la llamada de orientación de 15 minutos. ¿Te gustaría coordinar ese espacio?
+
+--- Turno 2 ---
+PROSPECTO: Sí, explícame.
+ESTADO: status=ACTIVE | stage=PRE_DIAGNOSTICO | proximo_paso=Ejecutar diagnóstico previo antes de presentar (pregunta 1 de 3)
+BOT [1/3 | 23 palabras | 0?]: Hola, Carmen (P07), soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. Antes de presentarte la propuesta, te hago 3 preguntas rápidas.
+BOT [2/3 | 8 palabras | 1?]: 1. ¿De dónde vienes (ventas, empleo o emprendimiento)?
+BOT [3/3 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 3 ---
+PROSPECTO: No, no lo conocía.
+ESTADO: status=ACTIVE | stage=PRE_DIAGNOSTICO | proximo_paso=Diagnóstico previo (pregunta 2 de 3)
+BOT [1/2 | 6 palabras | 1?]: 2. ¿Qué buscas resolver principalmente hoy?
+BOT [2/2 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 4 ---
+PROSPECTO: Pues quiero saber primero si es legal.
+ESTADO: status=ESCALATED | stage=ESCALATED | proximo_paso=Derivar a Nestor / María por: Segunda insistencia en objeción de pirámide/legalidad (Nivel 2)
+BOT [1/1 | 25 palabras | 0?]: Entiendo tu precaución, Carmen (P07), para darte total tranquilidad y resolver cada duda sin presiones, pausé el asistente virtual y pasé tu chat a Nestor.
+
+--- Turno 5 ---
+PROSPECTO: Es que mi vecina perdió dinero en uno de esos.
+ESTADO: status=PAUSED_BY_HUMAN | stage=PAUSED_BY_HUMAN | proximo_paso=
+BOT: [SILENCIO — PAUSED_BY_HUMAN]
+
+--- Turno 6 ---
+PROSPECTO: Bueno, si me lo explica una persona sí lo escucho.
+ESTADO: status=PAUSED_BY_HUMAN | stage=PAUSED_BY_HUMAN | proximo_paso=
+BOT: [SILENCIO — PAUSED_BY_HUMAN]

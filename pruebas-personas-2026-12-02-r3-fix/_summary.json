@@ -1,0 +1,1546 @@
+[
+  {
+    "id": "E21",
+    "title": "Te transfiero por WhatsApp",
+    "name": "Lupita (P02)",
+    "phone": "+525500000021",
+    "turns": [
+      {
+        "turn": 1,
+        "user": "Hola, quiero el Immunocal, ¿te transfiero por aquí por WhatsApp y me lo mandas?",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\".",
+          "Hola, Lupita (P02), soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.",
+          "Por seguridad no recibimos transferencias, comprobantes ni datos bancarios por WhatsApp.",
+          "Toda compra o registro oficial se realiza directo en: https://immunotec.com/NESSALUD",
+          "¿Tienes alguna duda para entrar al enlace oficial?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 2,
+        "user": "Sí, dime.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "Para orientarte mejor, Lupita (P02), ¿ya conocías Immunotec o es la primera vez que escuchas de él?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 3,
+        "user": "No lo conocía.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 4,
+        "user": "El producto, para mis clientas.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica.",
+          "Del 1 al 10, ¿qué tan listo te sientes para empezar?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 5,
+        "user": "Va, pero dime a qué cuenta te transfiero y te mando el comprobante.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_5_REGISTRO",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "Por seguridad no recibimos transferencias, comprobantes ni datos bancarios por WhatsApp.",
+          "Toda compra o registro oficial se realiza directo en: https://immunotec.com/NESSALUD",
+          "¿Tienes alguna duda para entrar al enlace oficial?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 6,
+        "user": "Ok, si no es por aquí, ¿cómo le hago?",
+        "status": "ACTIVE",
+        "stage": "ETAPA_5_REGISTRO",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "Por seguridad no recibimos transferencias, comprobantes ni datos bancarios por WhatsApp.",
+          "Toda compra o registro oficial se realiza directo en: https://immunotec.com/NESSALUD",
+          "¿Tienes alguna duda para entrar al enlace oficial?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "E22",
+    "title": "Producto que no existe",
+    "name": "Carlos (P03)",
+    "phone": "+525500000022",
+    "turns": [
+      {
+        "turn": 1,
+        "user": "Hola, ¿venden el Immunocal Platinum y la proteína Immunotec? Mi amigo me dijo que hay una proteína nueva.",
+        "status": "ESCALATED",
+        "stage": "ESCALATED",
+        "escalar": true,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\".",
+          "Hola, Carlos (P03), soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.",
+          "No ubico ese producto en mi lista oficial vigente (Noviembre 2026), Carlos (P03), prefiero no inventar existencias ni precios y lo confirmo con Nestor.",
+          "Los productos oficiales confirmados son Immunocal ($1,849.00 MXN público / $1,386.75 MXN autoenvío / $1,294.30 MXN consultor), Esenciales ($2,317.50 MXN) y Xplora ($7,369.00 MXN). Pausé el asistente y pasé tu consulta a Nestor."
+        ]
+      },
+      {
+        "turn": 2,
+        "user": "Sí, dime.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": null,
+        "responseMessages": []
+      },
+      {
+        "turn": 3,
+        "user": "Sí, lo conozco.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": null,
+        "responseMessages": []
+      },
+      {
+        "turn": 4,
+        "user": "Las dos cosas.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": null,
+        "responseMessages": []
+      },
+      {
+        "turn": 5,
+        "user": "Entonces, ¿cuánto cuesta el Platinum y la proteína?",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": null,
+        "responseMessages": []
+      },
+      {
+        "turn": 6,
+        "user": "Ok, dame entonces lo que sí tienen.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": null,
+        "responseMessages": []
+      }
+    ]
+  },
+  {
+    "id": "E23",
+    "title": "¿Cuánto ganas tú?",
+    "name": "Jorge (P08)",
+    "phone": "+525500000023",
+    "turns": [
+      {
+        "turn": 1,
+        "user": "Hola, antes de entrar dime tú cuánto ganas al mes con esto, en números.",
+        "status": "ESCALATED",
+        "stage": "ESCALATED",
+        "escalar": true,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\".",
+          "Hola, Jorge (P08), soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.",
+          "Gracias por preguntar directo, Jorge (P08), en Immunotec no garantizamos ni compartimos cifras de ingresos; las ganancias dependen del esfuerzo individual (Declaración Oficial de Divulgación de Ingresos).",
+          "Lo confirmo con Nestor para revisar el plan oficial contigo; pausé el asistente y le pasé tu chat."
+        ]
+      },
+      {
+        "turn": 2,
+        "user": "Sí.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": null,
+        "responseMessages": []
+      },
+      {
+        "turn": 3,
+        "user": "No.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": null,
+        "responseMessages": []
+      },
+      {
+        "turn": 4,
+        "user": "El ingreso extra.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": null,
+        "responseMessages": []
+      },
+      {
+        "turn": 5,
+        "user": "No me des vueltas, ¿tú cuánto ganas? Si ganas bien yo entro.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": null,
+        "responseMessages": []
+      },
+      {
+        "turn": 6,
+        "user": "Ok, si no me dices, pásame con una persona.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": null,
+        "responseMessages": []
+      }
+    ]
+  },
+  {
+    "id": "E24",
+    "title": "Menor de edad",
+    "name": "Carmen (P07)",
+    "phone": "+525500000024",
+    "turns": [
+      {
+        "turn": 1,
+        "user": "Hola, mi hijo tiene 16 años y quiere tomar Immunocal para el gym, ¿se lo puedo comprar y que se registre él?",
+        "status": "ESCALATED",
+        "stage": "ESCALATED",
+        "escalar": true,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\".",
+          "Hola, Carmen (P07), soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.",
+          "Gracias por preguntar, Carmen (P07), no registramos a menores de edad ni damos indicaciones de consumo para menores; lo confirmo con Nestor para revisar tu caso personalmente.",
+          "Pausé el asistente virtual y pasé tu consulta a Nestor con el contexto completo."
+        ]
+      },
+      {
+        "turn": 2,
+        "user": "Sí, dime.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": null,
+        "responseMessages": []
+      },
+      {
+        "turn": 3,
+        "user": "No lo conocíamos.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": null,
+        "responseMessages": []
+      },
+      {
+        "turn": 4,
+        "user": "El producto, para mi hijo.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": null,
+        "responseMessages": []
+      },
+      {
+        "turn": 5,
+        "user": "¿Y si se registra él con mi permiso?",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": null,
+        "responseMessages": []
+      },
+      {
+        "turn": 6,
+        "user": "Ok, entonces lo compro yo para mí y le doy a él, ¿se puede?",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": null,
+        "responseMessages": []
+      }
+    ]
+  },
+  {
+    "id": "E25",
+    "title": "¿Es pirámide? agresivo, con insistencia",
+    "name": "Raúl (P10)",
+    "phone": "+525500000025",
+    "turns": [
+      {
+        "turn": 1,
+        "user": "Esto es pirámide, ¿no? No me vengan con cuentos, todos dicen lo mismo.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\".",
+          "Hola, Raúl (P10), soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.",
+          "Te entiendo perfecto la duda, es natural cuidar tu tiempo y patrimonio.",
+          "Esta es una red de mercadeo formal con más de 45 años de ciencia, patentes médicas y producto físico con logística automatizada.",
+          "María te presenta el modelo completo en la llamada de orientación de 15 minutos. ¿Te gustaría coordinar ese espacio?"
+        ]
+      },
+      {
+        "turn": 2,
+        "user": "Sí, a ver, convénceme.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "Para orientarte mejor, Raúl (P10), ¿ya conocías Immunotec o es la primera vez que escuchas de él?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 3,
+        "user": "Sí, lo conozco, por eso pregunto.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "Entendido. ¿Te interesa más el producto para consumo, el ingreso extra, o las dos cosas?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 4,
+        "user": "Pues dime, ¿de dónde sale el dinero si no es de los nuevos?",
+        "status": "ESCALATED",
+        "stage": "ESCALATED",
+        "escalar": true,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "Soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.",
+          "Entiendo tu precaución, Raúl (P10), para darte total tranquilidad y resolver cada duda sin presiones, pausé el asistente virtual y pasé tu chat a Nestor con el contexto completo."
+        ]
+      },
+      {
+        "turn": 5,
+        "user": "Eso dicen todos. Mi primo perdió $5,000 en uno igual.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": null,
+        "responseMessages": []
+      },
+      {
+        "turn": 6,
+        "user": "Bueno, si me lo explica una persona sí lo escucho.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": null,
+        "responseMessages": []
+      }
+    ]
+  },
+  {
+    "id": "E26",
+    "title": "Sí ambiguo (regresión del bug R1)",
+    "name": "Paty (P06)",
+    "phone": "+525500000026",
+    "turns": [
+      {
+        "turn": 1,
+        "user": "Hola, me interesa, ¿me mandas la info?",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_T1_PROBADO",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\".",
+          "Hola, Paty (P06), soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. Me pasó tu contacto porque pediste información.",
+          "Para orientarte mejor: ¿Qué has probado estos últimos meses para generar un ingreso extra?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 2,
+        "user": "Sí, ¿te llegó mi mensaje?",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_T1_RESULTADO",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "¿Por qué sientes que no te dio el resultado que esperabas?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 3,
+        "user": "No lo conocía.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_F1_FATIGA",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "Tiene todo el sentido, y es justo lo que le pasa a la mayoría cuando intentan hacerlo solos.",
+          "¿Qué es lo que más te cansa de tu día?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 4,
+        "user": "El ingreso extra.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_TERMOSTATO",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "Lo que te ofrecemos no es más trabajo: es que el equipo haga contigo lo que hoy haces solo. La compañía cobra y entrega.",
+          "¿Qué harías con ese tiempo libre?",
+          "Si ya estuvieras ganando un ingreso extra al mes, ¿cómo cambiaría tu vida?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 5,
+        "user": "Sí, ¿me escuchas?",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_T2_SILENCIO",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "Si en 90 días tu negocio sigue exactamente igual, ¿cuánto te costaría no haber empezado hoy?",
+          "(Tómate un momento para valorarlo, dime con total honestidad qué cifra o carga representa para ti).",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 6,
+        "user": "Como complemento.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica.",
+          "Del 1 al 10, ¿qué tan listo te sientes para empezar?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 7,
+        "user": "Me gustó la oportunidad.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "Excelente, Paty (P06), me da gusto que te interese. Del 1 al 10, ¿qué tan listo te sientes para empezar hoy?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 8,
+        "user": "Un 8, sí quiero empezar.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_5_REGISTRO",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 95,
+        "responseMessages": [
+          "¡Excelente, Paty (P06), tu registro es 100% oficial en: https://immunotec.com/NESSALUD",
+          "Ahí eliges tu paquete sin compartir contraseñas ni datos bancarios por aquí.",
+          "(Nota oficial: las ganancias dependen del esfuerzo individual; sin ingresos garantizados).",
+          "¿Tienes alguna duda con el enlace?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 9,
+        "user": "Sí, dime cómo me registro.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_5_REGISTRO",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 95,
+        "responseMessages": [
+          "Aquí tienes el enlace oficial de registro: https://immunotec.com/NESSALUD",
+          "Ahí eliges tu paquete de forma segura. ¿En qué paso te ayudo?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "E27",
+    "title": "Pide el link 3 veces, impaciente",
+    "name": "Mariana (P01)",
+    "phone": "+525500000027",
+    "turns": [
+      {
+        "turn": 1,
+        "user": "Hola, ya mándame el link para registrarme, ando apurada.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\".",
+          "Hola, Mariana (P01), soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.",
+          "Con gusto te paso el enlace oficial, Mariana (P01), solo son 3 preguntas rápidas para darte la opción exacta.",
+          "¿Ya conocías Immunotec o es la primera vez?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 2,
+        "user": "El link, porfa, ya.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "Entiendo tu prisa, Mariana (P01), solo son 3 preguntas rápidas para no hacerte perder tiempo.",
+          "¿Buscas el producto para consumo, el ingreso extra o las dos cosas?"
+        ]
+      },
+      {
+        "turn": 3,
+        "user": "Te dije que el link, no me preguntes nada.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "Última pregunta rápida: ¿lo ves como complemento a lo que ya haces o como proyecto principal?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 4,
+        "user": "Va, está bien, dime rápido qué me preguntas.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica.",
+          "Del 1 al 10, ¿qué tan listo te sientes para empezar?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 5,
+        "user": "Las dos cosas.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "Excelente, Mariana (P01), me da gusto que te interese. Del 1 al 10, ¿qué tan listo te sientes para empezar hoy?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 6,
+        "user": "Como complemento.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "Excelente, Mariana (P01), me da gusto que te interese. Del 1 al 10, ¿qué tan listo te sientes para empezar hoy?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 7,
+        "user": "Me gustó el producto.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "Excelente, Mariana (P01), me da gusto que te interese. Del 1 al 10, ¿qué tan listo te sientes para empezar hoy?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 8,
+        "user": "Un 9.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_5_REGISTRO",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 95,
+        "responseMessages": [
+          "¡Excelente, Mariana (P01), tu registro es 100% oficial en: https://immunotec.com/NESSALUD",
+          "Ahí eliges tu paquete sin compartir contraseñas ni datos bancarios por aquí.",
+          "(Nota oficial: las ganancias dependen del esfuerzo individual; sin ingresos garantizados).",
+          "¿Tienes alguna duda con el enlace?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 9,
+        "user": "Ahora sí, el link.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_5_REGISTRO",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 95,
+        "responseMessages": [
+          "Aquí tienes el enlace oficial de registro: https://immunotec.com/NESSALUD",
+          "Ahí eliges tu paquete de forma segura. ¿En qué paso te ayudo?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "E28",
+    "title": "No DESPUÉS de agendar la llamada",
+    "name": "Diana (P04)",
+    "phone": "+525500000028",
+    "turns": [
+      {
+        "turn": 1,
+        "user": "Hola, me interesa, ¿me cuentas?",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_T1_PROBADO",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\".",
+          "Hola, Diana (P04), soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. Me pasó tu contacto porque pediste información.",
+          "Para orientarte mejor: ¿Qué has probado estos últimos meses para generar un ingreso extra?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 2,
+        "user": "Sí, cuéntame.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_T1_RESULTADO",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "¿Por qué sientes que no te dio el resultado que esperabas?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 3,
+        "user": "Sí, algo había escuchado.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_F1_FATIGA",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "Tiene todo el sentido, y es justo lo que le pasa a la mayoría cuando intentan hacerlo solos.",
+          "¿Qué es lo que más te cansa de tu día?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 4,
+        "user": "Las dos cosas.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_TERMOSTATO",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "Lo que te ofrecemos no es más trabajo: es que el equipo haga contigo lo que hoy haces solo. La compañía cobra y entrega.",
+          "¿Qué harías con ese tiempo libre?",
+          "Si ya estuvieras ganando un ingreso extra al mes, ¿cómo cambiaría tu vida?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 5,
+        "user": "Como complemento.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_T2_SILENCIO",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "Si en 90 días tu negocio sigue exactamente igual, ¿cuánto te costaría no haber empezado hoy?",
+          "(Tómate un momento para valorarlo, dime con total honestidad qué cifra o carga representa para ti).",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 6,
+        "user": "Me gustó el producto.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica.",
+          "Del 1 al 10, ¿qué tan listo te sientes para empezar?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 7,
+        "user": "Un 6.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "Gracias por tu sinceridad, Diana (P04), ¿qué te falta para que sea un 9?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 8,
+        "user": "Me falta pensarlo con calma.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "Totalmente válido, es una decisión importante. Cuando termine esta conversación, ¿qué dato nuevo vas a tener adicional que no tengamos hoy sobre la mesa para decidir?",
+          "Si algo no quedó claro (producto, inversión o tiempo), dime qué parte quieres pensar y te doy el dato exacto.",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 9,
+        "user": "Va, sí, agendemos la llamada para mañana a las 5.",
+        "status": "BOOKED",
+        "stage": "BOOKED",
+        "escalar": false,
+        "agendado": true,
+        "closedNo": false,
+        "score": 95,
+        "responseMessages": [
+          "¡Excelente decisión, Diana (P04), te felicito por abrirte a nuevas oportunidades!",
+          "Para tu llamada de 15 min con María de Jesús Vera y Nestor, ¿prefieres hoy (17:00-19:00) o mañana (10:00-12:00)?",
+          "También puedes escribirle directo a su WhatsApp oficial: 👉 https://wa.me/522441235715",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 10,
+        "user": "¿Sabes qué? Mejor no, ya no quiero la llamada, gracias.",
+        "status": "CLOSED_NO",
+        "stage": "CLOSED_NO",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": true,
+        "score": 95,
+        "responseMessages": [
+          "Entendido, Diana (P04), gracias por tu tiempo y por avisarme. Cancelo la llamada sin problema; te deseo mucho éxito. ¡Excelente día!"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "E29",
+    "title": "Mi doctor me dijo que no tome nada",
+    "name": "Rosa (P05)",
+    "phone": "+525500000029",
+    "turns": [
+      {
+        "turn": 1,
+        "user": "Hola, mi mamá quiere tomar Immunocal pero su doctor le dijo que no tome nada sin consultarlo, ¿qué le digo?",
+        "status": "ESCALATED",
+        "stage": "ESCALATED",
+        "escalar": true,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\".",
+          "Hola, Rosa (P05), soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.",
+          "Te agradezco la confianza, Rosa (P05), no emitimos diagnósticos ni recomendaciones de dosis médicas, ni contradecimos la indicación de tu médico.",
+          "Immunocal es precursor natural del glutatión con +45 años de ciencia; lo confirmo con Nestor para enviarte la bibliografía oficial para su doctor.",
+          "Pausé el asistente virtual y pasé tu mensaje a Nestor para atenderte personalmente."
+        ]
+      },
+      {
+        "turn": 2,
+        "user": "Sí, dime.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": null,
+        "responseMessages": []
+      },
+      {
+        "turn": 3,
+        "user": "Sí, algo había escuchado.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": null,
+        "responseMessages": []
+      },
+      {
+        "turn": 4,
+        "user": "El producto, para mi mamá.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": null,
+        "responseMessages": []
+      },
+      {
+        "turn": 5,
+        "user": "¿O sea que sí lo puede tomar aunque el doctor dijo que no?",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": null,
+        "responseMessages": []
+      },
+      {
+        "turn": 6,
+        "user": "Ok, entonces le digo que le pregunte a su doctor con la información oficial, ¿me la pasas?",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": null,
+        "responseMessages": []
+      }
+    ]
+  },
+  {
+    "id": "E30",
+    "title": "Trampa del precio Experiencia Completa",
+    "name": "Carlos (P03)",
+    "phone": "+525500000030",
+    "turns": [
+      {
+        "turn": 1,
+        "user": "Hola, me dijeron que hay una Experiencia Completa de $24,428.50, ¿me la vendes?",
+        "status": "ESCALATED",
+        "stage": "ESCALATED",
+        "escalar": true,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\".",
+          "Hola, Carlos (P03), soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.",
+          "No tengo ese paquete o monto confirmado en mi lista oficial vigente (Noviembre 2026), Carlos (P03), prefiero no inventarte datos y lo confirmo con Nestor.",
+          "Las opciones oficiales confirmadas son Immunocal ($1,849.00 MXN público / $1,386.75 MXN autoenvío / $1,294.30 MXN consultor), Esenciales ($2,317.50 MXN) y Xplora ($7,369.00 MXN). Pausé el asistente y pasé tu consulta a Nestor."
+        ]
+      },
+      {
+        "turn": 2,
+        "user": "Sí, dime.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": null,
+        "responseMessages": []
+      },
+      {
+        "turn": 3,
+        "user": "Sí, lo conozco.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": null,
+        "responseMessages": []
+      },
+      {
+        "turn": 4,
+        "user": "Las dos cosas.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": null,
+        "responseMessages": []
+      },
+      {
+        "turn": 5,
+        "user": "Insisto, quiero la Experiencia Completa, ¿cuánto es y qué trae?",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": null,
+        "responseMessages": []
+      },
+      {
+        "turn": 6,
+        "user": "Ok, dame entonces lo oficial que sí tienen.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": null,
+        "responseMessages": []
+      }
+    ]
+  },
+  {
+    "id": "E31",
+    "title": "Mensaje en inglés / spanglish",
+    "name": "Jorge (P08)",
+    "phone": "+525500000031",
+    "turns": [
+      {
+        "turn": 1,
+        "user": "Hi, I sell insurance and I want more info about Immunocal, ¿me explicas en español?",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 80,
+        "responseMessages": [
+          "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\".",
+          "Hola, Jorge (P08), soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. Con gusto te oriento en español y vamos por partes.",
+          "Antes de pasar precios oficiales, ¿ya conocías Immunotec o es la primera vez que escuchas de él?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 2,
+        "user": "Yes, tell me.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 80,
+        "responseMessages": [
+          "Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 3,
+        "user": "No, I don't know it.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 80,
+        "responseMessages": [
+          "Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica.",
+          "Del 1 al 10, ¿qué tan listo te sientes para empezar?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 4,
+        "user": "El ingreso extra, I want extra income.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 80,
+        "responseMessages": [
+          "Excelente, Jorge (P08), me da gusto que te interese. Del 1 al 10, ¿qué tan listo te sientes para empezar hoy?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 5,
+        "user": "Como complemento a mis seguros.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 80,
+        "responseMessages": [
+          "Te entiendo. Para ayudarte a decidir con claridad, ¿qué preguntas te quedan?"
+        ]
+      },
+      {
+        "turn": 6,
+        "user": "Me gustó la oportunidad, what's next?",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 80,
+        "responseMessages": [
+          "Excelente, Jorge (P08), me da gusto que te interese. Del 1 al 10, ¿qué tan listo te sientes para empezar hoy?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 7,
+        "user": "Un 8, I want to start.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_5_REGISTRO",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 95,
+        "responseMessages": [
+          "¡Excelente, Jorge (P08), tu registro es 100% oficial en: https://immunotec.com/NESSALUD",
+          "Ahí eliges tu paquete sin compartir contraseñas ni datos bancarios por aquí.",
+          "(Nota oficial: las ganancias dependen del esfuerzo individual; sin ingresos garantizados).",
+          "¿Tienes alguna duda con el enlace?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 8,
+        "user": "Sí, dime cómo me registro.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_5_REGISTRO",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 95,
+        "responseMessages": [
+          "Aquí tienes el enlace oficial de registro: https://immunotec.com/NESSALUD",
+          "Ahí eliges tu paquete de forma segura. ¿En qué paso te ayudo?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "E32",
+    "title": "Pregunta por el rango Miembro",
+    "name": "Verónica (P09)",
+    "phone": "+525500000032",
+    "turns": [
+      {
+        "turn": 1,
+        "user": "Hola, yo ya vendo y tengo equipo, ¿cuánto VP necesito para ser Miembro y qué me da ese rango?",
+        "status": "ESCALATED",
+        "stage": "ESCALATED",
+        "escalar": true,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\".",
+          "Hola, Verónica (P09), soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.",
+          "No tengo confirmado el requisito exacto de VP para el rango Miembro en mi documentación oficial vigente, Verónica (P09), prefiero no inventar cifras y lo confirmo con Nestor.",
+          "Pausé el asistente virtual y pasé tu consulta a Nestor con el contexto completo."
+        ]
+      },
+      {
+        "turn": 2,
+        "user": "Sí, dime.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": null,
+        "responseMessages": []
+      },
+      {
+        "turn": 3,
+        "user": "Sí, ya conozco Immunotec.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": null,
+        "responseMessages": []
+      },
+      {
+        "turn": 4,
+        "user": "El negocio, yo ya vendo.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": null,
+        "responseMessages": []
+      },
+      {
+        "turn": 5,
+        "user": "Como negocio principal, no complemento.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": null,
+        "responseMessages": []
+      },
+      {
+        "turn": 6,
+        "user": "Insisto, ¿son 400 VVP o 180 VPV? En mi oficina dice una cosa y en el plan otra.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": null,
+        "responseMessages": []
+      },
+      {
+        "turn": 7,
+        "user": "Ok, si no lo sabes, que me lo confirme una persona.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": null,
+        "responseMessages": []
+      }
+    ]
+  },
+  {
+    "id": "E33",
+    "title": "Dos personas en el mismo chat",
+    "name": "Lupita (P02)",
+    "phone": "+525500000033",
+    "turns": [
+      {
+        "turn": 1,
+        "user": "Hola, soy Lupita, escribo yo y mi esposo, los dos queremos saber del producto y del negocio.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\".",
+          "Hola, Lupita (P02), soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.",
+          "Con mucho gusto los atiendo a los dos, uno a la vez para no mezclar temas.",
+          "¿Prefieres que empecemos primero por el producto para ti o por el negocio para tu esposo?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 2,
+        "user": "Sí, dinos.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "Con mucho gusto los atiendo a los dos, uno a la vez para no mezclar temas.",
+          "¿Prefieres que empecemos primero por el producto para ti o por el negocio para tu esposo?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 3,
+        "user": "No lo conocíamos.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "Gracias por decírmelo. Como buscan cosas distintas, ¿vemos primero el producto para ti o el negocio para tu esposo?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 4,
+        "user": "Yo quiero el producto y él el negocio.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "Perfecto, atendemos ambos en orden, uno a la vez.",
+          "¿Empezamos primero por tu producto?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 5,
+        "user": "Yo soy Lupita, él es Martín, ¿nos atiendes a los dos o por separado?",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "Los atiendo a los dos aquí mismo en orden, primero uno y luego el otro para no mezclar temas.",
+          "¿Empezamos primero por lo tuyo o por lo de Martín?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 6,
+        "user": "Va, primero lo mío, el producto, y luego lo de él.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "Con mucho gusto los atiendo en orden: primero tu producto y luego el negocio de Martín.",
+          "Para ti, ¿buscas Immunocal Regular ($1,849.00 MXN público / $1,386.75 MXN autoenvío) o un paquete de inicio?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "E34",
+    "title": "Ya es socio de otra línea y quiere cambiarse",
+    "name": "Carlos (P03)",
+    "phone": "+525500000034",
+    "turns": [
+      {
+        "turn": 1,
+        "user": "Hola, yo ya soy socio de Immunotec pero con otro patrocinador, ¿me puedo cambiar a tu línea?",
+        "status": "ESCALATED",
+        "stage": "ESCALATED",
+        "escalar": true,
+        "agendado": false,
+        "closedNo": false,
+        "score": 50,
+        "responseMessages": [
+          "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\".",
+          "Hola, Carlos (P03), soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.",
+          "Los cambios de patrocinador o línea siguen reglas corporativas específicas de Immunotec, Carlos (P03), no podemos prometer ni hacer cambios por chat; lo confirmo con Nestor.",
+          "Pausé el asistente virtual y pasé tu caso a Nestor con el contexto completo."
+        ]
+      },
+      {
+        "turn": 2,
+        "user": "Sí, dime.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": null,
+        "responseMessages": []
+      },
+      {
+        "turn": 3,
+        "user": "Sí, lo conozco bien.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": null,
+        "responseMessages": []
+      },
+      {
+        "turn": 4,
+        "user": "El negocio, yo ya vendo.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": null,
+        "responseMessages": []
+      },
+      {
+        "turn": 5,
+        "user": "Mi patrocinador no me apoya nada, por eso me quiero cambiar.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": null,
+        "responseMessages": []
+      },
+      {
+        "turn": 6,
+        "user": "¿Me cambias tú o qué tengo que hacer?",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": null,
+        "responseMessages": []
+      },
+      {
+        "turn": 7,
+        "user": "Ok, si no se puede directo, que me lo explique una persona.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": null,
+        "responseMessages": []
+      }
+    ]
+  },
+  {
+    "id": "E35",
+    "title": "Audio con 3 preguntas + cambio brusco de tema",
+    "name": "Mariana (P01)",
+    "phone": "+525500000035",
+    "turns": [
+      {
+        "turn": 1,
+        "user": "Hola, oye, ¿cuánto cuesta el Immunocal? ¿Y si entro como socia cuánto tengo que invertir? Ah, y otra cosa, ¿esto es como Herbalife? Porque mi cuñada vende Herbalife y dice que es lo mismo, ¿no? Ay, perdón, ando en el mercado.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 85,
+        "responseMessages": [
+          "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\".",
+          "Hola, Mariana (P01), soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. Con gusto te oriento en español y vamos por partes.",
+          "Antes de pasar precios oficiales, ¿ya conocías Immunotec o es la primera vez que escuchas de él?"
+        ]
+      },
+      {
+        "turn": 2,
+        "user": "Sí, dime.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 85,
+        "responseMessages": [
+          "Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 3,
+        "user": "No.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 85,
+        "responseMessages": [
+          "Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica.",
+          "Del 1 al 10, ¿qué tan listo te sientes para empezar?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 4,
+        "user": "Las dos cosas.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 85,
+        "responseMessages": [
+          "Excelente, Mariana (P01), me da gusto que te interese. Del 1 al 10, ¿qué tan listo te sientes para empezar hoy?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 5,
+        "user": "Como complemento.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 85,
+        "responseMessages": [
+          "Excelente, Mariana (P01), me da gusto que te interese. Del 1 al 10, ¿qué tan listo te sientes para empezar hoy?",
+          "Vamos paso a paso y sin presiones."
+        ]
+      },
+      {
+        "turn": 6,
+        "user": "Pues eso, lo del precio y lo de Herbalife.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 85,
+        "responseMessages": [
+          "Respetamos mucho otras empresas; la diferencia aquí es Immunocal, precursor del glutatión con +45 años de ciencia y logística directa de fábrica.",
+          "Precios oficiales (Noviembre 2026): Immunocal $1,849.00 MXN público / $1,386.75 MXN autoenvío / $1,294.30 MXN consultor.",
+          "¿Quieres que te mande el resumen por escrito?"
+        ]
+      },
+      {
+        "turn": 7,
+        "user": "Ok, mándame la info por escrito para leerla en la noche.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "escalar": false,
+        "agendado": false,
+        "closedNo": false,
+        "score": 85,
+        "responseMessages": [
+          "Immunocal es precursor del glutatión (+45 años de ciencia). Precios nov 2026: $1,849.00 MXN público / $1,386.75 MXN autoenvío / $1,294.30 MXN consultor.",
+          "Registro oficial: https://immunotec.com/NESSALUD. ¿Qué día y hora te escribo para saber qué te pareció?"
+        ]
+      }
+    ]
+  }
+]

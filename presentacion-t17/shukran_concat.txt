@@ -1,0 +1,11 @@
+file 'C:/Users/User/Documents/REPOSITORIOSANTIGRAVITY/fabricaappwathsappbot/presentacion-t17/slides/shukran-dolor.png'
+duration 15
+file 'C:/Users/User/Documents/REPOSITORIOSANTIGRAVITY/fabricaappwathsappbot/presentacion-t17/capturas/shukran-01.png'
+duration 15
+file 'C:/Users/User/Documents/REPOSITORIOSANTIGRAVITY/fabricaappwathsappbot/presentacion-t17/capturas/shukran-02.png'
+duration 20
+file 'C:/Users/User/Documents/REPOSITORIOSANTIGRAVITY/fabricaappwathsappbot/presentacion-t17/capturas/shukran-03.png'
+duration 20
+file 'C:/Users/User/Documents/REPOSITORIOSANTIGRAVITY/fabricaappwathsappbot/presentacion-t17/slides/shukran-cta.png'
+duration 20
+file 'C:/Users/User/Documents/REPOSITORIOSANTIGRAVITY/fabricaappwathsappbot/presentacion-t17/slides/shukran-cta.png'

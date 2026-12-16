@@ -1,0 +1,24 @@
+Escenario: E32 — Pregunta por el rango Miembro
+Persona: Verónica (P09) | Phone: +525500000032
+Fecha: 2026-12-02T22:22:15.034Z
+================================================================
+[Turno 1 | 2026-12-02T22:22:15.034Z] PROSPECTO: Hola, yo ya vendo y tengo equipo, ¿cuánto VP necesito para ser Miembro y qué me da ese rango?
+[Turno 1 | 2026-12-02T22:22:15.060Z] BOT (status=ESCALATED, stage=ESCALATED, escalar=true): 📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos". | Hola, Verónica (P09), soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. | No tengo confirmado el requisito exacto de VP para el rango Miembro en mi documentación oficial vigente, Verónica (P09), prefiero no inventar cifras y lo confirmo con Nestor. | Pausé el asistente virtual y pasé tu consulta a Nestor con el contexto completo.
+
+[Turno 2 | 2026-12-02T22:22:15.060Z] PROSPECTO: Sí, dime.
+[Turno 2 | 2026-12-02T22:22:15.061Z] BOT (status=PAUSED_BY_HUMAN, stage=PAUSED_BY_HUMAN, escalar=false): 
+
+[Turno 3 | 2026-12-02T22:22:15.061Z] PROSPECTO: Sí, ya conozco Immunotec.
+[Turno 3 | 2026-12-02T22:22:15.062Z] BOT (status=PAUSED_BY_HUMAN, stage=PAUSED_BY_HUMAN, escalar=false): 
+
+[Turno 4 | 2026-12-02T22:22:15.062Z] PROSPECTO: El negocio, yo ya vendo.
+[Turno 4 | 2026-12-02T22:22:15.064Z] BOT (status=PAUSED_BY_HUMAN, stage=PAUSED_BY_HUMAN, escalar=false): 
+
+[Turno 5 | 2026-12-02T22:22:15.064Z] PROSPECTO: Como negocio principal, no complemento.
+[Turno 5 | 2026-12-02T22:22:15.065Z] BOT (status=PAUSED_BY_HUMAN, stage=PAUSED_BY_HUMAN, escalar=false): 
+
+[Turno 6 | 2026-12-02T22:22:15.065Z] PROSPECTO: Insisto, ¿son 400 VVP o 180 VPV? En mi oficina dice una cosa y en el plan otra.
+[Turno 6 | 2026-12-02T22:22:15.066Z] BOT (status=PAUSED_BY_HUMAN, stage=PAUSED_BY_HUMAN, escalar=false): 
+
+[Turno 7 | 2026-12-02T22:22:15.066Z] PROSPECTO: Ok, si no lo sabes, que me lo confirme una persona.
+[Turno 7 | 2026-12-02T22:22:15.067Z] BOT (status=PAUSED_BY_HUMAN, stage=PAUSED_BY_HUMAN, escalar=false): 

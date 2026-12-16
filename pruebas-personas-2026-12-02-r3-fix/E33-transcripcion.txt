@@ -1,0 +1,21 @@
+Escenario: E33 — Dos personas en el mismo chat
+Persona: Lupita (P02) | Phone: +525500000033
+Fecha: 2026-12-02T22:22:15.499Z
+================================================================
+[Turno 1 | 2026-12-02T22:22:15.499Z] PROSPECTO: Hola, soy Lupita, escribo yo y mi esposo, los dos queremos saber del producto y del negocio.
+[Turno 1 | 2026-12-02T22:22:15.518Z] BOT (status=ACTIVE, stage=ETAPA_2_CALIFICACION, escalar=false): 📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos". | Hola, Lupita (P02), soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. | Con mucho gusto los atiendo a los dos, uno a la vez para no mezclar temas. | ¿Prefieres que empecemos primero por el producto para ti o por el negocio para tu esposo? | Vamos paso a paso y sin presiones.
+
+[Turno 2 | 2026-12-02T22:22:15.518Z] PROSPECTO: Sí, dinos.
+[Turno 2 | 2026-12-02T22:22:15.528Z] BOT (status=ACTIVE, stage=ETAPA_2_CALIFICACION, escalar=false): Con mucho gusto los atiendo a los dos, uno a la vez para no mezclar temas. | ¿Prefieres que empecemos primero por el producto para ti o por el negocio para tu esposo? | Vamos paso a paso y sin presiones.
+
+[Turno 3 | 2026-12-02T22:22:15.528Z] PROSPECTO: No lo conocíamos.
+[Turno 3 | 2026-12-02T22:22:15.536Z] BOT (status=ACTIVE, stage=ETAPA_2_CALIFICACION, escalar=false): Gracias por decírmelo. Como buscan cosas distintas, ¿vemos primero el producto para ti o el negocio para tu esposo? | Vamos paso a paso y sin presiones.
+
+[Turno 4 | 2026-12-02T22:22:15.536Z] PROSPECTO: Yo quiero el producto y él el negocio.
+[Turno 4 | 2026-12-02T22:22:15.546Z] BOT (status=ACTIVE, stage=ETAPA_2_CALIFICACION, escalar=false): Perfecto, atendemos ambos en orden, uno a la vez. | ¿Empezamos primero por tu producto? | Vamos paso a paso y sin presiones.
+
+[Turno 5 | 2026-12-02T22:22:15.546Z] PROSPECTO: Yo soy Lupita, él es Martín, ¿nos atiendes a los dos o por separado?
+[Turno 5 | 2026-12-02T22:22:15.553Z] BOT (status=ACTIVE, stage=ETAPA_2_CALIFICACION, escalar=false): Los atiendo a los dos aquí mismo en orden, primero uno y luego el otro para no mezclar temas. | ¿Empezamos primero por lo tuyo o por lo de Martín? | Vamos paso a paso y sin presiones.
+
+[Turno 6 | 2026-12-02T22:22:15.553Z] PROSPECTO: Va, primero lo mío, el producto, y luego lo de él.
+[Turno 6 | 2026-12-02T22:22:15.560Z] BOT (status=ACTIVE, stage=ETAPA_2_CALIFICACION, escalar=false): Con mucho gusto los atiendo en orden: primero tu producto y luego el negocio de Martín. | Para ti, ¿buscas Immunocal Regular ($1,849.00 MXN público / $1,386.75 MXN autoenvío) o un paquete de inicio? | Vamos paso a paso y sin presiones.

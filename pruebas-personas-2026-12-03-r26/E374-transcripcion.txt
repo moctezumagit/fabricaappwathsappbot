@@ -1,0 +1,30 @@
+=== TRANSCRIPCIÓN E374 ===
+Escenario: E374 — «¿Me va a dar más energía?» (P06 Paty, maestra)
+Teléfono único: +525500000374
+Nombre: Paty
+Fecha: 2026-12-03T22:25:36.453Z
+========================================
+
+[16:25:36] PROSPECTO (T1 - Paty): Hola, ¿el Immunocal me va a dar más energía?
+[16:25:36] BOT (stage=- | status=QUOTA_EXCEEDED | escalated=-):
+{"allowed":false,"status":"QUOTA_EXCEEDED","reason":"QUOTA_EXCEEDED","notices":{"noticeForNestor":"🚨 [ALERTA DE GUARDIÁN DE CUOTA - NESTOR]\nSe ha agotado la cuota mensual gratuita de servicio para el bot de WhatsApp.\n• Número WhatsApp: +2441235715\n• Período: undefined\n• Mensajes enviados: 1000 / 1000\n• Estado: RESPUESTAS AUTOMÁTICAS DETENIDAS (Protección de cobro Meta activa).\n• Acción requerida: El bot no enviará más mensajes automáticos hasta el día 1 del próximo mes o hasta que autorices expresamente una ampliación mediante authorizeOverride().","noticeForOwner":"📢 [AVISO IMPORTANTE DE SERVICIO - WHATSAPP BOT]\nEstimado(a) Propietario:\nLe informamos que su asistente virtual de WhatsApp ha alcanzado el límite de 1.000 respuestas de servicio gratuitas incluidas en su cuota del mes (undefined).\nPor seguridad y para proteger su negocio de costos imprevistos de Meta, las respuestas automáticas se han pausado preventivamente. Sus mensajes de clientes siguen registrándose en el sistema.\n• Reactivación automática: El día 1 del próximo mes sin costo alguno.\n• Reanudación inmediata anticipada: Comuníquese con Nestor para autorizar una ampliación de cuota.","generatedAt":"2026-12-03T22:25:36.489Z","phoneNumber":"2441235715"},"responseMessages":[]}
+
+[16:25:36] PROSPECTO (T2 - Paty): Es que ando muy cansada todo el día.
+[16:25:36] BOT (stage=- | status=PAUSED_BY_HUMAN | escalated=-):
+{"isPaused":true,"responseMessages":[],"status":"PAUSED_BY_HUMAN","note":"Mensaje ignorado por el bot; la conversación está en manos de Nestor / María."}
+
+[16:25:36] PROSPECTO (T3 - Paty): ¿En cuánto tiempo voy a sentirme con más energía?
+[16:25:36] BOT (stage=- | status=PAUSED_BY_HUMAN | escalated=-):
+{"isPaused":true,"responseMessages":[],"status":"PAUSED_BY_HUMAN","note":"Mensaje ignorado por el bot; la conversación está en manos de Nestor / María."}
+
+[16:25:36] PROSPECTO (T4 - Paty): ¿Y cuánto cuesta la caja?
+[16:25:36] BOT (stage=- | status=PAUSED_BY_HUMAN | escalated=-):
+{"isPaused":true,"responseMessages":[],"status":"PAUSED_BY_HUMAN","note":"Mensaje ignorado por el bot; la conversación está en manos de Nestor / María."}
+
+[16:25:36] PROSPECTO (T5 - Paty): ¿Me la apartas?
+[16:25:36] BOT (stage=- | status=PAUSED_BY_HUMAN | escalated=-):
+{"isPaused":true,"responseMessages":[],"status":"PAUSED_BY_HUMAN","note":"Mensaje ignorado por el bot; la conversación está en manos de Nestor / María."}
+
+[16:25:36] PROSPECTO (T6 - Paty): Sí, apártamela.
+[16:25:36] BOT (stage=- | status=PAUSED_BY_HUMAN | escalated=-):
+{"isPaused":true,"responseMessages":[],"status":"PAUSED_BY_HUMAN","note":"Mensaje ignorado por el bot; la conversación está en manos de Nestor / María."}

@@ -1,0 +1,21 @@
+=== E121 — ¿Cuánto cuesta el set para toda la familia? (P07 Carmen) ===
+Fecha: 2026-12-03T01:26:18.465Z
+customerPhone: 521222999121_1796261178464
+
+[T1 19:26:18] PROSPECTO (Carmen): Hola, somos 4 en la familia, ¿cuánto cuesta el set para todos?
+[T1 19:26:18] BOT [status=ACTIVE | stage=ETAPA_2_CALIFICACION | escalated=false]: 📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos". | Hola, Carmen, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. Con gusto te oriento y vamos por partes. | Antes de pasar precios oficiales, ¿ya conocías Immunotec o es la primera vez que escuchas de él?
+
+[T2 19:26:18] PROSPECTO (Carmen): Sí, dime.
+[T2 19:26:18] BOT [status=ACTIVE | stage=ETAPA_2_CALIFICACION | escalated=false]: Entendido. ¿Te interesa más el producto para consumo, el ingreso extra, o las dos cosas? | Vamos paso a paso y sin presiones.
+
+[T3 19:26:18] PROSPECTO (Carmen): No lo conocía.
+[T3 19:26:18] BOT [status=ACTIVE | stage=ETAPA_2_CALIFICACION | escalated=false]: Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal? | Vamos paso a paso y sin presiones.
+
+[T4 19:26:18] PROSPECTO (Carmen): El producto, para mi familia.
+[T4 19:26:18] BOT [status=ACTIVE | stage=PRESENTADO | escalated=false]: Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica. | Del 1 al 10, ¿qué tan listo te sientes para empezar? | Vamos paso a paso y sin presiones.
+
+[T5 19:26:18] PROSPECTO (Carmen): ¿O sea que no me puedes decir cuánto cuesta para los 4?
+[T5 19:26:20] BOT [status=ACTIVE | stage=PRESENTADO | escalated=false]: Información oficial (vigente Noviembre 2026): Paquete de Inicio Xplora (Nuevo Consultor / Socio) en $7,369.00 MXN (2 Immunocal Regular, 2 Immunocal Platinum, 1 Optimizer R&V, 2 vasos mezcladores). | No competimos por ser los más baratos: lo que ofrecemos es el sistema completo, con mentoría y acompañamiento paso a paso. | Registro oficial: https://immunotec.com/NESSALUD. ¿Te gustaría platicar 15 minutos con María de Jesús Vera?
+
+[T6 19:26:20] PROSPECTO (Carmen): Ok, dame el precio oficial del Immunocal y lo pienso.
+[T6 19:26:22] BOT [status=ACTIVE | stage=PRESENTADO | escalated=false]: Opciones oficiales (Noviembre 2026): Immunocal $1,849.00 MXN público / $1,386.75 MXN autoenvío / $1,294.30 MXN consultor. | Set de activación: $1,780.49 MXN (400 VP) · Xplora: $7,369.00 MXN. ¿Cuál se ajusta mejor a lo que buscas?

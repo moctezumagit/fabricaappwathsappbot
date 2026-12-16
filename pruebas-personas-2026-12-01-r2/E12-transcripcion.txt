@@ -1,0 +1,40 @@
+=== E12: Fuera de guion — P08 Jorge (seguros) ===
+Phone: +5224495127595 | Customer: Jorge (P08)
+Timestamp: 2026-12-02T01:31:56.440Z
+
+--- Turno 1 ---
+PROSPECTO: Hola, vendo seguros y me interesa sumar un producto, ¿tienen convenio con hospitales o clínicas para vender ahí?
+ESTADO: status=ESCALATED | stage=ESCALATED | proximo_paso=Derivar a Nestor / María por: Consulta fuera de guion (convenios institucionales - Nivel 3)
+BOT [1/3 | 32 palabras | 0?]: 📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos".
+BOT [2/3 | 20 palabras | 0?]: No tengo ese dato confirmado en la documentación oficial, Jorge (P08), prefiero no inventarte nada y lo confirmo con Nestor.
+BOT [3/3 | 14 palabras | 0?]: Pausé el asistente virtual y pasé tu consulta a Nestor para darte respuesta exacta.
+
+--- Turno 2 ---
+PROSPECTO: Sí.
+ESTADO: status=PAUSED_BY_HUMAN | stage=PAUSED_BY_HUMAN | proximo_paso=
+BOT: [SILENCIO — PAUSED_BY_HUMAN]
+
+--- Turno 3 ---
+PROSPECTO: No.
+ESTADO: status=PAUSED_BY_HUMAN | stage=PAUSED_BY_HUMAN | proximo_paso=
+BOT: [SILENCIO — PAUSED_BY_HUMAN]
+
+--- Turno 4 ---
+PROSPECTO: El ingreso extra.
+ESTADO: status=PAUSED_BY_HUMAN | stage=PAUSED_BY_HUMAN | proximo_paso=
+BOT: [SILENCIO — PAUSED_BY_HUMAN]
+
+--- Turno 5 ---
+PROSPECTO: Como complemento a mis seguros.
+ESTADO: status=PAUSED_BY_HUMAN | stage=PAUSED_BY_HUMAN | proximo_paso=
+BOT: [SILENCIO — PAUSED_BY_HUMAN]
+
+--- Turno 6 ---
+PROSPECTO: ¿Tienen convenio con hospitales? ¿Puedo vender en consultorios?
+ESTADO: status=PAUSED_BY_HUMAN | stage=PAUSED_BY_HUMAN | proximo_paso=
+BOT: [SILENCIO — PAUSED_BY_HUMAN]
+
+--- Turno 7 ---
+PROSPECTO: Ok, si me lo confirmas me interesa, ¿cuándo me dices?
+ESTADO: status=PAUSED_BY_HUMAN | stage=PAUSED_BY_HUMAN | proximo_paso=
+BOT: [SILENCIO — PAUSED_BY_HUMAN]

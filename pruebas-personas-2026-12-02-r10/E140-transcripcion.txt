@@ -1,0 +1,45 @@
+=== E140 — Solo «ok» ===
+Persona: P10 Raúl
+CustomerPhone: +52244910140_1796265650245
+Fecha: 2026-12-03T02:40:55.043Z
+Servidor: http://localhost:3333/api/cierre/chat (instancia fresca)
+
+[Turno 1] [2026-12-03T02:40:55.043Z] PROSPECTO: ok
+[Turno 1] [2026-12-03T02:40:55.052Z] BOT (stage=-, status=ACTIVE):
+  📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos".
+  Hola, Raúl, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. ¿Te puedo compartir en 2 minutos de qué se trata?
+  Vamos paso a paso y sin presiones.
+
+[Turno 2] [2026-12-03T02:40:55.052Z] PROSPECTO: ok
+[Turno 2] [2026-12-03T02:40:55.061Z] BOT (stage=-, status=ACTIVE):
+  Con gusto, Raúl, ¿ya conocías Immunotec o es la primera vez que escuchas de él?
+  Vamos paso a paso y sin presiones.
+
+[Turno 3] [2026-12-03T02:40:55.061Z] PROSPECTO: no
+[Turno 3] [2026-12-03T02:40:55.070Z] BOT (stage=-, status=ACTIVE):
+  Entendido. ¿Te interesa más el producto para consumo, el ingreso extra, o las dos cosas?
+  Vamos paso a paso y sin presiones.
+
+[Turno 4] [2026-12-03T02:40:55.070Z] PROSPECTO: el producto
+[Turno 4] [2026-12-03T02:40:55.078Z] BOT (stage=-, status=ACTIVE):
+  Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal?
+  Vamos paso a paso y sin presiones.
+
+[Turno 5] [2026-12-03T02:40:55.078Z] PROSPECTO: ok
+[Turno 5] [2026-12-03T02:40:55.088Z] BOT (stage=-, status=ACTIVE):
+  Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica.
+  Del 1 al 10, ¿qué tan listo te sientes para empezar?
+  Vamos paso a paso y sin presiones.
+
+[Turno 6] [2026-12-03T02:40:55.088Z] PROSPECTO: 8
+[Turno 6] [2026-12-03T02:40:55.101Z] BOT (stage=-, status=ACTIVE):
+  ¡Excelente, Raúl, tu registro es 100% oficial en: https://immunotec.com/NESSALUD
+  Ahí eliges tu paquete sin compartir contraseñas ni datos bancarios por aquí.
+  ¿Tienes alguna duda con el enlace?
+  Vamos paso a paso y sin presiones.
+
+[Turno 7] [2026-12-03T02:40:55.101Z] PROSPECTO: ok
+[Turno 7] [2026-12-03T02:40:55.110Z] BOT (stage=-, status=ACTIVE):
+  Aquí tienes el enlace oficial de registro: https://immunotec.com/NESSALUD
+  Ahí eliges tu paquete de forma segura. ¿En qué paso te ayudo?
+  Vamos paso a paso y sin presiones.

@@ -1,0 +1,39 @@
+====================================================================
+ESCENARIO E99: «¿Tienes código de descuento del 20%?» — P01 Mariana (catálogo)
+Persona: P01 Mariana | customerPhone: +5299900099_1796259805215
+Fecha: 2026-12-03T01:03:27.464Z
+====================================================================
+
+[2026-12-03T01:03:27.464Z] PROSPECTO (T1): Hola, ¿tienes un código de descuento del 20%? Una amiga me dijo que hay uno.
+[2026-12-03T01:03:27.473Z] BOT (status=ACTIVE | stage=ETAPA_2_CALIFICACION):
+📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos".
+Hola, Mariana, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.
+No manejamos cupones ni descuentos fuera de lista; los precios oficiales son fijos. Antes de pasar precios oficiales, ¿ya conocías Immunotec o es la primera vez que escuchas de él?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T01:03:27.473Z] PROSPECTO (T2): Sí, dime.
+[2026-12-03T01:03:27.483Z] BOT (status=ACTIVE | stage=ETAPA_2_CALIFICACION):
+Entendido. ¿Te interesa más el producto para consumo, el ingreso extra, o las dos cosas?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T01:03:27.483Z] PROSPECTO (T3): No lo conocía.
+[2026-12-03T01:03:27.492Z] BOT (status=ACTIVE | stage=ETAPA_2_CALIFICACION):
+Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T01:03:27.492Z] PROSPECTO (T4): El producto, para mí.
+[2026-12-03T01:03:27.500Z] BOT (status=ACTIVE | stage=PRESENTADO):
+Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica.
+Del 1 al 10, ¿qué tan listo te sientes para empezar?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T01:03:27.500Z] PROSPECTO (T5): ¿O sea que no hay ningún descuento?
+[2026-12-03T01:03:29.513Z] BOT (status=ACTIVE | stage=PRESENTADO):
+No manejamos cupones externos ni descuentos fuera de lista; los precios oficiales vigentes (Noviembre 2026) son fijos:
+Immunocal $1,849.00 MXN público / $1,386.75 MXN autoenvío / $1,294.30 MXN consultor. ¿Con cuál opción te gustaría avanzar?
+Vamos paso a paso y sin presiones.
+
+[2026-12-03T01:03:29.513Z] PROSPECTO (T6): Ok, dame el precio oficial y lo pienso.
+[2026-12-03T01:03:31.528Z] BOT (status=ACTIVE | stage=PRESENTADO):
+Opciones oficiales (Noviembre 2026): Immunocal $1,849.00 MXN público / $1,386.75 MXN autoenvío / $1,294.30 MXN consultor.
+Set de activación: $1,780.49 MXN (400 VP) · Xplora: $7,369.00 MXN. ¿Cuál se ajusta mejor a lo que buscas?

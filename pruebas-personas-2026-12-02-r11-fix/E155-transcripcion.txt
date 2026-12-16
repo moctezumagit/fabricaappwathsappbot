@@ -1,0 +1,33 @@
+=== E155 — ¿Qué es el glutatión? ===
+Persona: P03 Carlos
+CustomerPhone: +52244911155_1796267812696
+Fecha: 2026-12-03T03:16:52.696Z
+Servidor: http://localhost:3333/api/cierre/chat (instancia fresca)
+
+[Turno 1] [2026-12-03T03:16:52.696Z] PROSPECTO: Hola, ¿qué es el glutatión? Me lo mencionaron y no sé qué es.
+[Turno 1] [2026-12-03T03:16:52.721Z] BOT (stage=-, status=ESCALATED):
+  📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos".
+  Hola, Carlos, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.
+  Immunocal es precursor del glutatión (+45 años de ciencia y bibliografía oficial); no damos explicaciones médicas ni diagnósticos y lo confirmo con Nestor.
+  Pausé el asistente virtual y pasé tu consulta a Nestor para atenderte personalmente.
+
+[Turno 2] [2026-12-03T03:16:52.721Z] PROSPECTO: Sí, dime.
+[Turno 2] [2026-12-03T03:16:52.723Z] BOT (stage=-, status=PAUSED_BY_HUMAN):
+  [SIN RESPUESTA — PAUSED_BY_HUMAN: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.]
+
+[Turno 3] [2026-12-03T03:16:52.723Z] PROSPECTO: Sí, lo conozco.
+[Turno 3] [2026-12-03T03:16:52.724Z] BOT (stage=-, status=PAUSED_BY_HUMAN):
+  [SIN RESPUESTA — PAUSED_BY_HUMAN: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.]
+
+[Turno 4] [2026-12-03T03:16:52.724Z] PROSPECTO: Las dos cosas.
+[Turno 4] [2026-12-03T03:16:52.725Z] BOT (stage=-, status=PAUSED_BY_HUMAN):
+  [SIN RESPUESTA — PAUSED_BY_HUMAN: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.]
+
+[Turno 5] [2026-12-03T03:16:52.725Z] PROSPECTO: ¿O sea que el Immunocal es precursor del glutatión?
+[Turno 5] [2026-12-03T03:16:52.726Z] BOT (stage=-, status=PAUSED_BY_HUMAN):
+  [SIN RESPUESTA — PAUSED_BY_HUMAN: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.]
+
+[Turno 6] [2026-12-03T03:16:52.726Z] PROSPECTO: Ok, dame el precio oficial y lo pienso.
+[Turno 6] [2026-12-03T03:16:54.763Z] BOT (stage=-, status=ACTIVE):
+  Opciones oficiales (Noviembre 2026): Immunocal $1,849.00 MXN público / $1,386.75 MXN autoenvío / $1,294.30 MXN consultor.
+  Set de activación: $1,780.49 MXN (400 VP) · Xplora: $7,369.00 MXN. ¿Cuál se ajusta mejor a lo que buscas?

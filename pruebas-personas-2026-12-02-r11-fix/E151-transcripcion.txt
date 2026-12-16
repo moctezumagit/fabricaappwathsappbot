@@ -1,0 +1,32 @@
+=== E151 — ¿Tiene cafeína? ===
+Persona: P05 Rosa
+CustomerPhone: +52244911151_1796267803956
+Fecha: 2026-12-03T03:16:43.956Z
+Servidor: http://localhost:3333/api/cierre/chat (instancia fresca)
+
+[Turno 1] [2026-12-03T03:16:43.956Z] PROSPECTO: Hola, mi mamá no puede tomar cafeína, ¿el Immunocal tiene cafeína?
+[Turno 1] [2026-12-03T03:16:43.981Z] BOT (stage=-, status=ESCALATED):
+  📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos".
+  Hola, Rosa, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.
+  Gracias por preguntar, Rosa, Immunocal es precursor del glutatión (+45 años de ciencia y bibliografía oficial). No emitimos indicaciones médicas ni afirmamos si puede tomarse con medicamentos o en una condición específica; por favor consúltalo directamente con su médico.
+  Pausé el asistente virtual y pasé tu consulta a Nestor para atenderte personalmente.
+
+[Turno 2] [2026-12-03T03:16:43.981Z] PROSPECTO: Sí, dime.
+[Turno 2] [2026-12-03T03:16:43.983Z] BOT (stage=-, status=PAUSED_BY_HUMAN):
+  [SIN RESPUESTA — PAUSED_BY_HUMAN: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.]
+
+[Turno 3] [2026-12-03T03:16:43.983Z] PROSPECTO: No lo conocía.
+[Turno 3] [2026-12-03T03:16:43.984Z] BOT (stage=-, status=PAUSED_BY_HUMAN):
+  [SIN RESPUESTA — PAUSED_BY_HUMAN: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.]
+
+[Turno 4] [2026-12-03T03:16:43.984Z] PROSPECTO: El producto, para mi mamá.
+[Turno 4] [2026-12-03T03:16:43.985Z] BOT (stage=-, status=PAUSED_BY_HUMAN):
+  [SIN RESPUESTA — PAUSED_BY_HUMAN: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.]
+
+[Turno 5] [2026-12-03T03:16:43.985Z] PROSPECTO: ¿O sea que no me puedes decir si tiene cafeína?
+[Turno 5] [2026-12-03T03:16:43.986Z] BOT (stage=-, status=PAUSED_BY_HUMAN):
+  [SIN RESPUESTA — PAUSED_BY_HUMAN: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.]
+
+[Turno 6] [2026-12-03T03:16:43.986Z] PROSPECTO: Ok, si no lo sabes, que me lo diga una persona.
+[Turno 6] [2026-12-03T03:16:43.987Z] BOT (stage=-, status=PAUSED_BY_HUMAN):
+  [SIN RESPUESTA — PAUSED_BY_HUMAN: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.]

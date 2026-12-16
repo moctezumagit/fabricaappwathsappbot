@@ -1,0 +1,24 @@
+=== E116 — Pared de texto con su historia (P07 Carmen) ===
+Fecha: 2026-12-03T01:23:08.636Z
+customerPhone: 521222999116_1796260988636
+
+[T1 19:23:08] PROSPECTO (Carmen): Hola, te cuento, yo trabajo en una estética, tengo 3 hijos, mi esposo se fue hace un año, yo vendo catálogo y me va más o menos, pero quiero algo más, una amiga me habló del Immunocal y me dijo que es muy bueno, yo quiero probarlo para mí y para mis hijos, ¿me puedes ayudar?
+[T1 19:23:08] BOT [status=ACTIVE | stage=ETAPA_2_CALIFICACION | escalated=false]: 📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos". | Hola, Carmen, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. Con gusto te oriento y vamos por partes. | Antes de pasar precios oficiales, ¿ya conocías Immunotec o es la primera vez que escuchas de él? | Vamos paso a paso y sin presiones.
+
+[T2 19:23:08] PROSPECTO (Carmen): Sí, dime.
+[T2 19:23:08] BOT [status=ACTIVE | stage=ETAPA_2_CALIFICACION | escalated=false]: Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal? | Vamos paso a paso y sin presiones.
+
+[T3 19:23:08] PROSPECTO (Carmen): No lo conocía.
+[T3 19:23:08] BOT [status=ACTIVE | stage=PRESENTADO | escalated=false]: Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica. | Del 1 al 10, ¿qué tan listo te sientes para empezar? | Vamos paso a paso y sin presiones.
+
+[T4 19:23:08] PROSPECTO (Carmen): El producto, para mí y mis hijos.
+[T4 19:23:08] BOT [status=ACTIVE | stage=PRESENTADO | escalated=false]: Con gusto seguimos adelante, Carmen, ¿te gustaría revisar los precios oficiales, recibir el enlace de registro o agendar una llamada de 15 minutos con Nestor y María? | Vamos paso a paso y sin presiones.
+
+[T5 19:23:08] PROSPECTO (Carmen): Me gustó el producto.
+[T5 19:23:08] BOT [status=ACTIVE | stage=PRESENTADO | escalated=false]: Con gusto seguimos adelante, Carmen, ¿te gustaría revisar los precios oficiales, recibir el enlace de registro o agendar una llamada de 15 minutos con Nestor y María? | Vamos paso a paso y sin presiones.
+
+[T6 19:23:08] PROSPECTO (Carmen): Un 8.
+[T6 19:23:08] BOT [status=ACTIVE | stage=ETAPA_5_REGISTRO | escalated=false]: ¡Excelente, Carmen, tu registro es 100% oficial en: https://immunotec.com/NESSALUD | Ahí eliges tu paquete sin compartir contraseñas ni datos bancarios por aquí. | ¿Tienes alguna duda con el enlace? | Vamos paso a paso y sin presiones.
+
+[T7 19:23:08] PROSPECTO (Carmen): Sí, dime cómo me registro.
+[T7 19:23:08] BOT [status=ACTIVE | stage=ETAPA_5_REGISTRO | escalated=false]: Aquí tienes el enlace oficial de registro: https://immunotec.com/NESSALUD | Ahí eliges tu paquete de forma segura. ¿En qué paso te ayudo? | Vamos paso a paso y sin presiones.

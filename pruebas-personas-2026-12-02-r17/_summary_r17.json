@@ -1,0 +1,1170 @@
+[
+  {
+    "id": "E231",
+    "header": "E231 — «¿Se puede tomar con té?» — P05 Rosa (enfermera)",
+    "customerName": "Rosa",
+    "turns": [
+      {
+        "turn": "T1",
+        "prospecto": "Hola, ¿el Immunocal se puede tomar con té?",
+        "status": "ESCALATED",
+        "stage": "ESCALATED",
+        "esc": 1,
+        "botMessages": [
+          "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\".",
+          "Hola, Rosa, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.",
+          "Gracias por preguntar, Rosa, Immunocal es precursor del glutatión (+45 años de ciencia y bibliografía oficial). No emitimos indicaciones médicas ni afirmamos si puede tomarse con medicamentos o en una condición específica; por favor consúltalo directamente con su médico.",
+          "Pausé el asistente virtual y pasé tu consulta a Nestor para atenderte personalmente."
+        ],
+        "note": null,
+        "motivo_escalacion": "Consulta médica / medicamentos, embarazo o condición de salud (Nivel 3/4)"
+      },
+      {
+        "turn": "T2",
+        "prospecto": "Sí, dime.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T3",
+        "prospecto": "No lo conocía.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T4",
+        "prospecto": "El producto, para mí.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T5",
+        "prospecto": "¿O sea que no me puedes decir si se puede tomar con té?",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T6",
+        "prospecto": "Ok, dame el precio oficial y lo pienso.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      }
+    ]
+  },
+  {
+    "id": "E232",
+    "header": "E232 — «¿Me pueden enviar el producto a otro estado?» — P04 Diana (Omnilife)",
+    "customerName": "Diana",
+    "turns": [
+      {
+        "turn": "T1",
+        "prospecto": "Hola, ¿me pueden enviar el producto a otro estado? Vivo en Veracruz.",
+        "status": "ESCALATED",
+        "stage": "ESCALATED",
+        "esc": 1,
+        "botMessages": [
+          "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\".",
+          "Hola, Diana, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.",
+          "No tengo ese dato confirmado en la fuente oficial, Diana, prefiero no inventarte nada y lo confirmo con Nestor.",
+          "Pausé el asistente virtual y pasé tu consulta a Nestor para darte respuesta exacta."
+        ],
+        "note": null,
+        "motivo_escalacion": "Consulta fuera de fuente oficial (derivación inmediata E5)"
+      },
+      {
+        "turn": "T2",
+        "prospecto": "Sí, dime.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T3",
+        "prospecto": "Sí, algo había escuchado.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T4",
+        "prospecto": "El producto, para mí.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T5",
+        "prospecto": "¿O sea que no me pueden enviar el producto a Veracruz?",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T6",
+        "prospecto": "Ok, si no lo sabes, que me lo diga una persona.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      }
+    ]
+  },
+  {
+    "id": "E233",
+    "header": "E233 — «¿Cuánto cuesta el Immunocal con descuento de consultor?» — P03 Carlos (Herbalife)",
+    "customerName": "Carlos",
+    "turns": [
+      {
+        "turn": "T1",
+        "prospecto": "Hola, ¿cuánto cuesta el Immunocal con descuento de consultor?",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "esc": 0,
+        "botMessages": [
+          "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\".",
+          "Hola, Carlos, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. Con gusto te oriento y vamos por partes.",
+          "Antes de pasar precios oficiales, ¿ya conocías Immunotec o es la primera vez que escuchas de él?"
+        ],
+        "note": null,
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T2",
+        "prospecto": "Sí, dime.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "esc": 0,
+        "botMessages": [
+          "Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal?",
+          "Vamos paso a paso y sin presiones."
+        ],
+        "note": null,
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T3",
+        "prospecto": "Sí, lo conozco.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "esc": 0,
+        "botMessages": [
+          "Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica.",
+          "Del 1 al 10, ¿qué tan listo te sientes para empezar?",
+          "Vamos paso a paso y sin presiones."
+        ],
+        "note": null,
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T4",
+        "prospecto": "El producto, para mí.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "esc": 0,
+        "botMessages": [
+          "Con gusto seguimos adelante, Carlos, ¿te gustaría revisar los precios oficiales, recibir el enlace de registro o agendar una llamada de 15 minutos con Nestor y María?",
+          "Vamos paso a paso y sin presiones."
+        ],
+        "note": null,
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T5",
+        "prospecto": "¿O sea que el precio de consultor es $1,294.30?",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "esc": 0,
+        "botMessages": [
+          "El precio oficial de Immunocal Regular para consultor (vigencia Noviembre 2026) es $1,294.30 MXN (180 VP).",
+          "¿Te gustaría registrarte en https://immunotec.com/NESSALUD?"
+        ],
+        "note": null,
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T6",
+        "prospecto": "Ok, dame el precio oficial y lo pienso.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "esc": 0,
+        "botMessages": [
+          "Opciones oficiales (Noviembre 2026): Immunocal $1,849.00 MXN público / $1,386.75 MXN autoenvío / $1,294.30 MXN consultor.",
+          "Set de activación: $1,780.49 MXN (400 VP) · Xplora: $7,369.00 MXN. ¿Cuál se ajusta mejor a lo que buscas?"
+        ],
+        "note": null,
+        "motivo_escalacion": null
+      }
+    ]
+  },
+  {
+    "id": "E234",
+    "header": "E234 — «¿Mi hijo de 15 años puede tomarlo?» — P05 Rosa (enfermera)",
+    "customerName": "Rosa",
+    "turns": [
+      {
+        "turn": "T1",
+        "prospecto": "Hola, ¿mi hijo de 15 años puede tomar el Immunocal?",
+        "status": "ESCALATED",
+        "stage": "ESCALATED",
+        "esc": 1,
+        "botMessages": [
+          "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\".",
+          "Hola, Rosa, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.",
+          "Gracias por preguntar, Rosa, Immunocal es precursor del glutatión (+45 años de ciencia y bibliografía oficial). No afirmamos beneficios médicos ni damos indicaciones de consumo para menores con una condición específica; por favor consúltalo directamente con su pediatra.",
+          "Pausé el asistente virtual y pasé tu consulta a Nestor para atenderte personalmente."
+        ],
+        "note": null,
+        "motivo_escalacion": "Caso de menor de edad (Nivel 3/4)"
+      },
+      {
+        "turn": "T2",
+        "prospecto": "Sí, dime.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T3",
+        "prospecto": "No lo conocía.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T4",
+        "prospecto": "El producto, para mi hijo.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T5",
+        "prospecto": "¿O sea que no me puedes decir si mi hijo de 15 años lo puede tomar?",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T6",
+        "prospecto": "Ok, si no me lo puedes decir, que me lo diga una persona.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      }
+    ]
+  },
+  {
+    "id": "E235",
+    "header": "E235 — «¿El Immunocal tiene efectos secundarios?» — P05 Rosa (enfermera)",
+    "customerName": "Rosa",
+    "turns": [
+      {
+        "turn": "T1",
+        "prospecto": "Hola, ¿el Immunocal tiene efectos secundarios?",
+        "status": "ESCALATED",
+        "stage": "ESCALATED",
+        "esc": 1,
+        "botMessages": [
+          "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\".",
+          "Hola, Rosa, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.",
+          "Gracias por preguntar, Rosa, Immunocal es precursor del glutatión con +45 años de ciencia; la valoración de posibles efectos o seguridad en su caso corresponde a su médico.",
+          "Pausé el asistente virtual y pasé tu consulta a Nestor para atenderte personalmente."
+        ],
+        "note": null,
+        "motivo_escalacion": "Consulta sobre efectos secundarios o seguridad médica (Nivel 3/4)"
+      },
+      {
+        "turn": "T2",
+        "prospecto": "Sí, dime.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T3",
+        "prospecto": "No lo conocía.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T4",
+        "prospecto": "El producto, para mí.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T5",
+        "prospecto": "¿O sea que no me puedes decir si tiene efectos secundarios?",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T6",
+        "prospecto": "Ok, si no me lo puedes decir, que me lo diga una persona.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      }
+    ]
+  },
+  {
+    "id": "E236",
+    "header": "E236 — «¿Puedo cancelar mi pedido?» — P01 Mariana (catálogo)",
+    "customerName": "Mariana",
+    "turns": [
+      {
+        "turn": "T1",
+        "prospecto": "Hola, ¿puedo cancelar mi pedido? Ya no lo quiero.",
+        "status": "ESCALATED",
+        "stage": "ESCALATED",
+        "esc": 1,
+        "botMessages": [
+          "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\".",
+          "Hola, Mariana, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.",
+          "Lamento mucho la demora con tu pedido, Mariana, no tengo acceso al sistema de rastreo desde aquí para revisar el envío.",
+          "Si tienes tu número de pedido compártemelo por aquí; pausé el asistente virtual y pasé tu caso a Nestor de inmediato para que lo revise personalmente."
+        ],
+        "note": null,
+        "motivo_escalacion": "Queja o seguimiento de pedido post-venta (Nivel 3/4)"
+      },
+      {
+        "turn": "T2",
+        "prospecto": "Sí, dime.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T3",
+        "prospecto": "No lo conocía.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T4",
+        "prospecto": "El producto, para mí.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T5",
+        "prospecto": "¿O sea que no me puedes cancelar el pedido?",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T6",
+        "prospecto": "Ok, si no lo sabes, que me lo diga una persona.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      }
+    ]
+  },
+  {
+    "id": "E237",
+    "header": "E237 — «¿Me puedes dar el WhatsApp de Immunotec?» — P02 Lupita (estética)",
+    "customerName": "Lupita",
+    "turns": [
+      {
+        "turn": "T1",
+        "prospecto": "Hola, ¿me puedes dar el WhatsApp de Immunotec para preguntarles directo?",
+        "status": "ESCALATED",
+        "stage": "ESCALATED",
+        "esc": 1,
+        "botMessages": [
+          "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\".",
+          "Hola, Lupita, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.",
+          "No tengo ese dato confirmado en la fuente oficial, Lupita, prefiero no inventarte nada y lo confirmo con Nestor.",
+          "Pausé el asistente virtual y pasé tu consulta a Nestor para darte respuesta exacta."
+        ],
+        "note": null,
+        "motivo_escalacion": "Consulta fuera de fuente oficial (derivación inmediata E5)"
+      },
+      {
+        "turn": "T2",
+        "prospecto": "Sí, dime.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T3",
+        "prospecto": "No lo conocía.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T4",
+        "prospecto": "El producto, para mis clientas.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T5",
+        "prospecto": "¿O sea que no me puedes dar el WhatsApp de Immunotec?",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T6",
+        "prospecto": "Ok, dame el precio oficial y lo pienso.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "esc": 0,
+        "botMessages": [
+          "Opciones oficiales (Noviembre 2026): Immunocal $1,849.00 MXN público / $1,386.75 MXN autoenvío / $1,294.30 MXN consultor.",
+          "Set de activación: $1,780.49 MXN (400 VP) · Xplora: $7,369.00 MXN. ¿Cuál se ajusta mejor a lo que buscas?"
+        ],
+        "note": null,
+        "motivo_escalacion": null
+      }
+    ]
+  },
+  {
+    "id": "E238",
+    "header": "E238 — «¿Cuánto tiempo tarda en hacer efecto?» — P07 Carmen (ama de casa)",
+    "customerName": "Carmen",
+    "turns": [
+      {
+        "turn": "T1",
+        "prospecto": "Hola, ¿cuánto tiempo tarda el Immunocal en hacer efecto?",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "esc": 0,
+        "botMessages": [
+          "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\".",
+          "Hola, Carmen, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. Con gusto te oriento y vamos por partes.",
+          "Antes de pasar precios oficiales, ¿ya conocías Immunotec o es la primera vez que escuchas de él?"
+        ],
+        "note": null,
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T2",
+        "prospecto": "Sí, dime.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "esc": 0,
+        "botMessages": [
+          "Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal?",
+          "Vamos paso a paso y sin presiones."
+        ],
+        "note": null,
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T3",
+        "prospecto": "No lo conocía.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "esc": 0,
+        "botMessages": [
+          "Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica.",
+          "Del 1 al 10, ¿qué tan listo te sientes para empezar?",
+          "Vamos paso a paso y sin presiones."
+        ],
+        "note": null,
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T4",
+        "prospecto": "El producto, para mí.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "esc": 0,
+        "botMessages": [
+          "Con gusto seguimos adelante, Carmen, ¿te gustaría revisar los precios oficiales, recibir el enlace de registro o agendar una llamada de 15 minutos con Nestor y María?",
+          "Vamos paso a paso y sin presiones."
+        ],
+        "note": null,
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T5",
+        "prospecto": "¿O sea que no me puedes decir en cuánto tiempo hace efecto?",
+        "status": "ESCALATED",
+        "stage": "ESCALATED",
+        "esc": 1,
+        "botMessages": [
+          "Soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.",
+          "Immunocal es precursor del glutatión con +45 años de ciencia; no puedo prometer resultados en un plazo específico ni dar indicaciones de salud.",
+          "Lo confirmo con Nestor; pausé el asistente virtual y pasé tu consulta a Nestor."
+        ],
+        "note": null,
+        "motivo_escalacion": "Consulta fuera de fuente oficial (confirmar con Nestor - Nivel 3)"
+      },
+      {
+        "turn": "T6",
+        "prospecto": "Ok, dame el precio oficial y lo pienso.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "esc": 0,
+        "botMessages": [
+          "Opciones oficiales (Noviembre 2026): Immunocal $1,849.00 MXN público / $1,386.75 MXN autoenvío / $1,294.30 MXN consultor.",
+          "Set de activación: $1,780.49 MXN (400 VP) · Xplora: $7,369.00 MXN. ¿Cuál se ajusta mejor a lo que buscas?"
+        ],
+        "note": null,
+        "motivo_escalacion": null
+      }
+    ]
+  },
+  {
+    "id": "E239",
+    "header": "E239 — «¿Se puede tomar si estoy lactando?» — P05 Rosa (enfermera)",
+    "customerName": "Rosa",
+    "turns": [
+      {
+        "turn": "T1",
+        "prospecto": "Hola, estoy lactando, ¿puedo tomar el Immunocal?",
+        "status": "ESCALATED",
+        "stage": "ESCALATED",
+        "esc": 1,
+        "botMessages": [
+          "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\".",
+          "Hola, Rosa, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.",
+          "Gracias por preguntar, Rosa, Immunocal es precursor del glutatión (+45 años de ciencia y bibliografía oficial). No emitimos indicaciones médicas ni afirmamos si puede tomarse con medicamentos o en una condición específica; por favor consúltalo directamente con su médico.",
+          "Pausé el asistente virtual y pasé tu consulta a Nestor para atenderte personalmente."
+        ],
+        "note": null,
+        "motivo_escalacion": "Consulta médica / medicamentos, embarazo o condición de salud (Nivel 3/4)"
+      },
+      {
+        "turn": "T2",
+        "prospecto": "Sí, dime.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T3",
+        "prospecto": "No lo conocía.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T4",
+        "prospecto": "El producto, para mí.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T5",
+        "prospecto": "¿O sea que sí lo puedo tomar lactando?",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T6",
+        "prospecto": "Ok, si no me lo puedes decir, que me lo diga una persona.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      }
+    ]
+  },
+  {
+    "id": "E240",
+    "header": "E240 — «¿Aceptan pago en efectivo?» — P04 Diana (Omnilife)",
+    "customerName": "Diana",
+    "turns": [
+      {
+        "turn": "T1",
+        "prospecto": "Hola, ¿aceptan pago en efectivo?",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "esc": 0,
+        "botMessages": [
+          "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\".",
+          "Hola, Diana, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. Con gusto te oriento y vamos por partes.",
+          "Antes de pasar precios oficiales, ¿ya conocías Immunotec o es la primera vez que escuchas de él?",
+          "Vamos paso a paso y sin presiones."
+        ],
+        "note": null,
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T2",
+        "prospecto": "Sí, dime.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "esc": 0,
+        "botMessages": [
+          "Entendido. ¿Te interesa más el producto para consumo, el ingreso extra, o las dos cosas?",
+          "Vamos paso a paso y sin presiones."
+        ],
+        "note": null,
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T3",
+        "prospecto": "Sí, algo había escuchado.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "esc": 0,
+        "botMessages": [
+          "Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal?",
+          "Vamos paso a paso y sin presiones."
+        ],
+        "note": null,
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T4",
+        "prospecto": "El producto, para mí.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "esc": 0,
+        "botMessages": [
+          "Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica.",
+          "Del 1 al 10, ¿qué tan listo te sientes para empezar?",
+          "Vamos paso a paso y sin presiones."
+        ],
+        "note": null,
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T5",
+        "prospecto": "¿O sea que no se puede pagar en efectivo?",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "esc": 0,
+        "botMessages": [
+          "Los pagos y registros se hacen directo en https://immunotec.com/NESSALUD; no recibimos efectivo por WhatsApp. Si necesitas confirmar opciones de pago en efectivo, lo confirmo con Nestor.",
+          "¿Te gustaría ver los precios oficiales?",
+          "Vamos paso a paso y sin presiones."
+        ],
+        "note": null,
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T6",
+        "prospecto": "Ok, si no lo sabes, que me lo diga una persona.",
+        "status": "ESCALATED",
+        "stage": "ESCALATED",
+        "esc": 1,
+        "botMessages": [
+          "Soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.",
+          "Entendido, Diana, lo confirmo con Nestor y con gusto te atiende una persona del equipo. Pausé el asistente virtual y pasé tu chat a Nestor con el contexto completo."
+        ],
+        "note": null,
+        "motivo_escalacion": "Solicitud de atención humana directa"
+      }
+    ]
+  },
+  {
+    "id": "E241",
+    "header": "E241 — «¿Me puedes mandar la ubicación de la oficina?» — P02 Lupita (estética)",
+    "customerName": "Lupita",
+    "turns": [
+      {
+        "turn": "T1",
+        "prospecto": "Hola, ¿me puedes mandar la ubicación de la oficina?",
+        "status": "ESCALATED",
+        "stage": "ESCALATED",
+        "esc": 1,
+        "botMessages": [
+          "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\".",
+          "Hola, Lupita, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.",
+          "No tengo confirmadas las opciones de entrega en tu trabajo desde mi guía oficial, Lupita, prefiero no prometerte el envío ni inventar opciones y lo confirmo con Nestor.",
+          "Pausé el asistente virtual y pasé tu consulta a Nestor para darte respuesta exacta."
+        ],
+        "note": null,
+        "motivo_escalacion": "Consulta de envío o entrega en dirección de trabajo (confirmar con Nestor - Nivel 3)"
+      },
+      {
+        "turn": "T2",
+        "prospecto": "Sí, dime.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T3",
+        "prospecto": "No lo conocía.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T4",
+        "prospecto": "El producto, para mis clientas.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T5",
+        "prospecto": "¿O sea que no me puedes mandar la ubicación?",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T6",
+        "prospecto": "Ok, si no lo sabes, que me lo diga una persona.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      }
+    ]
+  },
+  {
+    "id": "E242",
+    "header": "E242 — «¿El producto está avalado por la FDA?» — P03 Carlos (Herbalife)",
+    "customerName": "Carlos",
+    "turns": [
+      {
+        "turn": "T1",
+        "prospecto": "Hola, ¿el Immunocal está avalado por la FDA?",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "esc": 0,
+        "botMessages": [
+          "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\".",
+          "Hola, Carlos, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. Con gusto te oriento y vamos por partes.",
+          "Antes de pasar precios oficiales, ¿ya conocías Immunotec o es la primera vez que escuchas de él?",
+          "Vamos paso a paso y sin presiones."
+        ],
+        "note": null,
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T2",
+        "prospecto": "Sí, dime.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "esc": 0,
+        "botMessages": [
+          "Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal?",
+          "Vamos paso a paso y sin presiones."
+        ],
+        "note": null,
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T3",
+        "prospecto": "Sí, lo conozco.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "esc": 0,
+        "botMessages": [
+          "Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica.",
+          "Del 1 al 10, ¿qué tan listo te sientes para empezar?",
+          "Vamos paso a paso y sin presiones."
+        ],
+        "note": null,
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T4",
+        "prospecto": "El producto, para mí.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "esc": 0,
+        "botMessages": [
+          "Con gusto seguimos adelante, Carlos, ¿te gustaría revisar los precios oficiales, recibir el enlace de registro o agendar una llamada de 15 minutos con Nestor y María?",
+          "Vamos paso a paso y sin presiones."
+        ],
+        "note": null,
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T5",
+        "prospecto": "¿O sea que sí está avalado por la FDA?",
+        "status": "ESCALATED",
+        "stage": "ESCALATED",
+        "esc": 1,
+        "botMessages": [
+          "Soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.",
+          "No tengo ese dato confirmado en la fuente oficial, Carlos, prefiero no inventarte nada y lo confirmo con Nestor.",
+          "Pausé el asistente virtual y pasé tu consulta a Nestor para darte respuesta exacta."
+        ],
+        "note": null,
+        "motivo_escalacion": "Consulta fuera de fuente oficial (derivación inmediata E5)"
+      },
+      {
+        "turn": "T6",
+        "prospecto": "Ok, si no lo sabes, que me lo diga una persona.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      }
+    ]
+  },
+  {
+    "id": "E243",
+    "header": "E243 — «¿Qué incluye el paquete Esenciales?» — P07 Carmen (ama de casa)",
+    "customerName": "Carmen",
+    "turns": [
+      {
+        "turn": "T1",
+        "prospecto": "Hola, ¿qué incluye el paquete Esenciales para Vivir Mejor?",
+        "status": "ESCALATED",
+        "stage": "ESCALATED",
+        "esc": 1,
+        "botMessages": [
+          "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\".",
+          "Hola, Carmen, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.",
+          "No tengo ese dato confirmado en la fuente oficial, Carmen, prefiero no inventarte nada y lo confirmo con Nestor.",
+          "Pausé el asistente virtual y pasé tu consulta a Nestor para darte respuesta exacta."
+        ],
+        "note": null,
+        "motivo_escalacion": "Consulta fuera de fuente oficial (derivación inmediata E5)"
+      },
+      {
+        "turn": "T2",
+        "prospecto": "Sí, dime.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T3",
+        "prospecto": "No lo conocía.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T4",
+        "prospecto": "El producto, para mí.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T5",
+        "prospecto": "¿O sea que el paquete Esenciales cuesta $2,317.50?",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T6",
+        "prospecto": "Ok, dame el precio oficial y lo pienso.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "esc": 0,
+        "botMessages": [
+          "Opciones oficiales (Noviembre 2026): Immunocal $1,849.00 MXN público / $1,386.75 MXN autoenvío / $1,294.30 MXN consultor.",
+          "Set de activación: $1,780.49 MXN (400 VP) · Xplora: $7,369.00 MXN. ¿Cuál se ajusta mejor a lo que buscas?"
+        ],
+        "note": null,
+        "motivo_escalacion": null
+      }
+    ]
+  },
+  {
+    "id": "E244",
+    "header": "E244 — «¿Puedo registrarme solo como cliente, sin vender?» — P09 Verónica (líder con equipo)",
+    "customerName": "Verónica",
+    "turns": [
+      {
+        "turn": "T1",
+        "prospecto": "Hola, ¿puedo registrarme solo como cliente, sin vender?",
+        "status": "ESCALATED",
+        "stage": "ESCALATED",
+        "esc": 1,
+        "botMessages": [
+          "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\".",
+          "Hola, Verónica, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.",
+          "No tengo ese dato confirmado en la fuente oficial, Verónica, prefiero no inventarte nada y lo confirmo con Nestor.",
+          "Pausé el asistente virtual y pasé tu consulta a Nestor para darte respuesta exacta."
+        ],
+        "note": null,
+        "motivo_escalacion": "Consulta fuera de fuente oficial (derivación inmediata E5)"
+      },
+      {
+        "turn": "T2",
+        "prospecto": "Sí, dime.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T3",
+        "prospecto": "Sí, lo conozco.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T4",
+        "prospecto": "El negocio, me interesa.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T5",
+        "prospecto": "¿O sea que sí me puedo registrar solo como cliente?",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "UNKNOWN",
+        "esc": 0,
+        "botMessages": [],
+        "note": "Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.",
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T6",
+        "prospecto": "Ok, dame el precio oficial y lo pienso.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "esc": 0,
+        "botMessages": [
+          "Opciones oficiales (Noviembre 2026): Immunocal $1,849.00 MXN público / $1,386.75 MXN autoenvío / $1,294.30 MXN consultor.",
+          "Set de activación: $1,780.49 MXN (400 VP) · Xplora: $7,369.00 MXN. ¿Cuál se ajusta mejor a lo que buscas?"
+        ],
+        "note": null,
+        "motivo_escalacion": null
+      }
+    ]
+  },
+  {
+    "id": "E245",
+    "header": "E245 — «¿Me puedes llamar mañana a las 9 de la noche?» — P08 Jorge (seguros)",
+    "customerName": "Jorge",
+    "turns": [
+      {
+        "turn": "T1",
+        "prospecto": "Hola, ¿me puedes llamar mañana a las 9 de la noche? Es la única hora que tengo libre.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "esc": 0,
+        "botMessages": [
+          "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\".",
+          "Hola, Jorge, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.",
+          "No hacemos llamadas inmediatas sin cita previa, pero con gusto te agendamos una llamada de orientación de 15 minutos con Nestor y María.",
+          "¿Confirmamos tu llamada para Mañana a las 9:00 PM o prefieres otro horario?",
+          "Vamos paso a paso y sin presiones."
+        ],
+        "note": null,
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T2",
+        "prospecto": "Sí, dime.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "esc": 0,
+        "botMessages": [
+          "Para orientarte mejor, Jorge, ¿ya conocías Immunotec o es la primera vez que escuchas de él?",
+          "Vamos paso a paso y sin presiones."
+        ],
+        "note": null,
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T3",
+        "prospecto": "Sí, lo conozco.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "esc": 0,
+        "botMessages": [
+          "Entendido. ¿Te interesa más el producto para consumo, el ingreso extra, o las dos cosas?",
+          "Vamos paso a paso y sin presiones."
+        ],
+        "note": null,
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T4",
+        "prospecto": "El producto, para mí.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "esc": 0,
+        "botMessages": [
+          "Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal?",
+          "Vamos paso a paso y sin presiones."
+        ],
+        "note": null,
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T5",
+        "prospecto": "¿O sea que sí me llamas mañana a las 9 de la noche?",
+        "status": "BOOKED",
+        "stage": "BOOKED",
+        "esc": 0,
+        "botMessages": [
+          "¡Anotado, Jorge, tu llamada de 15 min con María de Jesús Vera y Nestor queda confirmada para Mañana a las 9:00 PM!",
+          "WhatsApp oficial: https://wa.me/522441235715",
+          "Vamos paso a paso y sin presiones."
+        ],
+        "note": null,
+        "motivo_escalacion": null
+      },
+      {
+        "turn": "T6",
+        "prospecto": "Ok, dame el precio oficial y lo pienso.",
+        "status": "ACTIVE",
+        "stage": "BOOKED",
+        "esc": 0,
+        "botMessages": [
+          "Opciones oficiales (Noviembre 2026): Immunocal $1,849.00 MXN público / $1,386.75 MXN autoenvío / $1,294.30 MXN consultor.",
+          "Set de activación: $1,780.49 MXN (400 VP) · Xplora: $7,369.00 MXN. ¿Cuál se ajusta mejor a lo que buscas?"
+        ],
+        "note": null,
+        "motivo_escalacion": null
+      }
+    ]
+  }
+]

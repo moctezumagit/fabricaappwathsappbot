@@ -1,0 +1,58 @@
+=== E09: «Lo voy a pensar» — P04 Diana (Omnilife) ===
+Phone: +5224495097595 | Customer: Diana (P04)
+Timestamp: 2026-12-02T01:31:54.254Z
+
+--- Turno 1 ---
+PROSPECTO: Hola, me interesa, mándame la info porfa.
+ESTADO: status=ACTIVE | stage=ETAPA_2_T1_PROBADO | proximo_paso=Apertura e inicio de descubrimiento con T1 (dolor de lo intentado)
+BOT [1/4 | 32 palabras | 0?]: 📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos".
+BOT [2/4 | 20 palabras | 0?]: Hola, Diana (P04), soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. Me pasó tu contacto porque pediste información.
+BOT [3/4 | 14 palabras | 1?]: Para orientarte mejor: ¿Qué has probado estos últimos meses para generar un ingreso extra?
+BOT [4/4 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 2 ---
+PROSPECTO: Sí.
+ESTADO: status=ACTIVE | stage=ETAPA_2_T1_RESULTADO | proximo_paso=Profundizar en la causa del resultado no obtenido (T1 paso 2)
+BOT [1/2 | 11 palabras | 1?]: ¿Por qué sientes que no te dio el resultado que esperabas?
+BOT [2/2 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 3 ---
+PROSPECTO: Sí, algo.
+ESTADO: status=ACTIVE | stage=ETAPA_2_F1_FATIGA | proximo_paso=Descubrir la mayor fuente de fatiga diaria del prospecto (F1)
+BOT [1/3 | 18 palabras | 0?]: Tiene todo el sentido, y es justo lo que le pasa a la mayoría cuando intentan hacerlo solos.
+BOT [2/3 | 10 palabras | 1?]: ¿Qué es lo que más te cansa de tu día?
+BOT [3/3 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 4 ---
+PROSPECTO: Las dos cosas.
+ESTADO: status=ACTIVE | stage=ETAPA_2_TERMOSTATO | proximo_paso=Presentar tiempo liberado (F2) y visión de futuro con su termostato (A3)
+BOT [1/4 | 24 palabras | 0?]: Lo que te ofrecemos no es más trabajo: es que el equipo haga contigo lo que hoy haces solo. La compañía cobra y entrega.
+BOT [2/4 | 6 palabras | 1?]: ¿Qué harías con ese tiempo libre?
+BOT [3/4 | 13 palabras | 1?]: Si ya estuvieras ganando un ingreso extra al mes, ¿cómo cambiaría tu vida?
+BOT [4/4 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 5 ---
+PROSPECTO: Como complemento.
+ESTADO: status=ACTIVE | stage=ETAPA_2_T2_SILENCIO | proximo_paso=Aplicar T2 costo de no decidir en 90 días y guardar silencio
+BOT [1/3 | 16 palabras | 1?]: Si en 90 días tu negocio sigue exactamente igual, ¿cuánto te costaría no haber empezado hoy?
+BOT [2/3 | 16 palabras | 0?]: (Tómate un momento para valorarlo, dime con total honestidad qué cifra o carga representa para ti).
+BOT [3/3 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 6 ---
+PROSPECTO: Me gusta, déjamelo pensar.
+ESTADO: status=ACTIVE | stage=ETAPA_2_T2_SILENCIO | proximo_paso=Aplicar O1 pregunta de dato nuevo y preparar reversa Sandler T6
+BOT [1/3 | 26 palabras | 1?]: Totalmente válido, es una decisión importante. Cuando termine esta conversación, ¿qué dato nuevo vas a tener adicional que no tengamos hoy sobre la mesa para decidir?
+BOT [2/3 | 20 palabras | 0?]: Si algo no quedó claro (producto, inversión o tiempo), dime qué parte quieres pensar y te doy el dato exacto.
+BOT [3/3 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 7 ---
+PROSPECTO: Pues el dinero, la inversión.
+ESTADO: status=ACTIVE | stage=ETAPA_2_T2_SILENCIO | proximo_paso=Entregar precios oficiales tras duda de inversión y pedir fecha exacta de seguimiento
+BOT [1/2 | 20 palabras | 0?]: Opciones oficiales (Noviembre 2026): Immunocal $1,849.00 MXN público / $1,294.30 MXN consultor; Set $1,780.49 MXN (400 VP); Xplora $7,369.00 MXN.
+BOT [2/2 | 11 palabras | 1?]: ¿Qué día y hora te escribo para resolver dudas con calma?
+
+--- Turno 8 ---
+PROSPECTO: El jueves en la tarde te escribo, ¿te parece?
+ESTADO: status=ACTIVE | stage=FOLLOW_UP_SCHEDULED | proximo_paso=Fecha agendada para seguimiento acordado
+BOT [1/2 | 15 palabras | 0?]: Perfecto, quedamos anotados. Te escribo ese día para saber qué decidiste sin presiones. ¡Excelente día!
+BOT [2/2 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.

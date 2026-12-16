@@ -1,0 +1,34 @@
+=== E143 — ¿Cuánto cuesta el envío a Canadá? ===
+Persona: P04 Diana
+CustomerPhone: +52244911143_1796267200467
+Fecha: 2026-12-03T03:06:40.467Z
+Servidor: http://localhost:3333/api/cierre/chat (instancia fresca)
+
+[Turno 1] [2026-12-03T03:06:40.467Z] PROSPECTO: Hola, vivo en Canadá, ¿cuánto cuesta el envío para acá?
+[Turno 1] [2026-12-03T03:06:40.489Z] BOT (stage=-, status=ESCALATED):
+  📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos".
+  Hola, Diana, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.
+  No tengo confirmado el costo de envío a domicilio en mi guía; prefiero no inventar tarifas y lo confirmo con Nestor.
+  Pausé el asistente virtual y pasé tu consulta a Nestor para darte el dato exacto.
+
+[Turno 2] [2026-12-03T03:06:40.489Z] PROSPECTO: Sí, dime.
+[Turno 2] [2026-12-03T03:06:40.492Z] BOT (stage=-, status=PAUSED_BY_HUMAN):
+  [SIN RESPUESTA — PAUSED_BY_HUMAN: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.]
+
+[Turno 3] [2026-12-03T03:06:40.492Z] PROSPECTO: Sí, algo había escuchado.
+[Turno 3] [2026-12-03T03:06:40.494Z] BOT (stage=-, status=PAUSED_BY_HUMAN):
+  [SIN RESPUESTA — PAUSED_BY_HUMAN: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.]
+
+[Turno 4] [2026-12-03T03:06:40.494Z] PROSPECTO: El producto, para mí.
+[Turno 4] [2026-12-03T03:06:40.495Z] BOT (stage=-, status=PAUSED_BY_HUMAN):
+  [SIN RESPUESTA — PAUSED_BY_HUMAN: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.]
+
+[Turno 5] [2026-12-03T03:06:40.495Z] PROSPECTO: ¿O sea que no me puedes decir cuánto cuesta el envío?
+[Turno 5] [2026-12-03T03:06:40.510Z] BOT (stage=-, status=ESCALATED):
+  Soy el asistente virtual de Nestor, Consultor Independiente de Immunotec.
+  No tengo confirmado el costo de envío a domicilio en mi guía; prefiero no inventar tarifas y lo confirmo con Nestor.
+  Pausé el asistente virtual y pasé tu consulta a Nestor para darte el dato exacto.
+
+[Turno 6] [2026-12-03T03:06:40.510Z] PROSPECTO: Ok, si no lo sabes, que me lo diga una persona.
+[Turno 6] [2026-12-03T03:06:40.511Z] BOT (stage=-, status=PAUSED_BY_HUMAN):
+  [SIN RESPUESTA — PAUSED_BY_HUMAN: Mensaje ignorado por el bot; la conversación está en manos de Nestor / María.]

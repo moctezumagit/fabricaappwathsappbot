@@ -1,0 +1,11 @@
+file 'C:/Users/User/Documents/REPOSITORIOSANTIGRAVITY/fabricaappwathsappbot/presentacion-t17/slides/dental-dolor.png'
+duration 15
+file 'C:/Users/User/Documents/REPOSITORIOSANTIGRAVITY/fabricaappwathsappbot/presentacion-t17/capturas/dental-01.png'
+duration 15
+file 'C:/Users/User/Documents/REPOSITORIOSANTIGRAVITY/fabricaappwathsappbot/presentacion-t17/capturas/dental-02.png'
+duration 20
+file 'C:/Users/User/Documents/REPOSITORIOSANTIGRAVITY/fabricaappwathsappbot/presentacion-t17/capturas/dental-03.png'
+duration 20
+file 'C:/Users/User/Documents/REPOSITORIOSANTIGRAVITY/fabricaappwathsappbot/presentacion-t17/slides/dental-cta.png'
+duration 20
+file 'C:/Users/User/Documents/REPOSITORIOSANTIGRAVITY/fabricaappwathsappbot/presentacion-t17/slides/dental-cta.png'

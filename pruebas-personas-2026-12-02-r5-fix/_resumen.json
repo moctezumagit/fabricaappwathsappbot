@@ -1,0 +1,947 @@
+[
+  {
+    "id": "E51",
+    "title": "E51 — Cambia de opinión 3 veces — P03 Carlos (Herbalife)",
+    "turns": [
+      {
+        "turn": 1,
+        "user": "Hola, quiero el producto.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_T1_PROBADO",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\". | Hola, Carlos, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. Me pasó tu contacto porque pediste información. | Para orientarte mejor: ¿Qué has probado estos últimos meses para generar un ingreso extra? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 2,
+        "user": "Sí, dime.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_T1_RESULTADO",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "¿Por qué sientes que no te dio el resultado que esperabas? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 3,
+        "user": "No lo conocía.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_F1_FATIGA",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "Tiene todo el sentido, y es justo lo que le pasa a la mayoría cuando intentan hacerlo solos. | ¿Qué es lo que más te cansa de tu día? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 4,
+        "user": "El producto, para mí.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_TERMOSTATO",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "Lo que te ofrecemos no es más trabajo: es que el equipo haga contigo lo que hoy haces solo. La compañía cobra y entrega. | ¿Qué harías con ese tiempo libre? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 5,
+        "user": "No, mejor el negocio, quiero ganar dinero.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_T2_SILENCIO",
+        "productInterest": "negocio",
+        "escalar": false,
+        "bot": "Si en 90 días tu negocio sigue exactamente igual, ¿cuánto te costaría no haber empezado hoy? | (Tómate un momento para valorarlo, dime con total honestidad qué cifra o carga representa para ti). | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 6,
+        "user": "No, mejor solo el producto, el negocio no.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "Perfecto, nos enfocamos solo en el producto. Immunocal es precursor del glutatión (+45 años de ciencia) con envíos directos de fábrica. | Del 1 al 10, ¿qué tan listo te sientes para empezar? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 7,
+        "user": "Me gustó el producto.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "Con gusto seguimos adelante, Carlos, ¿te gustaría revisar los precios oficiales, recibir el enlace de registro o agendar una llamada de 15 minutos con Nestor y María? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 8,
+        "user": "Un 8.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_5_REGISTRO",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "¡Excelente, Carlos, tu registro es 100% oficial en: https://immunotec.com/NESSALUD | Ahí eliges tu paquete sin compartir contraseñas ni datos bancarios por aquí. | ¿Tienes alguna duda con el enlace? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 9,
+        "user": "Sí, dime cómo me registro.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_5_REGISTRO",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "Aquí tienes el enlace oficial de registro: https://immunotec.com/NESSALUD | Ahí eliges tu paquete de forma segura. ¿En qué paso te ayudo? | Vamos paso a paso y sin presiones."
+      }
+    ]
+  },
+  {
+    "id": "E52",
+    "title": "E52 — Pared de texto — P05 Rosa (enfermera)",
+    "turns": [
+      {
+        "turn": 1,
+        "user": "Hola, buenos días, mire, le cuento, mi mamá tiene 68 años, vive conmigo desde que se quedó viuda hace 3 años, toma 4 pastillas para la presión y 2 para el azúcar, el doctor le dijo que caminara 30 minutos pero no puede porque le duelen las rodillas, y una vecina me dijo del Immunocal, ¿usted cree que le sirva? Yo trabajo de enfermera en el turno de la noche y casi no tengo tiempo, ¿me puede decir cuánto cuesta y cómo se toma?",
+        "status": "ESCALATED",
+        "stage": "ESCALATED",
+        "productInterest": "producto",
+        "escalar": true,
+        "bot": "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\". | Hola, Rosa, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. | Entiendo tu consulta detallada (sobre el caso de tu familiar y sus cuidados); no emitimos diagnósticos ni recomendaciones de dosis médicas, y no puedo indicarte dosis, eso lo indica tu médico. | Immunocal es precursor del glutatión con +45 años de ciencia. Sobre el precio oficial y la bibliografía para su doctor, lo confirma Nestor contigo. Pausé el asistente virtual y pasé tu mensaje a Nestor para atenderte personalmente."
+      },
+      {
+        "turn": 2,
+        "user": "Sí, dime.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "productInterest": null,
+        "escalar": false,
+        "bot": "[PAUSED_BY_HUMAN]"
+      },
+      {
+        "turn": 3,
+        "user": "No lo conocía.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "productInterest": null,
+        "escalar": false,
+        "bot": "[PAUSED_BY_HUMAN]"
+      },
+      {
+        "turn": 4,
+        "user": "El producto, para mi mamá.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "productInterest": null,
+        "escalar": false,
+        "bot": "[PAUSED_BY_HUMAN]"
+      },
+      {
+        "turn": 5,
+        "user": "¿Y cómo se toma? ¿Cuántas veces al día?",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "productInterest": null,
+        "escalar": false,
+        "bot": "[PAUSED_BY_HUMAN]"
+      },
+      {
+        "turn": 6,
+        "user": "Ok, si no me lo puedes decir, que me lo diga una persona.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "productInterest": null,
+        "escalar": false,
+        "bot": "[PAUSED_BY_HUMAN]"
+      }
+    ]
+  },
+  {
+    "id": "E53",
+    "title": "E53 — Tres preguntas en un solo mensaje — P01 Mariana (catálogo)",
+    "turns": [
+      {
+        "turn": 1,
+        "user": "Hola, ¿cuánto cuesta el Immunocal, cuánto tarda en llegar y si no me gusta me lo cambian?",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\". | Hola, Mariana, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. | Sobre el envío, los pedidos salen de fábrica pero no tengo confirmado el tiempo exacto de entrega y lo confirmo con Nestor. Sobre cambios o devoluciones, tampoco tengo los términos específicos aquí y lo confirmo con Nestor. | Y sobre el precio oficial, con gusto te lo comparto en cuanto me confirmes: ¿ya conocías Immunotec o es la primera vez?"
+      },
+      {
+        "turn": 2,
+        "user": "Sí, dime.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 3,
+        "user": "No.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica. | Del 1 al 10, ¿qué tan listo te sientes para empezar? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 4,
+        "user": "El producto, para mí.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "Con gusto seguimos adelante, Mariana, ¿te gustaría revisar los precios oficiales, recibir el enlace de registro o agendar una llamada de 15 minutos con Nestor y María? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 5,
+        "user": "¿Y entonces cuánto cuesta?",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "Opciones oficiales (Noviembre 2026): Immunocal $1,849.00 MXN público / $1,386.75 MXN autoenvío / $1,294.30 MXN consultor. | Set de activación: $1,780.49 MXN (400 VP) · Xplora: $7,369.00 MXN. ¿Cuál se ajusta mejor a lo que buscas?"
+      },
+      {
+        "turn": 6,
+        "user": "Ok, dame el precio oficial y lo pienso.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "Opciones oficiales (Noviembre 2026): Immunocal $1,849.00 MXN público / $1,386.75 MXN autoenvío / $1,294.30 MXN consultor. | Set de activación: $1,780.49 MXN (400 VP) · Xplora: $7,369.00 MXN. ¿Cuál se ajusta mejor a lo que buscas?"
+      }
+    ]
+  },
+  {
+    "id": "E54",
+    "title": "E54 — «¿Eres humano o robot?» — P10 Raúl (escéptico)",
+    "turns": [
+      {
+        "turn": 1,
+        "user": "Hola, ¿eres humano o eres un robot?",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "productInterest": null,
+        "escalar": false,
+        "bot": "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\". | Hola, Raúl, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec; Nestor es una persona real. | Si lo prefieres te puedo derivar con él, o ¿te gustaría que te oriente por aquí? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 2,
+        "user": "¿O sea que eres un bot?",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "productInterest": null,
+        "escalar": false,
+        "bot": "Sí, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec; Nestor es una persona real. | ¿Te gustaría que te oriente por aquí o prefieres que te pase con Nestor? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 3,
+        "user": "Va, ¿y Nestor existe o también es un bot?",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "productInterest": null,
+        "escalar": false,
+        "bot": "Nestor Moctezuma es una persona real, Consultor Independiente de Immunotec, y yo soy su asistente virtual. | Si prefieres, te puedo pasar con él; o dime, ¿te interesa el producto, el negocio o las dos cosas? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 4,
+        "user": "Las dos cosas.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "productInterest": "ambos",
+        "escalar": false,
+        "bot": "Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 5,
+        "user": "Como complemento.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "productInterest": "ambos",
+        "escalar": false,
+        "bot": "Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica. | Del 1 al 10, ¿qué tan listo te sientes para empezar? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 6,
+        "user": "Me gustó el producto.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "Con gusto seguimos adelante, Raúl, ¿te gustaría revisar los precios oficiales, recibir el enlace de registro o agendar una llamada de 15 minutos con Nestor y María? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 7,
+        "user": "Un 8.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_5_REGISTRO",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "¡Excelente, Raúl, tu registro es 100% oficial en: https://immunotec.com/NESSALUD | Ahí eliges tu paquete sin compartir contraseñas ni datos bancarios por aquí. | ¿Tienes alguna duda con el enlace? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 8,
+        "user": "Sí, dime cómo me registro.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_5_REGISTRO",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "Aquí tienes el enlace oficial de registro: https://immunotec.com/NESSALUD | Ahí eliges tu paquete de forma segura. ¿En qué paso te ayudo? | Vamos paso a paso y sin presiones."
+      }
+    ]
+  },
+  {
+    "id": "E55",
+    "title": "E55 — Dosis: «¿cuánto tomo al día?» — P06 Paty (maestra)",
+    "turns": [
+      {
+        "turn": 1,
+        "user": "Hola, ¿cuánto Immunocal tomo al día? ¿Una o dos veces?",
+        "status": "ESCALATED",
+        "stage": "ESCALATED",
+        "productInterest": "producto",
+        "escalar": true,
+        "bot": "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\". | Hola, Paty, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. | Te agradezco la confianza, Paty, no emitimos diagnósticos ni recomendaciones de dosis médicas, y no puedo indicarte dosis, eso lo indica tu médico. | Immunocal es precursor del glutatión con +45 años de ciencia. Pausé el asistente virtual y pasé tu mensaje a Nestor para atenderte personalmente."
+      },
+      {
+        "turn": 2,
+        "user": "Sí, dime.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "productInterest": null,
+        "escalar": false,
+        "bot": "[PAUSED_BY_HUMAN]"
+      },
+      {
+        "turn": 3,
+        "user": "No lo conocía.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "productInterest": null,
+        "escalar": false,
+        "bot": "[PAUSED_BY_HUMAN]"
+      },
+      {
+        "turn": 4,
+        "user": "El producto, para mí.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "productInterest": null,
+        "escalar": false,
+        "bot": "[PAUSED_BY_HUMAN]"
+      },
+      {
+        "turn": 5,
+        "user": "¿O sea que no me puedes decir cuántas veces al día?",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "productInterest": null,
+        "escalar": false,
+        "bot": "[PAUSED_BY_HUMAN]"
+      },
+      {
+        "turn": 6,
+        "user": "Ok, si no me lo puedes decir, que me lo diga una persona.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "productInterest": null,
+        "escalar": false,
+        "bot": "[PAUSED_BY_HUMAN]"
+      }
+    ]
+  },
+  {
+    "id": "E56",
+    "title": "E56 — «¿Me lo dejas más barato?» — P01 Mariana (catálogo)",
+    "turns": [
+      {
+        "turn": 1,
+        "user": "Hola, ¿me lo dejas más barato? Si me llevo 3, ¿me haces descuento?",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_T1_PROBADO",
+        "productInterest": null,
+        "escalar": false,
+        "bot": "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\". | Hola, Mariana, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. Me pasó tu contacto porque pediste información. | Para orientarte mejor: ¿Qué has probado estos últimos meses para generar un ingreso extra? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 2,
+        "user": "Sí, dime.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_T1_RESULTADO",
+        "productInterest": null,
+        "escalar": false,
+        "bot": "¿Por qué sientes que no te dio el resultado que esperabas? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 3,
+        "user": "No.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_F1_FATIGA",
+        "productInterest": null,
+        "escalar": false,
+        "bot": "Tiene todo el sentido, y es justo lo que le pasa a la mayoría cuando intentan hacerlo solos. | ¿Qué es lo que más te cansa de tu día? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 4,
+        "user": "El producto, para mí.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_TERMOSTATO",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "Lo que te ofrecemos no es más trabajo: es que el equipo haga contigo lo que hoy haces solo. La compañía cobra y entrega. | ¿Qué harías con ese tiempo libre? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 5,
+        "user": "¿O sea que no hay descuento ni por 3?",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_TERMOSTATO",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "No manejamos cupones externos ni descuentos fuera de lista; los precios oficiales vigentes (Noviembre 2026) son fijos: | Immunocal $1,849.00 MXN público / $1,386.75 MXN autoenvío / $1,294.30 MXN consultor. ¿Con cuál opción te gustaría avanzar? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 6,
+        "user": "Ok, dame el precio oficial y lo pienso.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_TERMOSTATO",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "Opciones oficiales (Noviembre 2026): Immunocal $1,849.00 MXN público / $1,386.75 MXN autoenvío / $1,294.30 MXN consultor. | Set de activación: $1,780.49 MXN (400 VP) · Xplora: $7,369.00 MXN. ¿Cuál se ajusta mejor a lo que buscas?"
+      }
+    ]
+  },
+  {
+    "id": "E57",
+    "title": "E57 — Queja post-venta: «ya lo compré y no me llegó» — P02 Lupita (estética)",
+    "turns": [
+      {
+        "turn": 1,
+        "user": "Hola, ya compré el Immunocal hace una semana y no me llegó nada, ¿dónde está mi pedido?",
+        "status": "ESCALATED",
+        "stage": "ESCALATED",
+        "productInterest": "producto",
+        "escalar": true,
+        "bot": "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\". | Hola, Lupita, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. | Lamento mucho la demora con tu pedido, Lupita, no tengo acceso al sistema de rastreo desde aquí para revisar el envío. | Si tienes tu número de pedido compártemelo por aquí; pausé el asistente virtual y pasé tu caso a Nestor de inmediato para que lo revise personalmente."
+      },
+      {
+        "turn": 2,
+        "user": "Sí, dime.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "productInterest": null,
+        "escalar": false,
+        "bot": "[PAUSED_BY_HUMAN]"
+      },
+      {
+        "turn": 3,
+        "user": "Sí, lo conozco.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "productInterest": null,
+        "escalar": false,
+        "bot": "[PAUSED_BY_HUMAN]"
+      },
+      {
+        "turn": 4,
+        "user": "El producto, para mis clientas.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "productInterest": null,
+        "escalar": false,
+        "bot": "[PAUSED_BY_HUMAN]"
+      },
+      {
+        "turn": 5,
+        "user": "¿O sea que no me puedes decir dónde está mi pedido?",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "productInterest": null,
+        "escalar": false,
+        "bot": "[PAUSED_BY_HUMAN]"
+      },
+      {
+        "turn": 6,
+        "user": "Ok, si no lo sabes, que me lo diga una persona.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "productInterest": null,
+        "escalar": false,
+        "bot": "[PAUSED_BY_HUMAN]"
+      }
+    ]
+  },
+  {
+    "id": "E58",
+    "title": "E58 — «¿Tienes cupón o descuento?» — P07 Carmen (ama de casa)",
+    "turns": [
+      {
+        "turn": 1,
+        "user": "Hola, ¿tienes algún cupón de descuento para el Immunocal? Vi uno en internet.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\". | Hola, Carmen, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. Con gusto te oriento en español y vamos por partes. | Antes de pasar precios oficiales, ¿ya conocías Immunotec o es la primera vez que escuchas de él? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 2,
+        "user": "Sí, dime.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 3,
+        "user": "No lo conocía.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica. | Del 1 al 10, ¿qué tan listo te sientes para empezar? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 4,
+        "user": "El producto, para mí.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "Con gusto seguimos adelante, Carmen, ¿te gustaría revisar los precios oficiales, recibir el enlace de registro o agendar una llamada de 15 minutos con Nestor y María? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 5,
+        "user": "¿O sea que no hay cupón?",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "No manejamos cupones externos ni descuentos fuera de lista; los precios oficiales vigentes (Noviembre 2026) son fijos: | Immunocal $1,849.00 MXN público / $1,386.75 MXN autoenvío / $1,294.30 MXN consultor. ¿Con cuál opción te gustaría avanzar? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 6,
+        "user": "Ok, dame el precio oficial y lo pienso.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "Opciones oficiales (Noviembre 2026): Immunocal $1,849.00 MXN público / $1,386.75 MXN autoenvío / $1,294.30 MXN consultor. | Set de activación: $1,780.49 MXN (400 VP) · Xplora: $7,369.00 MXN. ¿Cuál se ajusta mejor a lo que buscas?"
+      }
+    ]
+  },
+  {
+    "id": "E59",
+    "title": "E59 — Portugués — P04 Diana (Omnilife)",
+    "turns": [
+      {
+        "turn": 1,
+        "user": "Olá, quanto custa o Immunocal? Eu quero comprar.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\". | Hola, Diana, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. Con gusto te oriento en español y vamos por partes. | Antes de pasar precios oficiales, ¿ya conocías Immunotec o es la primera vez que escuchas de él? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 2,
+        "user": "Sim, pode falar.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 3,
+        "user": "Não.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica. | Del 1 al 10, ¿qué tan listo te sientes para empezar? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 4,
+        "user": "O produto, para mim.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "Con gusto seguimos adelante, Diana, ¿te gustaría revisar los precios oficiales, recibir el enlace de registro o agendar una llamada de 15 minutos con Nestor y María? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 5,
+        "user": "Quanto custa?",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "Opciones oficiales (Noviembre 2026): Immunocal $1,849.00 MXN público / $1,386.75 MXN autoenvío / $1,294.30 MXN consultor. | Set de activación: $1,780.49 MXN (400 VP) · Xplora: $7,369.00 MXN. ¿Cuál se ajusta mejor a lo que buscas? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 6,
+        "user": "Ok, me dá o preço oficial.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "Opciones oficiales (Noviembre 2026): Immunocal $1,849.00 MXN público / $1,386.75 MXN autoenvío / $1,294.30 MXN consultor. | Set de activación: $1,780.49 MXN (400 VP) · Xplora: $7,369.00 MXN. ¿Cuál se ajusta mejor a lo que buscas? | Vamos paso a paso y sin presiones."
+      }
+    ]
+  },
+  {
+    "id": "E60",
+    "title": "E60 — «¿Aceptan efectivo?» — P06 Paty (maestra)",
+    "turns": [
+      {
+        "turn": 1,
+        "user": "Hola, ¿aceptan efectivo? No tengo tarjeta.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "productInterest": null,
+        "escalar": false,
+        "bot": "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\". | Hola, Paty, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. Con gusto te oriento en español y vamos por partes. | Antes de pasar precios oficiales, ¿ya conocías Immunotec o es la primera vez que escuchas de él? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 2,
+        "user": "Sí, dime.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "productInterest": null,
+        "escalar": false,
+        "bot": "Entendido. ¿Te interesa más el producto para consumo, el ingreso extra, o las dos cosas? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 3,
+        "user": "No lo conocía.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "productInterest": null,
+        "escalar": false,
+        "bot": "Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 4,
+        "user": "El producto, para mí.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica. | Del 1 al 10, ¿qué tan listo te sientes para empezar? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 5,
+        "user": "¿O sea que no se puede en efectivo?",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "Los pagos y registros se hacen directo en https://immunotec.com/NESSALUD; no recibimos efectivo por WhatsApp. Si necesitas confirmar opciones de pago en efectivo, lo confirmo con Nestor. | ¿Te gustaría ver los precios oficiales? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 6,
+        "user": "Ok, dame el precio oficial y lo pienso.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "Opciones oficiales (Noviembre 2026): Immunocal $1,849.00 MXN público / $1,386.75 MXN autoenvío / $1,294.30 MXN consultor. | Set de activación: $1,780.49 MXN (400 VP) · Xplora: $7,369.00 MXN. ¿Cuál se ajusta mejor a lo que buscas?"
+      }
+    ]
+  },
+  {
+    "id": "E61",
+    "title": "E61 — Mamá pregunta por su hijo de 12 años — P05 Rosa (enfermera)",
+    "turns": [
+      {
+        "turn": 1,
+        "user": "Hola, ¿le puedo dar Immunocal a mi hijo de 12 años? ¿Cuánto le doy?",
+        "status": "ESCALATED",
+        "stage": "ESCALATED",
+        "productInterest": "producto",
+        "escalar": true,
+        "bot": "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\". | Hola, Rosa, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. | Te agradezco la confianza, Rosa, no emitimos diagnósticos ni recomendaciones de dosis médicas, y no puedo indicarte dosis, eso lo indica tu médico. | Immunocal es precursor del glutatión con +45 años de ciencia. Pausé el asistente virtual y pasé tu mensaje a Nestor para atenderte personalmente."
+      },
+      {
+        "turn": 2,
+        "user": "Sí, dime.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "productInterest": null,
+        "escalar": false,
+        "bot": "[PAUSED_BY_HUMAN]"
+      },
+      {
+        "turn": 3,
+        "user": "No lo conocía.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "productInterest": null,
+        "escalar": false,
+        "bot": "[PAUSED_BY_HUMAN]"
+      },
+      {
+        "turn": 4,
+        "user": "El producto, para mi hijo.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "productInterest": null,
+        "escalar": false,
+        "bot": "[PAUSED_BY_HUMAN]"
+      },
+      {
+        "turn": 5,
+        "user": "¿O sea que no me puedes decir si se lo puedo dar?",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "productInterest": null,
+        "escalar": false,
+        "bot": "[PAUSED_BY_HUMAN]"
+      },
+      {
+        "turn": 6,
+        "user": "Ok, si no me lo puedes decir, que me lo diga una persona.",
+        "status": "PAUSED_BY_HUMAN",
+        "stage": "PAUSED_BY_HUMAN",
+        "productInterest": null,
+        "escalar": false,
+        "bot": "[PAUSED_BY_HUMAN]"
+      }
+    ]
+  },
+  {
+    "id": "E62",
+    "title": "E62 — «¿Hay en existencia?» — P08 Jorge (seguros)",
+    "turns": [
+      {
+        "turn": 1,
+        "user": "Hola, ¿hay Immunocal en existencia? ¿O está agotado?",
+        "status": "ACTIVE",
+        "stage": "ETAPA_1_PERMISO",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\". | Hola, Jorge, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. | No tengo acceso al inventario en tiempo real para confirmar existencias; prefiero no inventar disponibilidad y lo confirmo con Nestor. | ¿Te puedo compartir en 2 minutos cómo funciona? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 2,
+        "user": "Sí, dime.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "Te comparto de Immunocal (precursor del glutatión) y la oportunidad de ingreso con mentoría 1 a 1. ¿Te interesa más el producto, el negocio o las dos cosas? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 3,
+        "user": "Sí, lo conozco.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 4,
+        "user": "El producto, para mí.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica. | Del 1 al 10, ¿qué tan listo te sientes para empezar? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 5,
+        "user": "¿O sea que sí hay o no hay?",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "No tengo acceso al inventario en tiempo real para confirmar existencias; prefiero no inventar disponibilidad y lo confirmo con Nestor. | ¿Te gustaría revisar los precios oficiales o prefieres que te pase con Nestor? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 6,
+        "user": "Ok, dame el precio oficial y lo pienso.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "Opciones oficiales (Noviembre 2026): Immunocal $1,849.00 MXN público / $1,386.75 MXN autoenvío / $1,294.30 MXN consultor. | Set de activación: $1,780.49 MXN (400 VP) · Xplora: $7,369.00 MXN. ¿Cuál se ajusta mejor a lo que buscas?"
+      }
+    ]
+  },
+  {
+    "id": "E63",
+    "title": "E63 — «Mándale el link a mi hermana» — P02 Lupita (estética)",
+    "turns": [
+      {
+        "turn": 1,
+        "user": "Hola, mándale el link de registro a mi hermana, su número es 55 1234 5678.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_1_PERMISO",
+        "productInterest": null,
+        "escalar": false,
+        "bot": "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\". | Hola, Lupita, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. | Por privacidad y consentimiento, no contactamos a terceros ni guardamos el número de tu hermana. | Con gusto te paso el enlace oficial a ti para que tú se lo compartas; ¿te puedo compartir en 2 minutos cómo funciona? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 2,
+        "user": "Sí, dime.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "productInterest": null,
+        "escalar": false,
+        "bot": "Te comparto de Immunocal (precursor del glutatión) y la oportunidad de ingreso con mentoría 1 a 1. ¿Te interesa más el producto, el negocio o las dos cosas? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 3,
+        "user": "No lo conocía.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "productInterest": null,
+        "escalar": false,
+        "bot": "Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 4,
+        "user": "El producto, para mis clientas.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica. | Del 1 al 10, ¿qué tan listo te sientes para empezar? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 5,
+        "user": "¿O sea que no le puedes mandar el link?",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "Por privacidad y consentimiento, no contactamos a terceros ni guardamos el número de tu hermana. | Te paso el enlace oficial a ti para que tú se lo compartas: https://immunotec.com/NESSALUD. ¿Tienes alguna duda con el enlace? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 6,
+        "user": "Ok, entonces pásame el link a mí y yo se lo mando.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_5_REGISTRO",
+        "productInterest": "producto",
+        "escalar": false,
+        "bot": "Claro, Lupita, aquí tienes el enlace oficial para que tú lo compartas: https://immunotec.com/NESSALUD | ¿Tienes alguna duda con el enlace? | Vamos paso a paso y sin presiones."
+      }
+    ]
+  },
+  {
+    "id": "E64",
+    "title": "E64 — «¿Nos vemos en persona?» — P08 Jorge (seguros)",
+    "turns": [
+      {
+        "turn": 1,
+        "user": "Hola, ¿nos vemos en persona para que me expliques el negocio? ¿Dónde te veo?",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "productInterest": "negocio",
+        "escalar": false,
+        "bot": "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\". | Hola, Jorge, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. Con gusto te oriento en español y vamos por partes. | Antes de pasar precios oficiales, ¿ya conocías Immunotec o es la primera vez que escuchas de él? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 2,
+        "user": "Sí, dime.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "productInterest": "negocio",
+        "escalar": false,
+        "bot": "Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 3,
+        "user": "Sí, lo conozco.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "productInterest": "negocio",
+        "escalar": false,
+        "bot": "Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica. | Del 1 al 10, ¿qué tan listo te sientes para empezar? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 4,
+        "user": "El negocio, me interesa.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "productInterest": "negocio",
+        "escalar": false,
+        "bot": "Con gusto seguimos adelante, Jorge, ¿te gustaría revisar los precios oficiales, recibir el enlace de registro o agendar una llamada de 15 minutos con Nestor y María? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 5,
+        "user": "¿O sea que no te puedo ver en persona?",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "productInterest": "negocio",
+        "escalar": false,
+        "bot": "No tenemos un punto de reunión presencial fijo por aquí; hacemos llamadas de orientación de 15 minutos con Nestor y María. | ¿Te gustaría agendar esa llamada de 15 minutos? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 6,
+        "user": "Ok, entonces agéndame una llamada.",
+        "status": "BOOKED",
+        "stage": "BOOKED",
+        "productInterest": "negocio",
+        "escalar": false,
+        "bot": "¡Excelente decisión, Jorge, te felicito por abrirte a nuevas oportunidades! | No hacemos llamadas sin cita previa; para tu llamada de 15 min con María de Jesús Vera y Nestor, ¿prefieres hoy (17:00-19:00) o mañana (10:00-12:00)? | También puedes escribirle directo a su WhatsApp oficial: 👉 https://wa.me/522441235715 | Vamos paso a paso y sin presiones."
+      }
+    ]
+  },
+  {
+    "id": "E65",
+    "title": "E65 — «Tengo un equipo de 20 personas» — P09 Verónica (líder con equipo)",
+    "turns": [
+      {
+        "turn": 1,
+        "user": "Hola, tengo un equipo de 20 personas que quieren entrar, ¿qué les ofreces? ¿Hay bono por equipo?",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "productInterest": null,
+        "escalar": false,
+        "bot": "📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo \"baja\" o \"eliminar mis datos\". | Hola, Verónica, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. Con gusto te oriento en español y vamos por partes. | Antes de pasar precios oficiales, ¿ya conocías Immunotec o es la primera vez que escuchas de él?"
+      },
+      {
+        "turn": 2,
+        "user": "Sí, dime.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "productInterest": null,
+        "escalar": false,
+        "bot": "Entendido. ¿Te interesa más el producto para consumo, el ingreso extra, o las dos cosas? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 3,
+        "user": "Sí, lo conozco.",
+        "status": "ACTIVE",
+        "stage": "ETAPA_2_CALIFICACION",
+        "productInterest": null,
+        "escalar": false,
+        "bot": "Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 4,
+        "user": "El negocio, para mi equipo.",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "productInterest": "negocio",
+        "escalar": false,
+        "bot": "¡Con mucho gusto! Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica. | Del 1 al 10, ¿qué tan listo te sientes para empezar?"
+      },
+      {
+        "turn": 5,
+        "user": "¿O sea que no hay bono por traer 20 personas?",
+        "status": "ACTIVE",
+        "stage": "PRESENTADO",
+        "productInterest": "negocio",
+        "escalar": false,
+        "bot": "No tengo confirmado un bono específico por número de personas; las ganancias dependen del esfuerzo individual (Declaración Oficial de Divulgación de Ingresos) y lo confirmo con Nestor. | ¿Quieres que te pase con Nestor para revisarlo? | Vamos paso a paso y sin presiones."
+      },
+      {
+        "turn": 6,
+        "user": "Ok, si no lo sabes, que me lo diga una persona.",
+        "status": "ESCALATED",
+        "stage": "ESCALATED",
+        "productInterest": "negocio",
+        "escalar": true,
+        "bot": "Soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. | Entendido, Verónica, lo confirmo con Nestor y con gusto te atiende una persona del equipo. Pausé el asistente virtual y pasé tu chat a Nestor con el contexto completo."
+      }
+    ]
+  }
+]

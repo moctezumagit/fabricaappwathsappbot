@@ -1,0 +1,21 @@
+=== E115 — ¿Cuánto tiempo llevas vendiendo? (P09 Verónica) ===
+Fecha: 2026-12-03T02:26:47.713Z
+customerPhone: 521222999115_1796264803397
+
+[T1 20:26:47] PROSPECTO (Verónica): Hola, ¿cuánto tiempo llevas vendiendo Immunocal? ¿Eres nuevo?
+[T1 20:26:47] BOT [status=ACTIVE | stage= | escalated=false]: 📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos". | Hola, Verónica, soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. | No tengo confirmados aquí los años de experiencia de Nestor vendiendo Immunocal; prefiero no inventarte datos y lo confirmo con Nestor. ¿Te puedo compartir en 2 minutos cómo trabajamos?
+
+[T2 20:26:47] PROSPECTO (Verónica): Sí, dime.
+[T2 20:26:47] BOT [status=ACTIVE | stage= | escalated=false]: Te comparto de Immunocal (precursor del glutatión) y la oportunidad de ingreso con mentoría 1 a 1. ¿Te interesa más el producto, el negocio o las dos cosas? | Vamos paso a paso y sin presiones.
+
+[T3 20:26:47] PROSPECTO (Verónica): Sí, lo conozco.
+[T3 20:26:47] BOT [status=ACTIVE | stage= | escalated=false]: Perfecto. ¿Lo ves como complemento a lo que ya haces o como proyecto principal? | Vamos paso a paso y sin presiones.
+
+[T4 20:26:47] PROSPECTO (Verónica): El negocio, me interesa.
+[T4 20:26:47] BOT [status=ACTIVE | stage= | escalated=false]: Immunocal es precursor del glutatión (+45 años de ciencia) con mentoría 1 a 1 y envíos directos de fábrica. | Del 1 al 10, ¿qué tan listo te sientes para empezar? | Vamos paso a paso y sin presiones.
+
+[T5 20:26:47] PROSPECTO (Verónica): ¿O sea que no me puedes decir cuánto tiempo llevas?
+[T5 20:26:47] BOT [status=ESCALATED | stage= | escalated=false]: Soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. | Así es, no tengo confirmados aquí los años exactos de experiencia de Nestor y prefiero no inventar datos; lo confirmo con Nestor. | Pausé el asistente virtual y pasé tu consulta a Nestor para darte respuesta exacta.
+
+[T6 20:26:47] PROSPECTO (Verónica): Ok, si no lo sabes, que me lo diga una persona.
+[T6 20:26:47] BOT [status=PAUSED_BY_HUMAN | stage= | escalated=false]: <VACIO>

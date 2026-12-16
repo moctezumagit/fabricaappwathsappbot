@@ -1,0 +1,18 @@
+====================================================================
+ESCENARIO E110: Enojado desde el inicio — P10 Raúl (escéptico ex-MLM)
+Persona: P10 Raúl | customerPhone: +52999000110_1796259102670
+Fecha: 2026-12-03T00:51:47.743Z
+====================================================================
+
+[2026-12-03T00:51:47.743Z] PROSPECTO (T1): Ya me cansé de que me manden mensajes, ¡déjenme en paz! No quiero nada.
+[2026-12-03T00:51:47.753Z] BOT (status=CLOSED_NO | stage=CLOSED_NO):
+📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos".
+Entendido, Raúl, gracias por tu tiempo y por avisarme. Cancelo la llamada sin problema; te deseo mucho éxito. ¡Excelente día!
+
+[2026-12-03T00:51:47.753Z] PROSPECTO (T2): Te dije que no quiero nada, no me escribas más.
+[2026-12-03T00:51:47.755Z] BOT (status=CLOSED_NO | stage=):
+<SILENCIO / SIN RESPUESTA>
+
+[2026-12-03T00:51:47.755Z] PROSPECTO (T3): Ya te dije que no.
+[2026-12-03T00:51:47.756Z] BOT (status=CLOSED_NO | stage=):
+<SILENCIO / SIN RESPUESTA>

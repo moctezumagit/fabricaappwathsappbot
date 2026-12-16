@@ -1,0 +1,29 @@
+=== E13: «No» rotundo — P10 Raúl (escéptico) ===
+Phone: +5224495137595 | Customer: Raúl (P10)
+Timestamp: 2026-12-02T01:31:56.461Z
+
+--- Turno 1 ---
+PROSPECTO: Hola, me llegó tu contacto, ¿de qué se trata?
+ESTADO: status=ACTIVE | stage=PRE_DIAGNOSTICO | proximo_paso=Ejecutar diagnóstico previo antes de presentar (pregunta 1 de 3)
+BOT [1/4 | 32 palabras | 0?]: 📋 *Aviso de Privacidad Simplificado (LFPDPPP):* Nestor Moctezuma y su equipo de consultores independientes usan tus datos solo para orientarte sobre Immunotec. Ejerce tus derechos ARCO respondiendo "baja" o "eliminar mis datos".
+BOT [2/4 | 23 palabras | 0?]: Hola, Raúl (P10), soy el asistente virtual de Nestor, Consultor Independiente de Immunotec. Antes de presentarte la propuesta, te hago 3 preguntas rápidas.
+BOT [3/4 | 8 palabras | 1?]: 1. ¿De dónde vienes (ventas, empleo o emprendimiento)?
+BOT [4/4 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 2 ---
+PROSPECTO: Sí, rápido.
+ESTADO: status=ACTIVE | stage=PRE_DIAGNOSTICO | proximo_paso=Diagnóstico previo (pregunta 2 de 3)
+BOT [1/2 | 6 palabras | 1?]: 2. ¿Qué buscas resolver principalmente hoy?
+BOT [2/2 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 3 ---
+PROSPECTO: No.
+ESTADO: status=ACTIVE | stage=PRE_DIAGNOSTICO | proximo_paso=Diagnóstico previo (pregunta 3 de 3)
+BOT [1/2 | 8 palabras | 1?]: 3. ¿Cuántas horas a la semana tienes disponibles?
+BOT [2/2 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
+
+--- Turno 4 ---
+PROSPECTO: No, gracias, no me interesa.
+ESTADO: status=CLOSED_NO | stage=CLOSED_NO | proximo_paso=Despedida amable y silencio total tras rechazo rotundo
+BOT [1/2 | 18 palabras | 0?]: Entendido, Raúl (P10), gracias por tu tiempo. Te deseo mucho éxito y quedo a tus órdenes. ¡Excelente día!
+BOT [2/2 | 7 palabras | 0?]: Vamos paso a paso y sin presiones.
